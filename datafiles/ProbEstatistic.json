@@ -1,0 +1,571 @@
+{
+  "1": [
+    {
+      "pergunta": "1. Qual é a fórmula da probabilidade clássica?",
+      "respostas": [
+        "P(E) = n(E) / n(Omega)",
+        "P(E) = n(Omega) / n(E)",
+        "P(E) = n(E) x n(Omega)",
+        "P(E) = 1 - n(E) / n(Omega)"
+      ]
+    },
+    {
+      "pergunta": "2. Qual é a fórmula do complemento de um evento?",
+      "respostas": [
+        "P(E') = 1 - P(E)",
+        "P(E') = P(E) - 1",
+        "P(E') = 1 + P(E)",
+        "P(E') = P(E) / 2"
+      ]
+    },
+    {
+      "pergunta": "3. Qual é a regra da adição para \"A ou B\"?",
+      "respostas": [
+        "P(A ou B) = P(A) + P(B) - P(A e B)",
+        "P(A ou B) = P(A) + P(B) + P(A e B)",
+        "P(A ou B) = P(A) x P(B)",
+        "P(A ou B) = P(A) + P(B), sempre"
+      ]
+    },
+    {
+      "pergunta": "4. Qual é a fórmula da probabilidade condicional \"A dado B\"?",
+      "respostas": [
+        "P(A dado B) = P(A e B) / P(B)",
+        "P(A dado B) = P(A e B) / P(A)",
+        "P(A dado B) = P(A) x P(B)",
+        "P(A dado B) = P(A) + P(B)"
+      ]
+    },
+    {
+      "pergunta": "5. Sabendo P(P ou Q) = 40%, como isolar a interseção P(P e Q)?",
+      "respostas": [
+        "P(P e Q) = P(P) + P(Q) - P(P ou Q)",
+        "P(P e Q) = P(P) + P(Q) + P(P ou Q)",
+        "P(P e Q) = P(P ou Q) - P(P) - P(Q)",
+        "P(P e Q) = P(P) x P(Q) / P(P ou Q)"
+      ]
+    },
+    {
+      "pergunta": "6. Qual é a fórmula da combinação C(n, r)?",
+      "respostas": [
+        "n! / ( r! x (n - r)! )",
+        "n! / (n - r)!",
+        "n! / r!",
+        "r! / ( n! x (n - r)! )"
+      ]
+    },
+    {
+      "pergunta": "7. Qual é a fórmula do arranjo A(n, r)?",
+      "respostas": [
+        "n! / (n - r)!",
+        "n! / ( r! x (n - r)! )",
+        "n! x r!",
+        "n! / r!"
+      ]
+    },
+    {
+      "pergunta": "8. Quanto vale 0! (zero fatorial)?",
+      "respostas": [
+        "1",
+        "0",
+        "Não existe",
+        "Infinito"
+      ]
+    },
+    {
+      "pergunta": "9. Qual é a fórmula da permutação com elementos repetidos?",
+      "respostas": [
+        "n! / ( n1! x n2! x ... x nk! )",
+        "n! / (n - r)!",
+        "n! x n1! x n2!",
+        "n! / ( r! x (n - r)! )"
+      ]
+    },
+    {
+      "pergunta": "10. Como se calcula a média (valor esperado) de uma distribuição discreta?",
+      "respostas": [
+        "Soma de x vezes P(x)",
+        "Soma de P(x) dividida pela quantidade de valores",
+        "Soma dos x dividida por n",
+        "Soma de (x - média) ao quadrado"
+      ]
+    },
+    {
+      "pergunta": "11. Qual é a fórmula da variância de uma distribuição discreta?",
+      "respostas": [
+        "Soma de (x - média)^2 vezes P(x)",
+        "Soma de x vezes P(x)",
+        "Raiz quadrada da soma de x vezes P(x)",
+        "Soma de (x - média) vezes P(x)"
+      ]
+    },
+    {
+      "pergunta": "12. Qual a relação entre variância e desvio padrão?",
+      "respostas": [
+        "O desvio padrão é a raiz quadrada da variância",
+        "O desvio padrão é o quadrado da variância",
+        "O desvio padrão é a metade da variância",
+        "O desvio padrão é a variância dividida por n"
+      ]
+    },
+    {
+      "pergunta": "13. Qual é a fórmula da probabilidade binomial de exatamente x sucessos?",
+      "respostas": [
+        "P(X = x) = C(n, x) x p^x x q^(n - x)",
+        "P(X = x) = C(n, x) x q^x x p^(n - x)",
+        "P(X = x) = n x p x q",
+        "P(X = x) = C(n, x) x p x q"
+      ]
+    },
+    {
+      "pergunta": "14. Qual é a média de uma distribuição binomial?",
+      "respostas": [
+        "mu = n x p",
+        "mu = n x p x q",
+        "mu = raiz de (n x p x q)",
+        "mu = p / n"
+      ]
+    },
+    {
+      "pergunta": "15. Qual é a variância de uma distribuição binomial?",
+      "respostas": [
+        "sigma^2 = n x p x q",
+        "sigma^2 = n x p",
+        "sigma^2 = raiz de (n x p x q)",
+        "sigma^2 = p x q"
+      ]
+    },
+    {
+      "pergunta": "16. Qual é o desvio padrão de uma distribuição binomial?",
+      "respostas": [
+        "sigma = raiz quadrada de (n x p x q)",
+        "sigma = n x p x q",
+        "sigma = raiz quadrada de (n x p)",
+        "sigma = (n x p x q)^2"
+      ]
+    },
+    {
+      "pergunta": "17. Na binomial, quanto vale q?",
+      "respostas": [
+        "q = 1 - p",
+        "q = p - 1",
+        "q = 1 / p",
+        "q = n - p"
+      ]
+    },
+    {
+      "pergunta": "18. Como identificar valores incomuns de uma variável aleatória?",
+      "respostas": [
+        "São os valores fora do intervalo de (mu - 2 sigma) até (mu + 2 sigma)",
+        "São os valores dentro do intervalo de (mu - sigma) até (mu + sigma)",
+        "São os valores com probabilidade menor que 0,5",
+        "São os valores acima da média"
+      ]
+    },
+    {
+      "pergunta": "19. Escolher uma comissão de 4 pessoas entre 20: qual ferramenta usar?",
+      "respostas": [
+        "Combinação, pois a ordem não importa",
+        "Arranjo, pois a ordem importa",
+        "Fatorial de 20",
+        "Permutação com repetição"
+      ]
+    },
+    {
+      "pergunta": "20. Definir 1º, 2º e 3º lugar entre 43 carros: qual ferramenta usar?",
+      "respostas": [
+        "Arranjo, pois a ordem importa",
+        "Combinação, pois a ordem não importa",
+        "Probabilidade binomial",
+        "Probabilidade condicional"
+      ]
+    },
+    {
+      "pergunta": "21. Contar as ordens possíveis das letras de MISSISSIPPI: qual ferramenta usar?",
+      "respostas": [
+        "Permutação com repetição (n! dividido pelos fatoriais das repetições)",
+        "Combinação",
+        "Arranjo simples",
+        "Apenas 11! sem dividir"
+      ]
+    },
+    {
+      "pergunta": "22. Etapas independentes em sequência (sabor, cobertura, cor do pote): como contar?",
+      "respostas": [
+        "Multiplicar as possibilidades de cada etapa",
+        "Somar as possibilidades de cada etapa",
+        "Usar sempre fatorial",
+        "Dividir as possibilidades pela primeira etapa"
+      ]
+    },
+    {
+      "pergunta": "23. Quantas ordens de chegada tem uma corrida com 8 esquiadores sem empate?",
+      "respostas": [
+        "8! (fatorial)",
+        "C(8, 2)",
+        "8 x 2",
+        "8^8"
+      ]
+    },
+    {
+      "pergunta": "24. Qual é o teste que a pergunta \"trocar a ordem muda o resultado?\" decide?",
+      "respostas": [
+        "Se usa arranjo (muda) ou combinação (não muda)",
+        "Se a variável e discreta ou contínua",
+        "Se a distribuição e binomial ou não",
+        "Se o evento e impossível ou certo"
+      ]
+    },
+    {
+      "pergunta": "25. Em uma tabela de contingência, \"A e B\" se calcula como:",
+      "respostas": [
+        "Célula do cruzamento dividida pelo total geral",
+        "Soma de A e B dividida pelo total geral",
+        "Célula do cruzamento dividida pelo total de B",
+        "Total de A dividido pelo total de B"
+      ]
+    },
+    {
+      "pergunta": "26. Em uma tabela de contingência, \"A ou B\" se calcula como:",
+      "respostas": [
+        "Total de A + total de B - célula do cruzamento, dividido pelo total geral",
+        "Total de A + total de B, dividido pelo total geral",
+        "Célula do cruzamento dividida pelo total geral",
+        "Total de A x total de B, dividido pelo total geral"
+      ]
+    },
+    {
+      "pergunta": "27. Em uma tabela de contingência, \"A dado B\" se calcula como:",
+      "respostas": [
+        "Célula do cruzamento dividida pelo total de B (o universo passa a ser só B)",
+        "Célula do cruzamento dividida pelo total geral",
+        "Total de A dividido pelo total geral",
+        "Célula do cruzamento dividida pelo total de A"
+      ]
+    },
+    {
+      "pergunta": "28. Na tabela de canhotos (113 canhotas, 475 mulheres, 50 mulheres canhotas, total 1000), \"canhota ou mulher\" é: (113 + 475 - ?) / 1000. O que falta?",
+      "respostas": [
+        "50",
+        "63",
+        "525",
+        "0"
+      ]
+    },
+    {
+      "pergunta": "29. Quais são as duas condições de uma distribuição discreta de probabilidade válida?",
+      "respostas": [
+        "Cada P(x) entre 0 e 1, e soma das P(x) igual a 1",
+        "Cada P(x) maior que 1, e soma igual a 0",
+        "Soma das P(x) igual a 100",
+        "Todas as P(x) iguais entre si"
+      ]
+    },
+    {
+      "pergunta": "30. A tabela traz frequências (e não probabilidades). Qual é o primeiro passo para achar P(x)?",
+      "respostas": [
+        "Dividir cada frequência pela soma de todas as frequências",
+        "Multiplicar cada frequência por x",
+        "Somar as frequências ao quadrado",
+        "Subtrair a menor frequência de todas"
+      ]
+    },
+    {
+      "pergunta": "31. Na distribuição, P(X > 3) significa:",
+      "respostas": [
+        "Somar as probabilidades dos valores maiores que 3, sem incluir o 3",
+        "Somar as probabilidades dos valores de 3 em diante, incluindo o 3",
+        "Somar as probabilidades dos valores até 3",
+        "Usar apenas P(3)"
+      ]
+    },
+    {
+      "pergunta": "32. Uma variável é discreta quando:",
+      "respostas": [
+        "Seus valores podem ser contados",
+        "Seus valores são medidos em um intervalo",
+        "Seus valores são sempre decimais",
+        "Ela não tem probabilidades"
+      ]
+    },
+    {
+      "pergunta": "33. Probabilidade empírica é:",
+      "respostas": [
+        "A frequência relativa observada: f / n",
+        "O número de casos favoraveis dividido por todos os casos igualmente provaveis",
+        "Sempre igual a 0,5",
+        "O complemento da teórica"
+      ]
+    },
+    {
+      "pergunta": "34. Qual é a probabilidade de um evento impossível e de um evento certo?",
+      "respostas": [
+        "0 e 1",
+        "1 e 0",
+        "0 e 0,5",
+        "-1 e 1"
+      ]
+    },
+    {
+      "pergunta": "35. Pela Lei dos Grandes Números, com muitas repetições:",
+      "respostas": [
+        "A probabilidade empírica se aproxima da teórica",
+        "A probabilidade teórica passa a ser igual a 1",
+        "A probabilidade empírica se afasta da teórica",
+        "Todos os resultados ficam iguais"
+      ]
+    },
+    {
+      "pergunta": "36. Qual destas NÃO é condição de um experimento binomial?",
+      "respostas": [
+        "As tentativas dependem umas das outras",
+        "Número fixo de tentativas",
+        "Apenas dois resultados: sucesso ou fracasso",
+        "Probabilidade de sucesso constante"
+      ]
+    },
+    {
+      "pergunta": "37. Retirar 3 bolinhas de uma jarra SEM reposição e contar as vermelhas. É binomial?",
+      "respostas": [
+        "Não, pois a probabilidade de sucesso muda a cada retirada",
+        "Sim, pois há dois resultados possíveis",
+        "Sim, pois n = 3 e fixo",
+        "Sim, desde que p seja menor que 0,5"
+      ]
+    },
+    {
+      "pergunta": "38. Na binomial, \"sucesso\" é:",
+      "respostas": [
+        "O que a pergunta está contando, mesmo que seja algo ruim",
+        "Sempre o resultado bom",
+        "Sempre o evento mais provável",
+        "O evento com p maior que 0,5"
+      ]
+    },
+    {
+      "pergunta": "39. O enunciado diz que 68% dos adultos NÃO têm problema para dormir, e pergunta sobre quem TEM. Qual é o p?",
+      "respostas": [
+        "0,32",
+        "0,68",
+        "0,50",
+        "1,32"
+      ]
+    },
+    {
+      "pergunta": "40. Na binomial, \"pelo menos 1\" se calcula como:",
+      "respostas": [
+        "1 - P(0)",
+        "P(1)",
+        "P(0) + P(1)",
+        "1 - P(1)"
+      ]
+    },
+    {
+      "pergunta": "41. Na binomial, \"no máximo 2\" se calcula como:",
+      "respostas": [
+        "P(0) + P(1) + P(2)",
+        "P(2)",
+        "P(1) + P(2)",
+        "1 - P(2)"
+      ]
+    },
+    {
+      "pergunta": "42. Na binomial, \"mais de 2\" se calcula como:",
+      "respostas": [
+        "1 - (P(0) + P(1) + P(2))",
+        "P(0) + P(1) + P(2)",
+        "P(2)",
+        "1 - P(2)"
+      ]
+    },
+    {
+      "pergunta": "43. Na binomial, \"menos de 3\" se calcula como:",
+      "respostas": [
+        "P(0) + P(1) + P(2)",
+        "P(0) + P(1) + P(2) + P(3)",
+        "P(3)",
+        "1 - P(3)"
+      ]
+    },
+    {
+      "pergunta": "44. Quanto vale C(5, 2)?",
+      "respostas": [
+        "10",
+        "20",
+        "25",
+        "7"
+      ]
+    },
+    {
+      "pergunta": "45. Quanto vale 5!?",
+      "respostas": [
+        "120",
+        "25",
+        "60",
+        "15"
+      ]
+    },
+    {
+      "pergunta": "46. Quanto vale C(20, 4)?",
+      "respostas": [
+        "4845",
+        "116280",
+        "80",
+        "1140"
+      ]
+    },
+    {
+      "pergunta": "47. Completar: P(4 entre 20, exatamente 3 médicos de 14) = C(14, 3) x C(6, 1) / ? . O que vai no denominador?",
+      "respostas": [
+        "C(20, 4)",
+        "C(14, 3)",
+        "C(6, 1)",
+        "20 x 4"
+      ]
+    },
+    {
+      "pergunta": "48. Completar: P(dois analistas) = C(4, 2) x C(6, 2) / ? , para 4 pessoas escolhidas entre 10. Quanto vale o denominador?",
+      "respostas": [
+        "210",
+        "5040",
+        "24",
+        "40"
+      ]
+    },
+    {
+      "pergunta": "49. Código de 3 dígitos (0 a 9) com repetição: quantos códigos existem?",
+      "respostas": [
+        "1000",
+        "720",
+        "100",
+        "30"
+      ]
+    },
+    {
+      "pergunta": "50. Fila de 8 pessoas: P(Neco e Liu juntos) = 2 x 7! / 8! = ?",
+      "respostas": [
+        "0,25",
+        "0,125",
+        "0,5",
+        "0,75"
+      ]
+    },
+    {
+      "pergunta": "51. Vitamina com 4 frutas entre 7, contendo goiaba: C(6, 3) / C(7, 4) = ?",
+      "respostas": [
+        "20 / 35",
+        "15 / 35",
+        "6 / 35",
+        "35 / 20"
+      ]
+    },
+    {
+      "pergunta": "52. Distribuição com x = 1 e 2, P(1) = 0,4 e P(2) = 0,6. Qual é a média?",
+      "respostas": [
+        "1,6",
+        "1,5",
+        "1,0",
+        "2,0"
+      ]
+    },
+    {
+      "pergunta": "53. Distribuição com P(4) = 0,26, P(5) = 0,31 e P(6) = 0,18. Quanto vale P(X > 3), considerando que esses são os únicos valores acima de 3?",
+      "respostas": [
+        "0,75",
+        "0,49",
+        "0,57",
+        "1,00"
+      ]
+    },
+    {
+      "pergunta": "54. Binomial com n = 10 e p = 0,3. Qual é a média?",
+      "respostas": [
+        "3",
+        "7",
+        "2,1",
+        "10"
+      ]
+    },
+    {
+      "pergunta": "55. Binomial com n = 5 e p = 0,25. Qual é a variância?",
+      "respostas": [
+        "0,9375",
+        "1,25",
+        "0,25",
+        "0,75"
+      ]
+    },
+    {
+      "pergunta": "56. Binomial com média 3,2 e desvio padrão 1,5. Qual é o intervalo de valores usuais (mu - 2 sigma até mu + 2 sigma)?",
+      "respostas": [
+        "0,2 até 6,2",
+        "1,7 até 4,7",
+        "-1,3 até 7,7",
+        "3,2 até 6,2"
+      ]
+    },
+    {
+      "pergunta": "57. Binomial com n = 3 e p = 0,3. Quanto vale P(X = 0)?",
+      "respostas": [
+        "0,343",
+        "0,027",
+        "0,210",
+        "0,657"
+      ]
+    },
+    {
+      "pergunta": "58. Binomial com n = 3 e p = 0,3. Quanto vale P(X maior ou igual a 1), usando o complemento de P(0) = 0,343?",
+      "respostas": [
+        "0,657",
+        "0,343",
+        "0,973",
+        "0,300"
+      ]
+    },
+    {
+      "pergunta": "59. Armadilha: a tabela traz contagens. O que fazer antes de calcular o valor esperado?",
+      "respostas": [
+        "Transformar as frequências em probabilidades",
+        "Somar as frequências ao quadrado",
+        "Usar as frequências direto como P(x)",
+        "Ignorar o total"
+      ]
+    },
+    {
+      "pergunta": "60. Armadilha: \"maior que 3\" e \"no máximo 3\" diferem em:",
+      "respostas": [
+        "\"Maior que 3\" não inclui o 3; \"no máximo 3\" inclui",
+        "Os dois incluem o 3",
+        "Nenhum inclui o 3",
+        "\"Maior que 3\" inclui o 3; \"no máximo 3\" não inclui"
+      ]
+    },
+    {
+      "pergunta": "61. Checklist: o que escrever ANTES de aplicar a fórmula da binomial?",
+      "respostas": [
+        "n, p, q e x",
+        "Apenas o valor de x",
+        "Apenas a média",
+        "O histograma completo"
+      ]
+    },
+    {
+      "pergunta": "62. Checklist: ao terminar a questão de distribuição, o que fazer com o resultado?",
+      "respostas": [
+        "Interpretar em uma frase do contexto do enunciado",
+        "Arredondar para número inteiro",
+        "Apagar as contas intermediarias",
+        "Converter tudo para porcentagem"
+      ]
+    },
+    {
+      "pergunta": "63. Checklist: ao ver \"valores incomuns\", qual é o passo?",
+      "respostas": [
+        "Calcular mu e sigma, os limites mu - 2 sigma e mu + 2 sigma, e listar os inteiros fora do intervalo",
+        "Listar os valores com maior probabilidade",
+        "Somar todas as probabilidades da tabela",
+        "Dividir mu por sigma"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+	"1": [
+		{
+			"pergunta": "1. Pedido tem chave estrangeira para Cliente, e Cliente tem chave estrangeira para Vendedor. Qual é a ordem correta para criar as tabelas?",
+			"Explicacao": "Cria-se primeiro quem é referenciado. Vendedor não depende de ninguém, depois vem Cliente, e Pedido por último.",
+			"respostas": [
+				"Vendedor, depois Cliente, depois Pedido",
+				"Pedido, depois Cliente, depois Vendedor",
+				"Cliente, depois Pedido, depois Vendedor",
+				"A ordem não importa, o SQL Server organiza sozinho"
+			]
+		},
+		{
+			"pergunta": "2. O que faz where cd_armazem = 1 or cd_armazem = 2?",
+			"Explicacao": "O or aceita a linha se pelo menos uma condição for verdadeira. Traz as peças do armazém 1 e as do armazém 2.",
+			"respostas": [
+				"Traz peças do armazém 1 e também as do armazém 2",
+				"Traz só peças que estão nos dois armazéns ao mesmo tempo",
+				"Traz só peças do armazém 1, e o 2 é ignorado",
+				"Dá erro, porque a mesma coluna não pode repetir"
+			]
+		},
+		{
+			"pergunta": "3. Qual é a forma correta de buscar peças dos armazéns 1, 2 e 4?",
+			"Explicacao": "O in compara com uma lista de valores. Escrever cd_armazem = 1, 2, 4 ou cd_armazem = 1 or 2 está errado: cada comparação precisa da coluna.",
+			"respostas": [
+				"where cd_armazem in (1, 2, 4)",
+				"where cd_armazem = 1, 2, 4",
+				"where cd_armazem = 1 or 2 or 4",
+				"where cd_armazem between (1, 2, 4)"
+			]
+		},
+		{
+			"pergunta": "4. O que faz where nm_cliente like 'Loja%'?",
+			"Explicacao": "O like compara parte do texto, e o % é o curinga para qualquer sequência. 'Loja%' pega o que começa com Loja.",
+			"respostas": [
+				"Traz clientes cujo nome começa com Loja",
+				"Traz clientes cujo nome termina com Loja",
+				"Traz clientes cujo nome é exatamente Loja",
+				"Traz clientes que não têm Loja no nome"
+			]
+		},
+		{
+			"pergunta": "5. Como testar corretamente se a coluna ds_email está vazia?",
+			"Explicacao": "Nulo não é um valor, então não se compara com =. O teste certo é is null, e para o contrário, is not null.",
+			"respostas": [
+				"where ds_email is null",
+				"where ds_email = null",
+				"where ds_email = ''",
+				"where ds_email == null"
+			]
+		},
+		{
+			"pergunta": "6. O que faz where vl_peca between 5 and 20?",
+			"Explicacao": "O between traz valores dentro da faixa, incluindo os dois extremos. Peças de 5 e de 20 entram.",
+			"respostas": [
+				"Traz peças de 5 a 20, incluindo o 5 e o 20",
+				"Traz peças de 5 a 20, sem incluir o 5 nem o 20",
+				"Traz peças acima de 5 e abaixo de 20, sem os extremos",
+				"Traz peças que valem exatamente 5 ou exatamente 20"
+			]
+		},
+		{
+			"pergunta": "7. Qual é a ordem do resultado quando o select não tem asc nem desc no order by?",
+			"Explicacao": "Sem indicar a direção, vale a crescente, ou seja, asc: do menor para o maior e de A a Z.",
+			"respostas": [
+				"Crescente, como se fosse asc",
+				"Decrescente, como se fosse desc",
+				"A ordem em que as linhas foram inseridas",
+				"Aleatória, mudando a cada execução"
+			]
+		},
+		{
+			"pergunta": "8. O que faz order by vl_peca desc, ds_peca asc?",
+			"Explicacao": "Vírgula separa os critérios, e cada um tem a sua direção. Ordena pelo preço, e entre preços iguais, pelo nome de A a Z.",
+			"respostas": [
+				"Ordena pelo preço decrescente e desempata pelo nome crescente",
+				"Ordena pelo nome decrescente e desempata pelo preço crescente",
+				"Ordena só pelo preço, e o nome da peça é ignorado",
+				"Ordena pelo preço e depois pelo nome, ambos decrescentes"
+			]
+		},
+		{
+			"pergunta": "9. Qual consulta traz peças com estoque maior que zero, da mais cara para a mais barata?",
+			"Explicacao": "O where filtra as linhas e o order by vem por último, definindo a ordem do resultado.",
+			"respostas": [
+				"select * from Peca where qt_estoque > 0 order by vl_peca desc",
+				"select * from Peca order by vl_peca desc where qt_estoque > 0",
+				"select * from Peca where qt_estoque > 0 order by vl_peca asc",
+				"select * from Peca where vl_peca > 0 order by qt_estoque desc"
+			]
+		},
+		{
+			"pergunta": "10. Como alterar o preço e o estoque da mesma peça com um único update?",
+			"Explicacao": "O set aparece uma vez só, e as colunas são separadas por vírgula. Usar and no set está errado.",
+			"respostas": [
+				"update Peca set vl_peca = 4, qt_estoque = 12 where cd_peca = 1",
+				"update Peca set vl_peca = 4 and qt_estoque = 12 where cd_peca = 1",
+				"update Peca set vl_peca = 4 set qt_estoque = 12 where cd_peca = 1",
+				"update Peca set vl_peca = 4; qt_estoque = 12 where cd_peca = 1"
+			]
+		},
+		{
+			"pergunta": "11. O que acontece se você rodar update Peca set vl_peca = 4 sem o where?",
+			"Explicacao": "Sem where, o update vale para todas as linhas. Todas as peças passam a custar 4. Por isso confira antes com um select.",
+			"respostas": [
+				"Todas as peças da tabela passam a custar 4",
+				"Só a primeira peça da tabela passa a custar 4",
+				"O SQL Server recusa o comando e pede uma condição",
+				"Nenhuma peça muda até você confirmar com commit"
+			]
+		},
+		{
+			"pergunta": "12. O que acontece se você rodar delete from Pedido sem o where?",
+			"Explicacao": "Sem where, o delete apaga todas as linhas. A tabela continua existindo, só que vazia. Sem transação, não há como voltar.",
+			"respostas": [
+				"Apaga todas as linhas, e a tabela continua existindo",
+				"Apaga a tabela inteira, com estrutura e dados",
+				"Apaga só a última linha inserida na tabela",
+				"O SQL Server recusa o comando por falta de condição"
+			]
+		},
+		{
+			"pergunta": "13. Você tenta apagar um Cliente que ainda tem Pedidos. O que acontece e o que se deve fazer?",
+			"Explicacao": "A chave estrangeira impede apagar o pai com filho ligado. Para apagar, vai-se na ordem inversa da criação: filho primeiro, pai depois.",
+			"respostas": [
+				"Dá erro, e se apagam os pedidos antes do cliente",
+				"Dá erro, e se apaga o cliente com o drop table",
+				"Apaga normalmente, e os pedidos ficam sem cliente",
+				"Apaga normalmente, e os pedidos somem automaticamente"
+			]
+		},
+		{
+			"pergunta": "14. Qual é o jeito mais seguro de rodar um update ou delete?",
+			"Explicacao": "Primeiro rode um select com o mesmo where e veja quais linhas aparecem. Se forem as certas, troque o select pelo update ou delete.",
+			"respostas": [
+				"Rodar antes um select com o mesmo where e conferir as linhas",
+				"Rodar sem where e depois apagar o que estiver errado",
+				"Rodar com o where e conferir só no dia seguinte",
+				"Rodar duas vezes, para o SQL Server confirmar a alteração"
+			]
+		},
+		{
+			"pergunta": "15. O que faz o comando begin transaction?",
+			"Explicacao": "Abre uma transação: os comandos seguintes ainda não são definitivos até você dar commit ou rollback.",
+			"respostas": [
+				"Abre uma transação, e as mudanças ainda não são definitivas",
+				"Grava definitivamente tudo o que foi feito até aqui",
+				"Desfaz tudo o que foi feito desde que a consulta abriu",
+				"Cria uma cópia do banco para testar os comandos"
+			]
+		},
+		{
+			"pergunta": "16. O que faz o comando commit?",
+			"Explicacao": "O commit confirma a transação: tudo o que foi feito desde o begin transaction passa a ser gravado de forma definitiva.",
+			"respostas": [
+				"Grava de forma definitiva tudo que a transação fez",
+				"Desfaz tudo que a transação fez até agora",
+				"Abre uma nova transação para os próximos comandos",
+				"Salva o arquivo da consulta no computador"
+			]
+		},
+		{
+			"pergunta": "17. O que faz o comando rollback?",
+			"Explicacao": "O rollback desfaz tudo o que foi feito desde o begin transaction, e o banco volta ao estado anterior.",
+			"respostas": [
+				"Desfaz tudo que foi feito desde o begin transaction",
+				"Grava de forma definitiva o que foi feito até aqui",
+				"Desfaz só o último comando executado na transação",
+				"Apaga as linhas que foram inseridas no dia"
+			]
+		},
+		{
+			"pergunta": "18. Você rodou begin transaction, um update errado e depois commit. É possível voltar com rollback?",
+			"Explicacao": "Depois do commit a transação já foi gravada. Não há mais o que desfazer. Por isso, confira o resultado antes de dar commit.",
+			"respostas": [
+				"Não, porque o commit já gravou de forma definitiva",
+				"Sim, o rollback desfaz também o que foi confirmado",
+				"Sim, mas só se for dentro do mesmo minuto",
+				"Não, porque o rollback só funciona em comandos de insert"
+			]
+		},
+		{
+			"pergunta": "19. Você rodou begin transaction e um update sem where. Ao conferir, viu que todas as linhas mudaram. O que fazer?",
+			"Explicacao": "Como a transação continua aberta, o rollback desfaz a mudança e o banco volta ao que era. Esse é o motivo de usar transação para testar.",
+			"respostas": [
+				"Rodar o rollback para desfazer tudo",
+				"Rodar o commit para que o SQL Server corrija",
+				"Rodar o update de novo com o where certo",
+				"Rodar o drop table e recriar a tabela"
+			]
+		},
+		{
+			"pergunta": "20. O que pode acontecer se você deixar uma transação aberta, sem commit nem rollback?",
+			"Explicacao": "Uma transação aberta segura as linhas, e outras consultas podem ficar esperando. Sempre feche o que abriu.",
+			"respostas": [
+				"As linhas ficam travadas e outras consultas podem esperar",
+				"Tudo é gravado sozinho depois de alguns minutos",
+				"Tudo é desfeito sozinho assim que o SSMS fecha o arquivo",
+				"O SQL Server apaga a tabela para liberar espaço"
+			]
+		},
+		{
+			"pergunta": "21. O que faz um inner join entre Pedido e Cliente?",
+			"Explicacao": "O inner join traz só as linhas que têm par nas duas tabelas. Cliente sem pedido e pedido sem cliente ficam de fora.",
+			"respostas": [
+				"Traz apenas linhas que têm correspondência nas duas tabelas",
+				"Traz todas as linhas de Pedido, mesmo sem cliente",
+				"Traz todas as linhas de Cliente, mesmo sem pedido",
+				"Traz todas as linhas das duas tabelas, com ou sem par"
+			]
+		},
+		{
+			"pergunta": "22. O que faz um left join de Cliente com Pedido?",
+			"Explicacao": "O left join traz toda a tabela da esquerda, e onde não há par o lado direito vem NULL. Aqui, clientes sem pedido aparecem.",
+			"respostas": [
+				"Traz todos os clientes, e onde não há pedido vem NULL",
+				"Traz todos os pedidos, e onde não há cliente vem NULL",
+				"Traz só os clientes que têm pelo menos um pedido",
+				"Traz os clientes e pedidos, mas sem nenhum NULL"
+			]
+		},
+		{
+			"pergunta": "23. O que faz um full join entre duas tabelas?",
+			"Explicacao": "O full join traz todas as linhas das duas tabelas. Onde não há par, o lado que falta vem NULL.",
+			"respostas": [
+				"Traz todas as linhas das duas tabelas, com ou sem par",
+				"Traz só as linhas que existem nas duas tabelas",
+				"Traz só as linhas que existem na tabela da esquerda",
+				"Traz só as linhas que não têm par em nenhuma tabela"
+			]
+		},
+		{
+			"pergunta": "24. Qual é o join correto entre Pedido e Cliente, que se ligam pelo cd_cliente?",
+			"Explicacao": "O on liga a chave estrangeira de uma tabela à chave primária da outra: Pedido.cd_cliente = Cliente.cd_cliente.",
+			"respostas": [
+				"from Pedido inner join Cliente on Pedido.cd_cliente = Cliente.cd_cliente",
+				"from Pedido inner join Cliente on Pedido.cd_pedido = Cliente.cd_cliente",
+				"from Pedido inner join Cliente where Pedido.cd_cliente = Cliente.cd_cliente",
+				"from Pedido inner join Cliente using cd_cliente"
+			]
+		},
+		{
+			"pergunta": "25. Qual join você usa para listar todos os clientes, inclusive os que nunca fizeram pedido?",
+			"Explicacao": "Para manter todo o lado de Cliente, ele precisa ser a tabela da esquerda de um left join. O inner join descartaria clientes sem pedido.",
+			"respostas": [
+				"from Cliente left join Pedido on Pedido.cd_cliente = Cliente.cd_cliente",
+				"from Cliente inner join Pedido on Pedido.cd_cliente = Cliente.cd_cliente",
+				"from Pedido left join Cliente on Pedido.cd_cliente = Cliente.cd_cliente",
+				"from Pedido inner join Cliente on Pedido.cd_cliente = Cliente.cd_cliente"
+			]
+		},
+		{
+			"pergunta": "26. O que faz count(*) em select count(*) from Peca?",
+			"Explicacao": "O count conta linhas. Com *, conta todas as linhas da tabela e devolve um único número.",
+			"respostas": [
+				"Conta quantas linhas existem na tabela Peca",
+				"Soma os valores de todas as colunas da tabela Peca",
+				"Mostra a quantidade de colunas que a tabela Peca tem",
+				"Conta só as peças que têm preço maior que zero"
+			]
+		},
+		{
+			"pergunta": "27. O que faz sum(qt_estoque)?",
+			"Explicacao": "O sum soma todos os valores da coluna. Aqui, devolve o total de peças em estoque, somando todas as linhas.",
+			"respostas": [
+				"Soma os valores de qt_estoque em todas as linhas",
+				"Conta quantas linhas têm estoque preenchido",
+				"Mostra o maior valor da coluna qt_estoque",
+				"Calcula a média da coluna qt_estoque"
+			]
+		},
+		{
+			"pergunta": "28. Qual é a diferença entre count(*) e count(ds_email)?",
+			"Explicacao": "count(*) conta todas as linhas. count(coluna) ignora as linhas em que aquela coluna é NULL.",
+			"respostas": [
+				"O count(ds_email) não conta as linhas em que o e-mail é NULL",
+				"O count(*) não conta as linhas em que algum campo é NULL",
+				"O count(ds_email) conta quantos e-mails diferentes existem",
+				"O count(ds_email) soma os caracteres de todos os e-mails"
+			]
+		},
+		{
+			"pergunta": "29. O que faz o group by em select cd_armazem, count(*) from Peca group by cd_armazem?",
+			"Explicacao": "O group by separa as linhas em grupos de mesmo valor, e a função é calculada uma vez por grupo. Resultado: uma linha por armazém, com a quantidade de peças.",
+			"respostas": [
+				"Mostra cada armazém com a quantidade de peças dele",
+				"Mostra só o total de peças, sem separar por armazém",
+				"Mostra só o armazém que tem mais peças cadastradas",
+				"Mostra as peças em ordem crescente de armazém"
+			]
+		},
+		{
+			"pergunta": "30. Por que select cd_armazem, count(*) from Peca, sem group by, dá erro?",
+			"Explicacao": "cd_armazem está solto no select, fora de função de agregação. Toda coluna assim precisa estar no group by.",
+			"respostas": [
+				"Porque cd_armazem está fora de função e fora do group by",
+				"Porque count(*) não pode ser usado junto com colunas",
+				"Porque o select exige um where quando usa count",
+				"Porque cd_armazem precisa estar em order by"
+			]
+		},
+		{
+			"pergunta": "31. Qual é a diferença entre where e having?",
+			"Explicacao": "O where filtra linhas antes de agrupar e não aceita função de agregação. O having filtra os grupos depois da conta e aceita.",
+			"respostas": [
+				"O where filtra linhas antes do agrupamento e o having filtra grupos depois",
+				"O where filtra grupos depois do agrupamento e o having filtra linhas antes",
+				"O where serve para números e o having serve só para textos",
+				"Os dois fazem o mesmo, e a diferença é só a velocidade"
+			]
+		},
+		{
+			"pergunta": "32. Qual consulta lista os armazéns que têm mais de 2 peças?",
+			"Explicacao": "A contagem só existe depois do agrupamento, então o filtro vai no having, depois do group by.",
+			"respostas": [
+				"select cd_armazem, count(*) from Peca group by cd_armazem having count(*) > 2",
+				"select cd_armazem, count(*) from Peca where count(*) > 2 group by cd_armazem",
+				"select cd_armazem, count(*) from Peca having count(*) > 2 group by cd_armazem",
+				"select cd_armazem, count(*) from Peca group by cd_armazem where count(*) > 2"
+			]
+		},
+		{
+			"pergunta": "33. Qual é a ordem correta das cláusulas em um select completo?",
+			"Explicacao": "A ordem é select, from, join com on, where, group by, having e order by. Decorar essa sequência evita muitos erros de sintaxe.",
+			"respostas": [
+				"select, from, join on, where, group by, having, order by",
+				"select, from, join on, group by, where, having, order by",
+				"select, from, where, join on, group by, order by, having",
+				"from, select, join on, where, having, group by, order by"
+			]
+		}
+	]
+}

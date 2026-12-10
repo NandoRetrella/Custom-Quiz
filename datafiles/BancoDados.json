@@ -1,0 +1,544 @@
+{
+    "1": [
+        {
+            "pergunta": "1. O que é um Banco de Dados (BD)?",
+            "respostas": [
+                "Um sistema responsável por armazenar, organizar e disponibilizar os dados usados por um sistema de informação",
+                "Um programa que só serve para criar gráficos",
+                "Uma linguagem de programação",
+                "Um tipo de arquivo de texto simples"
+            ]
+        },
+        {
+            "pergunta": "2. O que é um SGBD?",
+            "respostas": [
+                "O software que permite criar, ler, atualizar, apagar e proteger os dados de um banco",
+                "O conjunto de dados em si, já organizado em tabelas",
+                "Um sinônimo de \"Banco de Dados\"",
+                "Um tipo de linguagem de consulta"
+            ]
+        },
+        {
+            "pergunta": "3. Cite um exemplo real de SGBD.",
+            "respostas": [
+                "MySQL",
+                "HTML",
+                "Word",
+                "Excel"
+            ]
+        },
+        {
+            "pergunta": "4. Qual a principal característica de um Banco de Dados Relacional?",
+            "respostas": [
+                "Os dados se relacionam por meio de estruturas fixas (tabelas), com consistência e integridade",
+                "Cada registro pode ter uma estrutura totalmente diferente",
+                "Não existe conceito de tabela",
+                "É sempre mais rápido que um banco não relacional em qualquer situação"
+            ]
+        },
+        {
+            "pergunta": "5. O que caracteriza um Banco de Dados Não Relacional (NoSQL)?",
+            "respostas": [
+                "Maior flexibilidade, trabalhando por agrupamento de dados (documentos\/coleções), com boa escalabilidade",
+                "Estrutura rígida e obrigatória para todos os registros",
+                "Uso exclusivo de chaves estrangeiras",
+                "Impossibilidade de armazenar grandes volumes de dados"
+            ]
+        },
+        {
+            "pergunta": "6. Em qual situação um banco relacional é mais indicado?",
+            "respostas": [
+                "Quando há necessidade de regras claras, consistência e muitas relações entre informações",
+                "Quando os dados variam muito de registro para registro",
+                "Quando o único objetivo é escalar rapidamente sem se importar com estrutura",
+                "Quando não existe necessidade de integridade entre os dados"
+            ]
+        },
+        {
+            "pergunta": "7. O que deve vir antes de qualquer linguagem ou ferramenta ao se construir um banco de dados?",
+            "respostas": [
+                "O planejamento (modelagem) dos dados",
+                "A escolha do SGBD",
+                "A escrita direta dos comandos SQL",
+                "A definição da paleta de cores do sistema"
+            ]
+        },
+        {
+            "pergunta": "8. Quais são as três etapas da modelagem de dados, na ordem correta?",
+            "respostas": [
+                "Conceitual → Lógico → Físico",
+                "Físico → Lógico → Conceitual",
+                "Lógico → Conceitual → Físico",
+                "Conceitual → Físico → Lógico"
+            ]
+        },
+        {
+            "pergunta": "9. O que define o Modelo Conceitual?",
+            "respostas": [
+                "A visão mais alta e abstrata, definindo o que existe e como se relaciona, próxima da linguagem humana",
+                "Tipos de dados específicos do SGBD escolhido",
+                "Índices e constraints",
+                "Comandos SQL já otimizados"
+            ]
+        },
+        {
+            "pergunta": "10. O que caracteriza o Modelo Lógico?",
+            "respostas": [
+                "Organiza os dados em tabelas, colunas, chaves primárias e estrangeiras, mas ainda independente de um SGBD específico",
+                "É a implementação real já pensando no SGBD específico",
+                "É apenas um desenho à mão sem nenhuma estrutura",
+                "Não considera colunas nem chaves"
+            ]
+        },
+        {
+            "pergunta": "11. O que caracteriza o Modelo Físico?",
+            "respostas": [
+                "É a implementação real, considerando o SGBD escolhido, tipos de dados específicos, índices e constraints",
+                "É totalmente abstrato e não tem relação com tecnologia",
+                "É o mesmo que o modelo conceitual",
+                "Só existe em bancos não relacionais"
+            ]
+        },
+        {
+            "pergunta": "12. Na modelagem de dados, o que corresponde a uma \"Tabela\" no banco físico?",
+            "respostas": [
+                "Objeto\/Entidade",
+                "Atributo",
+                "Domínio",
+                "Instância"
+            ]
+        },
+        {
+            "pergunta": "13. O que é uma Tupla (também chamada de Linha, Registro ou Instância)?",
+            "respostas": [
+                "Um item específico dentro da tabela",
+                "O nome da tabela",
+                "Uma característica armazenada, como nome ou e-mail",
+                "O conjunto de valores válidos de um atributo"
+            ]
+        },
+        {
+            "pergunta": "14. O que é um Atributo(Coluna ou campo)?",
+            "respostas": [
+                "Uma característica armazenada",
+                "O conjunto de todas as linhas de uma tabela",
+                "O identificador único de uma tabela",
+                "Um sinônimo de SGBD"
+            ]
+        },
+        {
+            "pergunta": "15. O que é o Domínio de um atributo?",
+            "respostas": [
+                "O conjunto de valores válidos que aquele atributo pode ter",
+                "O nome da tabela à qual o atributo pertence",
+                "A chave primária da tabela",
+                "O total de linhas existentes na tabela"
+            ]
+        },
+        {
+            "pergunta": "16. Qual a diferença entre Dado e Informação?",
+            "respostas": [
+                "Dado é um elemento isolado sem contexto; Informação é o conjunto de dados organizados que juntos fazem sentido",
+                "São exatamente a mesma coisa",
+                "Informação é sempre um número; dado é sempre um texto",
+                "Dado só existe em bancos relacionais"
+            ]
+        },
+        {
+            "pergunta": "17. O que é uma Chave Primária (PK)?",
+            "respostas": [
+                "A coluna (ou conjunto de colunas) que identifica de forma única e exclusiva cada linha de uma tabela",
+                "Uma coluna qualquer, sem função específica",
+                "Um atributo opcional que pode se repetir livremente",
+                "Uma chave usada apenas em bancos não relacionais"
+            ]
+        },
+        {
+            "pergunta": "18. Qual símbolo representa a Chave Primária nos diagramas estudados em aula?",
+            "respostas": [
+                "#",
+                "E",
+                "$",
+                "%"
+            ]
+        },
+        {
+            "pergunta": "19. O que é uma Chave Estrangeira (FK)?",
+            "respostas": [
+                "Uma coluna que referencia a chave primária de outra tabela, criando o vínculo entre elas",
+                "Uma coluna que identifica unicamente a própria tabela",
+                "Um valor que nunca pode se repetir em nenhuma tabela do banco",
+                "Um tipo de índice usado apenas em bancos não relacionais"
+            ]
+        },
+        {
+            "pergunta": "20. Qual símbolo representa a Chave Estrangeira nos diagramas estudados em aula?",
+            "respostas": [
+                "E",
+                "#",
+                "&",
+                "*"
+            ]
+        },
+        {
+            "pergunta": "21. Em um relacionamento 1:N, de qual lado a chave estrangeira normalmente fica?",
+            "respostas": [
+                "Do lado \"muitos\" (N)",
+                "Do lado \"um\"",
+                "Sempre nos dois lados ao mesmo tempo",
+                "Nunca aparece em nenhum dos lados"
+            ]
+        },
+        {
+            "pergunta": "22. O que é uma Chave Candidata?",
+            "respostas": [
+                "Uma chave que só existe em bancos não relacionais",
+                "A chave primária já escolhida da tabela",
+                "Qualquer atributo que pode ser PK, mas não foi escolhido",
+                "Uma chave que obrigatoriamente deve ser composta"
+            ]
+        },
+        {
+            "pergunta": "23. O que é uma Chave Concatenada (ou Composta)?",
+            "respostas": [
+                "Uma junção de duas ou mais colunas, quando uma não garante unicidade",
+                "Um sinônimo de chave estrangeira",
+                "Uma chave que nunca pode ser usada como PK",
+                "Um atributo que armazena apenas texto"
+            ]
+        },
+        {
+            "pergunta": "24. No padrão de nomenclatura de campos usado na disciplina, o que significa o prefixo \"cd_\"?",
+            "respostas": [
+                "Código",
+                "Descrição",
+                "Data",
+                "Quantidade"
+            ]
+        },
+        {
+            "pergunta": "25. O que significa o prefixo \"ds_\" no padrão de nomenclatura estudado?",
+            "respostas": [
+                "Descrição",
+                "Data",
+                "Dia",
+                "Sigla"
+            ]
+        },
+        {
+            "pergunta": "26. O que significa o prefixo \"ic_\" no padrão de nomenclatura estudado?",
+            "respostas": [
+                "Indicador (Verdadeiro\/Falso)",
+                "Indicador de código",
+                "Instância de campo",
+                "Item de cadastro"
+            ]
+        },
+        {
+            "pergunta": "27. O que significa o prefixo \"vl_\" no padrão de nomenclatura estudado?",
+            "respostas": [
+                "Valor monetário",
+                "Validação lógica",
+                "Volume",
+                "Variável local"
+            ]
+        },
+        {
+            "pergunta": "28. O que significa o prefixo \"qt_\" no padrão de nomenclatura estudado?",
+            "respostas": [
+                "Quantidade (não monetária)",
+                "Quantidade monetária",
+                "Qualidade do produto",
+                "Quantidade de tabelas"
+            ]
+        },
+        {
+            "pergunta": "29. O que significa o prefixo \"sg_\" no padrão de nomenclatura estudado?",
+            "respostas": [
+                "Sigla",
+                "Segunda via",
+                "Segurança",
+                "Sequência"
+            ]
+        },
+        {
+            "pergunta": "30. No fluxo de dados (DFD) estudado em aula, o que o símbolo \"+\" representa?",
+            "respostas": [
+                "Concatenação de atributos (\"e\"), um seguindo o outro",
+                "Um valor opcional",
+                "Múltipla ocorrência (de 1 a N vezes)",
+                "Uma chave estrangeira"
+            ]
+        },
+        {
+            "pergunta": "31. No fluxo de dados (DFD) estudado em aula, o que os parênteses \" ( ) \" representam?",
+            "respostas": [
+                "Valor opcional (o atributo pode não existir\/não ser preenchido)",
+                "Múltipla ocorrência",
+                "Concatenação de atributos",
+                "Chave primária"
+            ]
+        },
+        {
+            "pergunta": "32. No fluxo de dados (DFD) estudado em aula, o que as chaves \" { } \" representam?",
+            "respostas": [
+                "Múltipla ocorrência, de 1 a N vezes",
+                "Valor opcional",
+                "Um atributo obrigatório e único",
+                "O nome da tabela"
+            ]
+        },
+        {
+            "pergunta": "33. Quando um atributo aparece dentro de \" { } \" em um fluxo de dados, o que isso geralmente indica que ele vai se tornar depois, durante a modelagem?",
+            "respostas": [
+                "Uma tabela separada",
+                "Um índice",
+                "Um comentário no código",
+                "Uma constraint de unicidade"
+            ]
+        },
+        {
+            "pergunta": "34. Quais são os três componentes principais da modelagem de dados?",
+            "respostas": [
+                "Objetos, Atributos e Relacionamentos",
+                "Tabelas, Linhas e Colunas apenas",
+                "SGBD, SQL e Backup",
+                "Dado, Informação e Domínio"
+            ]
+        },
+        {
+            "pergunta": "35. Em um diagrama de modelagem, como um Objeto é representado?",
+            "respostas": [
+                "Por um retângulo com o nome no meio",
+                "Por um círculo vazio",
+                "Por uma seta",
+                "Por um losango"
+            ]
+        },
+        {
+            "pergunta": "36. Um relacionamento entre dois objetos, no diagrama de modelagem, só faz sentido existir quando:",
+            "respostas": [
+                "Há uma ação real conectando-os",
+                "Os dois objetos têm o mesmo número de atributos",
+                "Ambos possuem chave composta",
+                "Um dos dois não possui chave primária"
+            ]
+        },
+        {
+            "pergunta": "37. O que a Cardinalidade Mínima de um relacionamento indica?",
+            "respostas": [
+                "Se o relacionamento é obrigatório (1) ou não obrigatório (0)",
+                "Quantas tabelas existem no banco",
+                "O tipo de dado do atributo",
+                "Se a chave é primária ou estrangeira"
+            ]
+        },
+        {
+            "pergunta": "38. O que a Cardinalidade Máxima(uma ou várias) de um relacionamento indica?",
+            "respostas": [
+                "Quantas instâncias do outro lado podem participar",
+                "Se o atributo é opcional",
+                "O nome da tabela de resolução",
+                "O domínio do atributo"
+            ]
+        },
+        {
+            "pergunta": "39. O que significa a notação de cardinalidade (0,N)?",
+            "respostas": [
+                "Pode não ter nenhum, ou ter vários",
+                "Obrigatoriamente tem exatamente um",
+                "Obrigatoriamente tem pelo menos um, podendo ter vários",
+                "Pode não ter nenhum, ou ter no máximo um"
+            ]
+        },
+        {
+            "pergunta": "40. O que significa a notação de cardinalidade (1,1)?",
+            "respostas": [
+                "Obrigatoriamente tem exatamente um",
+                "Pode não ter nenhum, ou ter vários",
+                "Pode não ter nenhum, ou ter no máximo um",
+                "Obrigatoriamente tem pelo menos um, podendo ter vários"
+            ]
+        },
+        {
+            "pergunta": "41. Segundo a \"regra de ouro\" estudada, a cardinalidade pode ser \"N\" (muitos) nos dois lados ao mesmo tempo em um relacionamento direto?",
+            "respostas": [
+                "Não; quando isso parece acontecer, é preciso criar um objeto de resolução no meio",
+                "Sim, isso é comum e não exige nenhuma solução especial",
+                "Sim, mas apenas em bancos não relacionais",
+                "Não; nesse caso o relacionamento simplesmente é apagado"
+            ]
+        },
+        {
+            "pergunta": "42. O que é um Objeto de Resolução (ou Tabela Associativa)?",
+            "respostas": [
+                "Um novo objeto criado entre dois outros para absorver um relacionamento N:N, transformando-o em duas relações 1:N",
+                "Um objeto que só pode ter atributos numéricos",
+                "Um sinônimo de chave candidata",
+                "Um objeto que elimina a necessidade de chave primária nas outras tabelas"
+            ]
+        },
+        {
+            "pergunta": "43. Em um relacionamento N:N resolvido por um objeto de resolução, qual é a cardinalidade típica entre os objetos originais e o objeto de resolução?",
+            "respostas": [
+                "(1,1) de cada lado, em direção aos objetos originais",
+                "(0,N) de cada lado",
+                "(N,N) de cada lado",
+                "Não existe cardinalidade nesse caso"
+            ]
+        },
+        {
+            "pergunta": "44. Por que, no exemplo de Fornecedor\/Venda\/Produto, pode ser necessário criar uma PK própria (ex: cd_venda) no objeto de resolução, em vez de usar apenas as duas FKs como chave composta?",
+            "respostas": [
+                "Porque a combinação das duas FKs poderia gerar duplicidade, caso a mesma combinação ocorra em ocasiões diferentes",
+                "Porque toda tabela é proibida de ter chave composta",
+                "Porque chaves compostas não existem em bancos relacionais",
+                "Porque isso deixa a consulta SQL mais lenta"
+            ]
+        },
+        {
+            "pergunta": "45. O que é a Anomalia de Inserção?",
+            "respostas": [
+                "Quando não é possível cadastrar um dado novo porque ele depende da existência de outro",
+                "Quando um dado é apagado acidentalmente",
+                "Quando a mesma informação aparece repetida em várias linhas",
+                "Quando duas tabelas têm o mesmo nome"
+            ]
+        },
+        {
+            "pergunta": "46. O que é a Anomalia de Exclusão?",
+            "respostas": [
+                "Quando, ao apagar um registro, acaba-se apagando sem querer uma informação importante que estava \"junto\"",
+                "Quando não se consegue inserir um novo registro",
+                "Quando um atributo não tem domínio definido",
+                "Quando duas colunas têm o mesmo nome"
+            ]
+        },
+        {
+            "pergunta": "47. O que é a Anomalia de Atualização?",
+            "respostas": [
+                "Quando a mesma informação aparece repetida em várias linhas, exigindo atualização manual em todas elas",
+                "Quando um dado é inserido em duplicidade por engano do usuário",
+                "Quando a chave primária muda de valor sozinha",
+                "Quando não há relacionamento entre duas tabelas"
+            ]
+        },
+        {
+            "pergunta": "48. O que é normalização?",
+            "respostas": [
+                "Filtros sucessivos para resolver anomalias e organizar melhor o banco",
+                "Criação de índices para acelerar consultas",
+                "Definição do padrão de nomenclatura dos campos",
+                "Tradução de comandos SQL para outra linguagem"
+            ]
+        },
+        {
+            "pergunta": "49. As Formas Normais (1FN, 2FN, 3FN) devem ser aplicadas:",
+            "respostas": [
+                "Sempre em sequência, sem pular etapas",
+                "Em qualquer ordem, não importa",
+                "Apenas na última etapa do projeto",
+                "Somente em bancos não relacionais"
+            ]
+        },
+        {
+            "pergunta": "50. Qual é a regra da Primeira Forma Normal (1FN)?",
+            "respostas": [
+                "Cada atributo deve conter apenas um valor por vez",
+                "Toda tabela deve ter chave composta",
+                "Nenhum atributo pode depender de outro atributo",
+                "Toda tabela deve ter exatamente três colunas"
+            ]
+        },
+        {
+            "pergunta": "51. Em termos de programação, o que equivale a uma tabela estar fora da 1FN?",
+            "respostas": [
+                "Uma coluna guardar um Array ou List<> (múltiplos valores) em vez de um valor único",
+                "Uma tabela não ter nenhuma chave primária",
+                "Uma tabela ter mais de dez colunas",
+                "Uma tabela usar tipos de dado incorretos"
+            ]
+        },
+        {
+            "pergunta": "52. Qual é o pré-requisito para aplicar a Segunda Forma Normal (2FN)?",
+            "respostas": [
+                "A tabela estar em 1FN",
+                "A tabela estar em 3FN",
+                "A tabela não ter nenhuma chave estrangeira",
+                "A tabela ter apenas um atributo"
+            ]
+        },
+        {
+            "pergunta": "53. A regra da 2FN se aplica especificamente a quais tabelas?",
+            "respostas": [
+                "Tabelas com chave primária composta (formada por duas ou mais colunas)",
+                "Tabelas sem nenhuma chave primária",
+                "Tabelas que possuem apenas atributos numéricos",
+                "Todas as tabelas, sem exceção"
+            ]
+        },
+        {
+            "pergunta": "54. O que é uma \"dependência parcial\", problema que a 2FN resolve?",
+            "respostas": [
+                "Quando um atributo que não é chave depende apenas de uma parte da chave composta, e não da chave inteira",
+                "Quando uma tabela não tem nenhum atributo",
+                "Quando duas tabelas têm o mesmo nome de coluna",
+                "Quando um atributo depende de outro atributo que também não é chave"
+            ]
+        },
+        {
+            "pergunta": "55. Qual é o pré-requisito para aplicar a Terceira Forma Normal (3FN)?",
+            "respostas": [
+                "A tabela estar em 2FN",
+                "A tabela estar em 1FN apenas",
+                "A tabela não ter chave estrangeira",
+                "A tabela ter cardinalidade N:N"
+            ]
+        },
+        {
+            "pergunta": "56. O que é uma \"dependência transitiva\", problema que a 3FN resolve?",
+            "respostas": [
+                "Quando um atributo que não é chave depende de outro atributo que também não é chave, em vez de depender diretamente da chave primária",
+                "Quando uma coluna guarda mais de um valor ao mesmo tempo",
+                "Quando a chave primária é composta por mais de duas colunas",
+                "Quando não existe relacionamento entre duas tabelas"
+            ]
+        },
+        {
+            "pergunta": "57. No exemplo Funcionario(#cd_funcionario, nm_funcionario, cd_cargo, nm_cargo), por que essa tabela fere a 3FN?",
+            "respostas": [
+                "Porque nm_cargo depende de cd_cargo, que não é a chave primária da tabela (dependência transitiva)",
+                "Porque cd_funcionario não é único",
+                "Porque a tabela não tem nenhuma chave estrangeira",
+                "Porque nm_funcionario se repete em várias linhas"
+            ]
+        },
+        {
+            "pergunta": "58. Qual pergunta-chave ajuda a identificar se uma tabela fere a 1FN?",
+            "respostas": [
+                "\"Essa coluna guarda mais de um valor ao mesmo tempo?\"",
+                "\"Esse atributo depende diretamente da chave, ou de outro atributo que não é chave?\"",
+                "\"Esse atributo depende de toda a chave, ou só de uma parte dela?\"",
+                "\"Essa tabela tem chave estrangeira?\""
+            ]
+        },
+        {
+            "pergunta": "59. Qual pergunta-chave ajuda a identificar se uma tabela fere a 2FN?",
+            "respostas": [
+                "\"Esse atributo depende de toda a chave, ou só de uma parte dela?\"",
+                "\"Essa coluna guarda mais de um valor ao mesmo tempo?\"",
+                "\"Existe algum objeto de resolução nessa tabela?\"",
+                "\"Qual é o SGBD utilizado?\""
+            ]
+        },
+        {
+            "pergunta": "60. Qual pergunta-chave ajuda a identificar se uma tabela fere a 3FN?",
+            "respostas": [
+                "\"Esse atributo depende diretamente da chave, ou de outro atributo que não é chave?\"",
+                "\"Essa coluna guarda mais de um valor ao mesmo tempo?\"",
+                "\"A tabela tem cardinalidade (1,1)?\"",
+                "\"O atributo tem prefixo cd_ ou nm_?\""
+            ]
+        }
+    ]
+}

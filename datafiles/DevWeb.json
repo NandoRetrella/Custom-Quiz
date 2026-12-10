@@ -1,0 +1,751 @@
+{
+  "1": [
+    {
+      "pergunta": "1. O que é o HTML?",
+      "respostas": [
+        "Uma linguagem de marcação, responsável por estruturar e organizar conteúdo",
+        "Uma linguagem de programação com lógica condicional",
+        "Um banco de dados de páginas web",
+        "Uma linguagem exclusiva para estilização visual"
+      ]
+    },
+    {
+      "pergunta": "2. O código HTML é compilado ou interpretado pelo navegador?",
+      "respostas": [
+        "Interpretado diretamente pelo navegador, linha por linha, em tempo real",
+        "Compilado, precisando gerar um executável antes de rodar",
+        "Nenhum dos dois — o HTML não é processado",
+        "Compilado apenas em navegadores móveis"
+      ]
+    },
+    {
+      "pergunta": "3. O que é o W3C?",
+      "respostas": [
+        "O consórcio de empresas responsável por padronizar as tecnologias da web, como HTML e CSS",
+        "Um navegador específico",
+        "Uma linguagem de programação",
+        "Um framework de CSS"
+      ]
+    },
+    {
+      "pergunta": "4. Cite três empresas que fazem parte do consórcio W3C.",
+      "respostas": [
+        "Google, Apple e Microsoft",
+        "Sony, Nintendo e Sega",
+        "Netflix, Spotify e Amazon",
+        "Intel, AMD e Nvidia"
+      ]
+    },
+    {
+      "pergunta": "5. Qual a diferença entre uma tag pareada e uma tag não pareada?",
+      "respostas": [
+        "Tag pareada precisa ser aberta e fechada; tag não pareada não precisa de fechamento",
+        "Tag pareada não precisa ser fechada; tag não pareada precisa",
+        "Não existe diferença entre elas",
+        "Tag pareada só existe em CSS"
+      ]
+    },
+    {
+      "pergunta": "6. Qual das alternativas é um exemplo de tag não pareada, segundo o material?",
+      "respostas": [
+        "<imagem>",
+        "<negrito>texto</negrito>",
+        "<p>texto</p>",
+        "<a href=\"\">texto</a>"
+      ]
+    },
+    {
+      "pergunta": "7. Segundo as boas práticas (convenções) de HTML citadas no material, como as tags devem ser escritas?",
+      "respostas": [
+        "Sempre em minúsculas",
+        "Sempre em maiúsculas",
+        "Alternando maiúsculas e minúsculas",
+        "Não há convenção sobre isso"
+      ]
+    },
+    {
+      "pergunta": "8. O que a \"regra de aninhamento\" das boas práticas de HTML determina?",
+      "respostas": [
+        "Que a tag aberta por último deve ser fechada primeiro",
+        "Que tags nunca podem estar uma dentro da outra",
+        "Que todas as tags devem ser fechadas na mesma linha em que foram abertas",
+        "Que não existe ordem de fechamento"
+      ]
+    },
+    {
+      "pergunta": "9. O que as tags <h1> até <h6> representam?",
+      "respostas": [
+        "Cabeçalhos de nível, com hierarquia de importância dos assuntos",
+        "Parágrafos comuns, sem hierarquia",
+        "Apenas imagens de cabeçalho",
+        "Links de navegação"
+      ]
+    },
+    {
+      "pergunta": "10. Qual cabeçalho representa o maior nível de importância?",
+      "respostas": [
+        "<h1>",
+        "<h6>",
+        "<h3>",
+        "Todos têm a mesma importância"
+      ]
+    },
+    {
+      "pergunta": "11. O que a tag <ul> representa?",
+      "respostas": [
+        "Lista não ordenada, com marcadores (bolinhas)",
+        "Lista ordenada, com números",
+        "Um único item de lista",
+        "Um cabeçalho de nível 1"
+      ]
+    },
+    {
+      "pergunta": "12. O que a tag <ol> representa?",
+      "respostas": [
+        "Lista ordenada, com números",
+        "Lista não ordenada, com bolinhas",
+        "Um link externo",
+        "Uma tabela de dados"
+      ]
+    },
+    {
+      "pergunta": "13. Para que serve a tag <li>?",
+      "respostas": [
+        "Para separar/marcar cada item dentro de uma lista (<ul> ou <ol>)",
+        "Para criar links",
+        "Para definir a cor do texto",
+        "Para criar cabeçalhos"
+      ]
+    },
+    {
+      "pergunta": "14. Qual atributo da tag <a> define o destino do link?",
+      "respostas": [
+        "href",
+        "src",
+        "alt",
+        "target"
+      ]
+    },
+    {
+      "pergunta": "15. Se um link aponta para uma página dentro da mesma pasta do projeto, como o caminho pode ser escrito?",
+      "respostas": [
+        "De forma relativa, apenas com o nome do arquivo (ex: \"pagina.html\")",
+        "Sempre com o endereço completo (https://...)",
+        "Não é possível linkar arquivos da mesma pasta",
+        "Apenas usando o atributo src"
+      ]
+    },
+    {
+      "pergunta": "16. Quais dois atributos são essenciais na tag <img>?",
+      "respostas": [
+        "src e alt",
+        "href e target",
+        "name e id",
+        "type e value"
+      ]
+    },
+    {
+      "pergunta": "17. Para que serve o atributo alt na tag <img>?",
+      "respostas": [
+        "Para fornecer uma descrição da imagem, essencial para acessibilidade de deficientes visuais",
+        "Para definir o tamanho da imagem",
+        "Para linkar a imagem a outra página",
+        "Para definir a cor de fundo da imagem"
+      ]
+    },
+    {
+      "pergunta": "18. Qual a diferença entre <b> e <strong>?",
+      "respostas": [
+        "Visualmente são parecidos, mas <strong> carrega significado semântico de ênfase, lido de forma diferente por leitores de tela",
+        "Não existe diferença nenhuma, nem visual nem semântica",
+        "<b> só funciona dentro de tabelas",
+        "<strong> só pode ser usado em títulos"
+      ]
+    },
+    {
+      "pergunta": "19. Qual a diferença entre <i> e <em>?",
+      "respostas": [
+        "<i> é apenas visual (itálico); <em> carrega ênfase semântica na leitura, usada por leitores de tela",
+        "<i> só existe em CSS",
+        "<em> é usado exclusivamente para negrito",
+        "Não há diferença de uso entre elas"
+      ]
+    },
+    {
+      "pergunta": "20. Por que <strong> e <em> são preferíveis a <b> e <i> em contextos que envolvem acessibilidade?",
+      "respostas": [
+        "Porque carregam significado semântico, sendo lidos com ênfase por leitores de tela",
+        "Porque são mais rápidos de carregar",
+        "Porque têm cores diferentes por padrão",
+        "Porque não existe diferença real entre eles"
+      ]
+    },
+    {
+      "pergunta": "21. O que significa a sigla CSS?",
+      "respostas": [
+        "Cascading Style Sheets",
+        "Computer Style System",
+        "Creative Styling Software",
+        "Code Structure Sheets"
+      ]
+    },
+    {
+      "pergunta": "22. Qual a divisão de responsabilidades entre HTML e CSS?",
+      "respostas": [
+        "HTML cuida da estrutura e conteúdo; CSS cuida da aparência visual",
+        "HTML cuida da aparência visual; CSS cuida da estrutura e conteúdo",
+        "Ambos fazem exatamente a mesma coisa",
+        "CSS substitui totalmente o HTML"
+      ]
+    },
+    {
+      "pergunta": "23. Qual o melhor local para criar uma folha de estilos interna em uma página HTML?",
+      "respostas": [
+        "Dentro do <head>, usando a tag <style>",
+        "Dentro do <body>, no final da página",
+        "Fora da tag <html>",
+        "Dentro da tag <title>"
+      ]
+    },
+    {
+      "pergunta": "24. O conteúdo dentro da tag <style> é escrito em qual linguagem?",
+      "respostas": [
+        "CSS puro, não mais HTML",
+        "Continua sendo HTML normalmente",
+        "JavaScript",
+        "Uma mistura obrigatória de HTML e CSS"
+      ]
+    },
+    {
+      "pergunta": "25. Qual a estrutura básica de uma regra CSS?",
+      "respostas": [
+        "seletor { propriedade: valor; }",
+        "propriedade { seletor: valor; }",
+        "valor { seletor: propriedade; }",
+        "{ seletor propriedade valor }"
+      ]
+    },
+    {
+      "pergunta": "26. O que geralmente é usado como seletor em uma regra CSS básica?",
+      "respostas": [
+        "Uma tag do HTML (ex: p, h1, body)",
+        "Um número aleatório",
+        "Um arquivo de imagem",
+        "Um valor de cor"
+      ]
+    },
+    {
+      "pergunta": "27. Como aplicar a mesma regra CSS a múltiplos seletores de uma vez?",
+      "respostas": [
+        "Separando os seletores por vírgula dentro de uma única regra",
+        "Repetindo o bloco de regras várias vezes, um para cada seletor",
+        "Isso não é possível em CSS",
+        "Usando a tag <multi>"
+      ]
+    },
+    {
+      "pergunta": "28. O que a propriedade font-family: system-ui faz?",
+      "respostas": [
+        "Usa a fonte padrão já instalada no sistema do usuário",
+        "Define uma fonte específica que precisa ser baixada",
+        "Remove qualquer fonte da página",
+        "Define o tamanho da fonte"
+      ]
+    },
+    {
+      "pergunta": "29. Qual propriedade CSS define o tamanho da fonte?",
+      "respostas": [
+        "font-size",
+        "font-weight",
+        "font-style",
+        "font-family"
+      ]
+    },
+    {
+      "pergunta": "30. Como as cores podem ser definidas em CSS, segundo o material?",
+      "respostas": [
+        "Por nomes pré-definidos ou em código hexadecimal, usando #",
+        "Apenas por nomes pré-definidos, como \"red\"",
+        "Apenas em formato RGB numérico",
+        "As cores não podem ser customizadas em CSS"
+      ]
+    },
+    {
+      "pergunta": "31. No código hexadecimal de cores, o que #000000 representa?",
+      "respostas": [
+        "A cor preta, equivalente a R-G-B (00-00-00)",
+        "A cor branca",
+        "A cor vermelha",
+        "Não representa nenhuma cor válida"
+      ]
+    },
+    {
+      "pergunta": "32. Qual propriedade CSS controla a grossura (peso) da fonte?",
+      "respostas": [
+        "font-weight",
+        "font-size",
+        "font-color",
+        "font-thick"
+      ]
+    },
+    {
+      "pergunta": "33. De que duas formas o valor de font-weight pode ser definido?",
+      "respostas": [
+        "Com um número específico (ex: 900) ou com a palavra \"bold\"",
+        "Apenas com a palavra \"bold\"",
+        "Apenas com porcentagem",
+        "Apenas com valores em rem"
+      ]
+    },
+    {
+      "pergunta": "34. O que é uma pseudoclasse em CSS?",
+      "respostas": [
+        "Um seletor que aplica estilo baseado em um estado do elemento, como quando o mouse passa por cima",
+        "Um tipo de tag HTML",
+        "Um sinônimo de seletor de tipo",
+        "Uma forma de definir cores"
+      ]
+    },
+    {
+      "pergunta": "35. O que a pseudoclasse :hover faz?",
+      "respostas": [
+        "Aplica estilo quando o cursor do mouse está sobre o elemento",
+        "Aplica estilo permanentemente ao elemento",
+        "Aplica estilo apenas ao carregar a página",
+        "Remove o estilo do elemento"
+      ]
+    },
+    {
+      "pergunta": "36. O que a propriedade float faz, aplicada a uma imagem?",
+      "respostas": [
+        "Define a posição da imagem na tela (ex: alinhada à direita ou esquerda), permitindo o texto fluir ao redor",
+        "Deixa a imagem invisível",
+        "Define a cor de fundo da imagem",
+        "Remove a imagem do fluxo do documento sem nenhum efeito visual"
+      ]
+    },
+    {
+      "pergunta": "37. O que a propriedade margin controla?",
+      "respostas": [
+        "O espaço fora do elemento, entre ele e os elementos vizinhos",
+        "O espaço dentro do elemento, entre o conteúdo e a borda",
+        "A cor da borda",
+        "O tamanho da fonte"
+      ]
+    },
+    {
+      "pergunta": "38. O que a propriedade padding controla?",
+      "respostas": [
+        "O espaço dentro do elemento, entre o conteúdo e a borda",
+        "O espaço fora do elemento",
+        "A largura da borda apenas",
+        "A posição do elemento na página"
+      ]
+    },
+    {
+      "pergunta": "39. Ao definir margin: 10px 0 10px 20px; (quatro valores), em que ordem eles são aplicados?",
+      "respostas": [
+        "Topo, direita, baixo, esquerda (sentido horário)",
+        "Esquerda, topo, direita, baixo",
+        "Baixo, esquerda, topo, direita",
+        "Não existe ordem definida"
+      ]
+    },
+    {
+      "pergunta": "40. Ao definir margin com apenas dois valores, o que cada um representa?",
+      "respostas": [
+        "Topo/baixo e esquerda/direita",
+        "Apenas topo e apenas baixo",
+        "Apenas esquerda e apenas direita",
+        "Largura e altura da imagem"
+      ]
+    },
+    {
+      "pergunta": "41. O que a propriedade border define?",
+      "respostas": [
+        "A largura, o estilo e a cor da borda de um elemento",
+        "Apenas a cor de fundo do elemento",
+        "O espaçamento interno do elemento",
+        "A fonte utilizada no elemento"
+      ]
+    },
+    {
+      "pergunta": "42. Qual unidade de medida CSS é considerada absoluta, ou seja, não se adapta a configurações do usuário?",
+      "respostas": [
+        "px",
+        "%",
+        "rem",
+        "em"
+      ]
+    },
+    {
+      "pergunta": "43. Quais unidades de medida CSS são consideradas relativas?",
+      "respostas": [
+        "% e rem",
+        "px e pt",
+        "px e rem",
+        "Apenas px"
+      ]
+    },
+    {
+      "pergunta": "44. Qual a equivalência padrão entre px, % e rem no tamanho base do navegador?",
+      "respostas": [
+        "16px = 100% = 1rem",
+        "10px = 50% = 1rem",
+        "20px = 200% = 2rem",
+        "8px = 25% = 0,5rem"
+      ]
+    },
+    {
+      "pergunta": "45. Como se calcula o valor em rem a partir de um valor em px?",
+      "respostas": [
+        "Dividindo o valor em px pelo tamanho padrão da fonte (geralmente 16)",
+        "Multiplicando o valor em px por 16",
+        "Somando 16 ao valor em px",
+        "Não existe conversão entre essas unidades"
+      ]
+    },
+    {
+      "pergunta": "46. Segundo o material, qual unidade é a mais indicada para definir o tamanho de fonte do body?",
+      "respostas": [
+        "%, pois se adapta ao tamanho padrão do sistema do usuário",
+        "rem, sempre",
+        "px, por ser mais precisa",
+        "Nenhuma unidade deve ser definida no body"
+      ]
+    },
+    {
+      "pergunta": "47. Para os demais elementos da página (além do body), qual unidade é indicada como a melhor prática?",
+      "respostas": [
+        "rem",
+        "px",
+        "%",
+        "pt"
+      ]
+    },
+    {
+      "pergunta": "48. O que caracteriza um elemento de nível de bloco (block-level)?",
+      "respostas": [
+        "Ocupa a largura inteira da página",
+        "Ocupa apenas o espaço necessário e fica lado a lado com outros elementos",
+        "Nunca pode ser estilizado",
+        "Só existe dentro de formulários"
+      ]
+    },
+    {
+      "pergunta": "49. Cite dois exemplos de elementos de nível de bloco, segundo o material.",
+      "respostas": [
+        "h1 e p",
+        "input e textarea",
+        "a e span",
+        "img e label"
+      ]
+    },
+    {
+      "pergunta": "50. O que caracteriza um elemento de nível de linha (inline-level)?",
+      "respostas": [
+        "Ocupa seu próprio espaço, ficando lado a lado com outros elementos na mesma linha",
+        "Ocupa a largura inteira da página, sempre quebrando linha",
+        "Nunca pode receber estilo CSS",
+        "Só pode ser usado dentro de listas"
+      ]
+    },
+    {
+      "pergunta": "51. É possível mudar a categoria de exibição de um elemento (de bloco para linha, ou vice-versa)?",
+      "respostas": [
+        "Sim, usando a propriedade CSS display",
+        "Não, essa categoria é fixa e imutável",
+        "Sim, mas apenas em navegadores específicos",
+        "Sim, mas apenas removendo o elemento do HTML"
+      ]
+    },
+    {
+      "pergunta": "52. Qual valor de display transforma um elemento de bloco em elemento de linha?",
+      "respostas": [
+        "display: inline;",
+        "display: block;",
+        "display: none;",
+        "display: flex;"
+      ]
+    },
+    {
+      "pergunta": "53. Como funciona um seletor CSS baseado em atributo, como [name=\"exemplo\"]?",
+      "respostas": [
+        "Seleciona especificamente os elementos que possuem aquele atributo com aquele valor",
+        "Seleciona todos os elementos da página, sem distinção",
+        "Seleciona apenas tags <h1>",
+        "Não é uma sintaxe válida em CSS"
+      ]
+    },
+    {
+      "pergunta": "54. Qual o método padrão de envio de um <form>?",
+      "respostas": [
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE"
+      ]
+    },
+    {
+      "pergunta": "55. Qual a principal diferença entre os métodos GET e POST em um formulário?",
+      "respostas": [
+        "GET expõe os dados na URL; POST envia os dados no corpo da requisição, sem aparecer na URL",
+        "POST expõe os dados na URL; GET os esconde",
+        "Não existe diferença prática entre os dois",
+        "GET só funciona em formulários pequenos"
+      ]
+    },
+    {
+      "pergunta": "56. Ao usar o método POST em um formulário, o que precisa ser definido?",
+      "respostas": [
+        "Um destino para os dados, através do atributo action=\"\"",
+        "Nada além do método em si",
+        "Um atributo src=\"\" obrigatório",
+        "Um valor fixo no atributo type"
+      ]
+    },
+    {
+      "pergunta": "57. Para que serve a tag <input>?",
+      "respostas": [
+        "Para capturar dados fornecidos pelo usuário",
+        "Para exibir imagens estáticas",
+        "Para criar links de navegação",
+        "Para definir a hierarquia de títulos"
+      ]
+    },
+    {
+      "pergunta": "58. O que o atributo type=\"password\" faz em um <input>?",
+      "respostas": [
+        "Esconde os caracteres digitados pelo usuário",
+        "Exige que o campo tenha exatamente 8 caracteres",
+        "Torna o campo automaticamente preenchido",
+        "Impede que o usuário digite números"
+      ]
+    },
+    {
+      "pergunta": "59. Qual a diferença entre type=\"button\" e type=\"submit\"?",
+      "respostas": [
+        "button envia a ação sem nenhuma verificação; submit envia quando não há script de verificação local",
+        "São exatamente a mesma coisa",
+        "submit nunca envia dados",
+        "button só existe dentro de <textarea>"
+      ]
+    },
+    {
+      "pergunta": "60. O que type=\"reset\" faz em um formulário?",
+      "respostas": [
+        "Limpa todos os dados preenchidos no formulário",
+        "Envia os dados preenchidos para o servidor",
+        "Bloqueia o preenchimento do formulário",
+        "Transforma o campo em obrigatório"
+      ]
+    },
+    {
+      "pergunta": "61. Qual a vantagem de usar type=\"email\" ou type=\"tel\" em vez de type=\"text\"?",
+      "respostas": [
+        "Fazem verificação automática de formato válido e facilitam a digitação em dispositivos móveis",
+        "Nenhuma, funcionam exatamente igual",
+        "Impedem qualquer erro de digitação do usuário",
+        "Só funcionam em formulários enviados por GET"
+      ]
+    },
+    {
+      "pergunta": "62. Para que serve o atributo placeholder em um <input>?",
+      "respostas": [
+        "Exibe um texto de dica dentro da caixa enquanto ela está vazia",
+        "Define o valor final que será enviado ao servidor",
+        "Obriga o preenchimento do campo",
+        "Define o tamanho máximo de caracteres"
+      ]
+    },
+    {
+      "pergunta": "63. Para que serve o atributo required em um campo de formulário?",
+      "respostas": [
+        "Torna o preenchimento do campo obrigatório",
+        "Preenche o campo automaticamente",
+        "Limita o número de caracteres",
+        "Esconde o campo até ser clicado"
+      ]
+    },
+    {
+      "pergunta": "64. Para que serve o atributo maxlength?",
+      "respostas": [
+        "Trava o número máximo de caracteres que podem ser digitados",
+        "Define o tamanho visual da caixa de texto",
+        "Define a cor da borda do campo",
+        "Obriga o preenchimento do campo"
+      ]
+    },
+    {
+      "pergunta": "65. Para que serve o atributo autofocus?",
+      "respostas": [
+        "Faz com que a caixa de texto seja automaticamente selecionada ao carregar a página",
+        "Faz o campo ser preenchido automaticamente com um valor padrão",
+        "Impede que o campo seja editado",
+        "Oculta o campo até que outro seja preenchido"
+      ]
+    },
+    {
+      "pergunta": "66. Qual a função do atributo name em um campo de formulário?",
+      "respostas": [
+        "Garantir que a informação chegue identificada ao servidor",
+        "Definir a cor do texto",
+        "Definir o tamanho da fonte do campo",
+        "Servir apenas como comentário no código"
+      ]
+    },
+    {
+      "pergunta": "67. Qual a função do atributo id, geralmente com o mesmo valor do name?",
+      "respostas": [
+        "Permitir que a programação (ou o <label>) identifique e diferencie o elemento",
+        "Definir o destino do formulário",
+        "Definir o tipo de dado aceito",
+        "Servir como texto visível para o usuário"
+      ]
+    },
+    {
+      "pergunta": "68. O que caracteriza um botão do tipo radio?",
+      "respostas": [
+        "Obriga o usuário a marcar apenas uma opção dentro do grupo",
+        "Permite selecionar quantas opções o usuário quiser",
+        "Não pode ser usado dentro de um <fieldset>",
+        "Não precisa do atributo name"
+      ]
+    },
+    {
+      "pergunta": "69. Como diferentes botões de rádio são agrupados de forma que só um possa ser selecionado por vez?",
+      "respostas": [
+        "Usando o mesmo name em todos os botões do grupo",
+        "Usando o mesmo id em todos",
+        "Colocando todos dentro da mesma <label>",
+        "Não é necessário nenhum atributo especial"
+      ]
+    },
+    {
+      "pergunta": "70. O que caracteriza um botão do tipo checkbox?",
+      "respostas": [
+        "Permite selecionar entre nenhuma, uma ou várias opções",
+        "Obriga a seleção de exatamente uma opção",
+        "Só pode ser usado fora de formulários",
+        "Envia os dados automaticamente sem precisar de submit"
+      ]
+    },
+    {
+      "pergunta": "71. Para que serve a tag <fieldset>?",
+      "respostas": [
+        "Para agrupar visual e semanticamente um conjunto de campos relacionados em um formulário",
+        "Para criar um cabeçalho de página",
+        "Para definir a cor de fundo do formulário",
+        "Para substituir o <form>"
+      ]
+    },
+    {
+      "pergunta": "72. Qual tag é comumente usada junto ao <fieldset> para dar um título ao grupo de campos?",
+      "respostas": [
+        "<legend>",
+        "<title>",
+        "<caption>",
+        "<summary>"
+      ]
+    },
+    {
+      "pergunta": "73. Para que serve a tag <textarea>?",
+      "respostas": [
+        "Para criar uma caixa de texto com tamanho configurável, maior que o <input>",
+        "Para criar um botão de envio",
+        "Para exibir imagens",
+        "Para criar links"
+      ]
+    },
+    {
+      "pergunta": "74. Quais atributos definem o tamanho de um <textarea>, segundo o material?",
+      "respostas": [
+        "rows e cols",
+        "width e height obrigatoriamente",
+        "size e maxlength",
+        "type e value"
+      ]
+    },
+    {
+      "pergunta": "75. O que a tag <select> permite criar?",
+      "respostas": [
+        "Uma caixa com opções predefinidas para o usuário escolher",
+        "Uma caixa de texto livre",
+        "Um botão de envio",
+        "Uma imagem clicável"
+      ]
+    },
+    {
+      "pergunta": "76. Dentro de um <select>, qual tag define cada opção disponível?",
+      "respostas": [
+        "<option>",
+        "<li>",
+        "<input>",
+        "<item>"
+      ]
+    },
+    {
+      "pergunta": "77. Qual a função do atributo value dentro de uma tag <option>?",
+      "respostas": [
+        "Atribuir um valor diferente (geralmente mais simples) ao que é enviado ao servidor, distinto do texto exibido",
+        "Definir a cor do texto da opção",
+        "Tornar a opção obrigatória",
+        "Esconder a opção do usuário"
+      ]
+    },
+    {
+      "pergunta": "78. Qual a função da tag <label> em um formulário?",
+      "respostas": [
+        "Tornar um texto clicável, vinculando-o a um campo específico do formulário",
+        "Apenas exibir um texto decorativo, sem função prática",
+        "Definir o tipo de dado aceito por um campo",
+        "Substituir a necessidade de um <input>"
+      ]
+    },
+    {
+      "pergunta": "79. Como o <label> é vinculado ao campo correto de um formulário?",
+      "respostas": [
+        "Através do atributo for, que deve corresponder ao id do campo",
+        "Automaticamente, sem necessidade de nenhum atributo",
+        "Através do atributo href",
+        "Colocando o <label> dentro da tag <img>"
+      ]
+    },
+    {
+      "pergunta": "80. Qual a forma recomendada de usar uma biblioteca externa em um projeto, em vez de apenas colar um link de script?",
+      "respostas": [
+        "Baixar o arquivo da biblioteca e incluí-lo localmente no projeto",
+        "Sempre depender exclusivamente do link externo, sem exceções",
+        "Reescrever a biblioteca inteira manualmente",
+        "Não é possível usar bibliotecas externas em HTML"
+      ]
+    },
+    {
+      "pergunta": "81. Onde normalmente se cola um script de biblioteca externa, quando feito via link direto?",
+      "respostas": [
+        "No início do <head>, antes de qualquer outra tag",
+        "Antes do fechamento de </body> (ou </html>)",
+        "Dentro da tag <title>",
+        "Dentro de cada <input> individualmente"
+      ]
+    },
+    {
+      "pergunta": "82. Segundo as boas práticas de refatoração comentadas em aula, o que deve ser feito ao transformar uma folha de estilos interna em externa?",
+      "respostas": [
+        "Criar o arquivo .css e vinculá-lo ao HTML, organizando-o em uma pasta apropriada (ex: pasta \"css\")",
+        "Apagar todo o CSS do projeto",
+        "Colar o CSS diretamente dentro de cada tag usando o atributo style",
+        "Não é possível fazer essa transformação"
+      ]
+    },
+    {
+      "pergunta": "83. Segundo a atividade prática, ao refatorar um arquivo como o login.html, quais tags de formatação antiga devem ser removidas em favor do CSS?",
+      "respostas": [
+        "<p>, <b> e <br> usados apenas para formatação visual",
+        "<html>, <head> e <body>",
+        "<form> e <input>",
+        "<style> e <link>"
+      ]
+    }
+  ]
+}
