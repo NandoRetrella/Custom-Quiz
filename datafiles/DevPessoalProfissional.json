@@ -1,0 +1,644 @@
+{
+  "1": [
+    {
+      "pergunta": "1. Toda IES no Brasil é credenciada inicialmente como qual tipo?",
+      "respostas": [
+        "Faculdade",
+        "Centro Universitário",
+        "Universidade",
+        "Instituto Técnico"
+      ],
+      "Explicacao": "Todas as IES no Brasil começam obrigatoriamente como Faculdade, podendo evoluir depois para Centro Universitário ou Universidade."
+    },
+    {
+      "pergunta": "4. O que diferencia a Faculdade da Universidade quanto à criação de cursos novos?",
+      "respostas": [
+        "A Faculdade depende de autorização do MEC; a Universidade tem autonomia",
+        "Ambas dependem sempre de autorização prévia do MEC para tudo",
+        "Ambas têm autonomia total, sem qualquer tipo de restrição",
+        "Nenhuma das duas pode criar cursos novos sem lei do Congresso"
+      ],
+      "Explicacao": "A Faculdade não tem autonomia e precisa de autorização do MEC para criar cursos novos, enquanto a Universidade tem essa autonomia (exceto em áreas como Medicina)."
+    },
+    {
+      "pergunta": "5. O que é obrigatório para uma instituição ser reconhecida como Universidade?",
+      "respostas": [
+        "Oferecer ensino, pesquisa e extensão em todas as áreas do conhecimento",
+        "Ter apenas cursos voltados à área de Exatas e Engenharias",
+        "Ter no mínimo cem cursos de graduação reconhecidos pelo MEC",
+        "Não precisar de nenhum tipo de reconhecimento do MEC"
+      ],
+      "Explicacao": "Universidades são obrigadas a oferecer a tríade ensino, pesquisa e extensão em todas as áreas do conhecimento, o que não é exigido de Faculdades."
+    },
+    {
+      "pergunta": "7. Como são criadas as universidades federais no Brasil?",
+      "respostas": [
+        "Somente por lei, com aprovação do Congresso Nacional",
+        "Por decisão exclusiva do reitor",
+        "Por credenciamento automático",
+        "A partir de qualquer faculdade particular"
+      ],
+      "Explicacao": "Universidades federais só podem ser criadas por lei aprovada pelo Congresso Nacional."
+    },
+    {
+      "pergunta": "8. O que diferencia principalmente o Centro Universitário da Faculdade?",
+      "respostas": [
+        "Tem autonomia para criar cursos sem depender do MEC",
+        "Não pode oferecer graduação",
+        "É obrigado a oferecer só pós-graduação",
+        "Tem menos autonomia que a Faculdade"
+      ],
+      "Explicacao": "O Centro Universitário, diferente da Faculdade, tem autonomia para criar cursos novos sem depender de autorização do MEC."
+    },
+    {
+      "pergunta": "10. Segundo o Art. 207, a que princípio as universidades devem obedecer?",
+      "respostas": [
+        "Indissociabilidade entre ensino, pesquisa e extensão",
+        "Exclusividade do ensino, sem pesquisa",
+        "Dependência financeira total do governo",
+        "Cobrança de mensalidade única"
+      ],
+      "Explicacao": "O Art. 207 da Constituição Federal estabelece a indissociabilidade entre ensino, pesquisa e extensão nas universidades."
+    },
+    {
+      "pergunta": "11. Qual a função principal da Pesquisa na universidade?",
+      "respostas": [
+        "Gerar novos conhecimentos e formar pesquisadores",
+        "Cumprir apenas uma exigência burocrática",
+        "Substituir as aulas teóricas",
+        "Servir apenas para gerar lucro"
+      ],
+      "Explicacao": "A Pesquisa é responsável por gerar conhecimento novo, formar pesquisadores e retroalimentar a qualidade do ensino."
+    },
+    {
+      "pergunta": "12. Qual a função principal da Extensão universitária?",
+      "respostas": [
+        "Integrar a universidade com a sociedade, aplicando o conhecimento fora dela",
+        "Isolar a universidade do restante da comunidade ao redor",
+        "Substituir por completo os estágios obrigatórios do curso",
+        "Servir apenas como critério de nota para o ENADE"
+      ],
+      "Explicacao": "A Extensão leva o conhecimento acadêmico para fora da universidade, aplicando-o na sociedade por meio de projetos sociais e culturais."
+    },
+    {
+      "pergunta": "16. Quais são os três tipos de graduação reconhecidos no Brasil?",
+      "respostas": [
+        "Bacharelado, Licenciatura e Tecnológico",
+        "Bacharelado, Mestrado e Doutorado",
+        "Licenciatura, Especialização e MBA",
+        "Tecnológico, Pós e Extensão"
+      ],
+      "Explicacao": "Os três tipos de graduação reconhecidos no Brasil são Bacharelado, Licenciatura e Tecnólogo."
+    },
+    {
+      "pergunta": "17. Qual curso habilita o profissional a dar aulas na educação básica?",
+      "respostas": [
+        "Licenciatura",
+        "Bacharelado",
+        "Tecnológico",
+        "MBA"
+      ],
+      "Explicacao": "A Licenciatura é o curso que habilita o profissional a lecionar na educação básica."
+    },
+    {
+      "pergunta": "18. Qual a principal característica do curso Tecnológico?",
+      "respostas": [
+        "Dura de 2 a 3 anos, com foco prático em área específica",
+        "Dura de 4 a 6 anos, com foco amplo",
+        "Dura mais que o Bacharelado",
+        "Não tem duração definida"
+      ],
+      "Explicacao": "O curso Tecnólogo tem duração de 2 a 3 anos e foco prático em uma área específica, sendo mais curto e menos amplo que o Bacharelado."
+    },
+    {
+      "pergunta": "19. Qual a duração média de um curso de Bacharelado?",
+      "respostas": [
+        "4 a 6 anos",
+        "1 a 2 anos",
+        "2 a 3 anos",
+        "8 a 10 anos"
+      ],
+      "Explicacao": "O Bacharelado costuma durar entre 4 e 6 anos, oferecendo uma base teórica e prática ampla."
+    },
+    {
+      "pergunta": "20. O que caracteriza a Pós-Graduação Lato Sensu?",
+      "respostas": [
+        "Engloba Especialização e MBA, com foco prático",
+        "Engloba Mestrado e Doutorado",
+        "Exige defesa de tese",
+        "É reconhecida obrigatoriamente pela CAPES"
+      ],
+      "Explicacao": "A Pós-Graduação Lato Sensu engloba cursos de Especialização e MBA, voltados à aplicação prática no mercado de trabalho."
+    },
+    {
+      "pergunta": "21. O que caracteriza a Pós-Graduação Stricto Sensu?",
+      "respostas": [
+        "Engloba Mestrado e Doutorado, com foco em pesquisa",
+        "Engloba apenas cursos de especialização",
+        "Nunca exige dissertação",
+        "Tem duração menor que o Lato Sensu"
+      ],
+      "Explicacao": "A Pós-Graduação Stricto Sensu engloba Mestrado e Doutorado, com foco em pesquisa científica e docência."
+    },
+    {
+      "pergunta": "22. Qual titulação é conferida ao final de um curso Lato Sensu?",
+      "respostas": [
+        "Certificado de especialista",
+        "Título de mestre",
+        "Título de doutor",
+        "Nenhuma titulação"
+      ],
+      "Explicacao": "Ao final de um curso Lato Sensu, o aluno recebe um certificado de especialista."
+    },
+    {
+      "pergunta": "23. Quais órgãos precisam reconhecer os cursos Stricto Sensu?",
+      "respostas": [
+        "MEC e CAPES",
+        "Apenas o MEC",
+        "Apenas a CAPES",
+        "Nenhum órgão"
+      ],
+      "Explicacao": "Os cursos Stricto Sensu precisam ser reconhecidos tanto pelo MEC quanto pela CAPES."
+    },
+    {
+      "pergunta": "24. Qual a duração média do Mestrado e do Doutorado, respectivamente?",
+      "respostas": [
+        "2 anos e 4 a 5 anos",
+        "1 ano e 2 anos",
+        "6 meses e 1 ano",
+        "5 anos e 2 anos"
+      ],
+      "Explicacao": "O Mestrado costuma durar cerca de 2 anos, enquanto o Doutorado dura entre 4 e 5 anos."
+    },
+    {
+      "pergunta": "25. O Pós-Doutorado é considerado um grau acadêmico?",
+      "respostas": [
+        "Não, é um estágio de pesquisa avançada, sem novo diploma",
+        "Sim, é o grau mais alto",
+        "Sim, equivale ao dobro do doutorado",
+        "Não existe no Brasil"
+      ],
+      "Explicacao": "O Pós-Doutorado não é um grau acadêmico, e sim um estágio de pesquisa avançada realizado por quem já é doutor, sem conceder novo diploma."
+    },
+    {
+      "pergunta": "26. No Pós-Doutorado, existem aulas formais?",
+      "respostas": [
+        "Não, o foco é exclusivamente na pesquisa",
+        "Sim, estruturado como graduação",
+        "Sim, mas só em EaD",
+        "Depende da nota do ENADE"
+      ],
+      "Explicacao": "No Pós-Doutorado não há aulas formais; o foco é exclusivamente a produção de pesquisa."
+    },
+    {
+      "pergunta": "30. Quais cursos são vedados de serem ofertados a distância, segundo o decreto?",
+      "respostas": [
+        "Área de saúde e todas as licenciaturas",
+        "Apenas cursos de Exatas",
+        "Apenas Administração",
+        "Nenhum curso é vedado"
+      ],
+      "Explicacao": "É proibido oferecer EaD em Direito, Medicina, Enfermagem, Odontologia, Psicologia e em todas as licenciaturas."
+    },
+    {
+      "pergunta": "32. Segundo a Lei nº 11.788/2008, como o estágio é definido?",
+      "respostas": [
+        "Ato educativo escolar supervisionado, no ambiente de trabalho",
+        "Um emprego comum com carteira assinada",
+        "Uma atividade obrigatória em todo curso do Brasil",
+        "Um curso de especialização remunerado"
+      ],
+      "Explicacao": "A Lei nº 11.788/2008 define o estágio como ato educativo escolar supervisionado, realizado no ambiente de trabalho."
+    },
+    {
+      "pergunta": "36. O que é o ENADE?",
+      "respostas": [
+        "Avaliação do MEC que mede o desempenho dos estudantes de graduação",
+        "Um exame de admissão aplicado antes do ingresso na universidade",
+        "Um teste de proficiência aplicado apenas aos professores do curso",
+        "Um processo seletivo utilizado para conseguir vagas de estágio"
+      ],
+      "Explicacao": "O ENADE é a avaliação do MEC que mede o desempenho dos estudantes concluintes de graduação."
+    },
+    {
+      "pergunta": "37. De qual sistema maior o ENADE faz parte?",
+      "respostas": [
+        "SINAES",
+        "CAPES",
+        "ENEM",
+        "PPC"
+      ],
+      "Explicacao": "O ENADE faz parte do SINAES, o Sistema Nacional de Avaliação da Educação Superior."
+    },
+    {
+      "pergunta": "38. Quem é obrigado a participar do ENADE?",
+      "respostas": [
+        "Concluintes de cursos de áreas sorteadas anualmente pelo MEC",
+        "Todos os alunos, todos os anos",
+        "Apenas alunos do primeiro semestre",
+        "Apenas professores"
+      ],
+      "Explicacao": "O ENADE é obrigatório apenas para os concluintes das áreas sorteadas anualmente pelo MEC."
+    },
+    {
+      "pergunta": "39. O desempenho individual no ENADE afeta diretamente a obtenção do diploma?",
+      "respostas": [
+        "Não diretamente, mas a ausência injustificada impede a colação de grau",
+        "Sim, quem tira nota baixa não recebe diploma",
+        "Sim, substitui todas as provas do curso",
+        "Não tem nenhuma consequência"
+      ],
+      "Explicacao": "O desempenho individual do aluno no ENADE não reprova diretamente, mas a ausência injustificada impede a colação de grau."
+    },
+    {
+      "pergunta": "40. O que é o Conceito ENADE e a que indicador ele se liga?",
+      "respostas": [
+        "Compõe o Índice Geral de Cursos, usado na avaliação dos cursos",
+        "É a nota individual do aluno, sem relação com outros indicadores",
+        "É um certificado emitido apenas para universidades privadas",
+        "É usado exclusivamente para calcular bolsas de estudo"
+      ],
+      "Explicacao": "O resultado do ENADE gera o Conceito ENADE, que compõe o Índice Geral de Cursos, usado para avaliar o reconhecimento dos cursos."
+    },
+    {
+      "pergunta": "41. O que é Empregabilidade?",
+      "respostas": [
+        "Características que aumentam a chance de um emprego formal",
+        "A capacidade de empreender e criar o próprio negócio",
+        "Um sinônimo exato de Capacitação",
+        "A quantidade de vagas disponíveis"
+      ],
+      "Explicacao": "Empregabilidade se refere às características, como formação, idiomas e experiência prévia, que aumentam a chance de conseguir um emprego formal."
+    },
+    {
+      "pergunta": "42. Como a Trabalhabilidade se diferencia da Empregabilidade?",
+      "respostas": [
+        "Amplia o conceito, considerando diferentes formas de gerar renda, inclusive empreender",
+        "São sinônimos exatos, sem nenhuma diferença entre os termos",
+        "Trata-se apenas da formação acadêmica exigida pelo mercado",
+        "Só se aplica a quem já está empregado formalmente hoje"
+      ],
+      "Explicacao": "A Trabalhabilidade amplia o conceito de Empregabilidade, considerando a capacidade de se virar em diferentes cenários do mercado, inclusive empreendendo."
+    },
+    {
+      "pergunta": "43. O que é Qualificação profissional?",
+      "respostas": [
+        "O conjunto de formação, escolaridade e experiências da profissão",
+        "A capacidade de resolver problemas do dia a dia",
+        "Um tipo de soft skill",
+        "Um sinônimo de networking"
+      ],
+      "Explicacao": "A Qualificação é a formação teórica de base, composta por escolaridade, cursos e experiências, mas não é suficiente sozinha."
+    },
+    {
+      "pergunta": "44. O que é Capacitação profissional?",
+      "respostas": [
+        "O que prepara o profissional já qualificado para desafios reais",
+        "O mesmo conceito que a Qualificação, sem diferença prática",
+        "Apenas o diploma obtido ao final da graduação",
+        "Um tipo específico de estágio obrigatório na formação"
+      ],
+      "Explicacao": "A Capacitação tem foco prático e prepara o profissional já qualificado para lidar com desafios reais do dia a dia."
+    },
+    {
+      "pergunta": "47. Segundo o material, em que o networking eficaz deve se basear?",
+      "respostas": [
+        "Em construir relações genuínas, com confiança e benefício mútuo",
+        "Em coletar o maior número possível de contatos",
+        "Em nunca ajudar outras pessoas",
+        "Em evitar redes sociais profissionais"
+      ],
+      "Explicacao": "O material destaca que o networking eficaz deve se basear em relações genuínas, construídas com confiança e benefício mútuo."
+    },
+    {
+      "pergunta": "48. O que caracteriza o Networking interno?",
+      "respostas": [
+        "Construir relações dentro da própria empresa, entre setores diferentes",
+        "Construir relações apenas fora da empresa",
+        "Evitar contato com colegas de trabalho",
+        "Um tipo de rede social exclusiva do RH"
+      ],
+      "Explicacao": "O networking interno consiste em construir relações dentro da própria empresa, entre setores diferentes."
+    },
+    {
+      "pergunta": "49. O que é Hard Skill?",
+      "respostas": [
+        "Habilidade técnica, adquirida por treinamento ou experiência",
+        "Traço de personalidade e comportamento",
+        "Um sinônimo de Power Skill",
+        "Apenas habilidade de comunicação"
+      ],
+      "Explicacao": "Hard Skill é uma habilidade técnica, adquirida por treinamento, educação ou experiência."
+    },
+    {
+      "pergunta": "50. O que é Soft Skill?",
+      "respostas": [
+        "Traços de personalidade e comportamento que diferenciam o desempenho",
+        "Habilidade técnica específica de uma profissão",
+        "O mesmo que qualificação acadêmica",
+        "Apenas certificações de curso"
+      ],
+      "Explicacao": "Soft Skill são traços de personalidade e comportamento que diferenciam o desempenho de uma pessoa."
+    },
+    {
+      "pergunta": "51. O que é Power Skill?",
+      "respostas": [
+        "A mescla entre competências técnicas e comportamentais em nível elevado",
+        "Apenas uma habilidade técnica avançada, sem componente comportamental",
+        "Um sinônimo direto de networking dentro do mercado",
+        "Uma habilidade exclusiva de profissionais da área de TI"
+      ],
+      "Explicacao": "Power Skill é a mescla entre hard e soft skills em nível elevado, unindo competência técnica e comportamental."
+    },
+    {
+      "pergunta": "52. Cite três das Top 12 Power Skills listadas.",
+      "respostas": [
+        "Comunicação, autocontrole e trabalho em equipe",
+        "Digitação, matemática e desenho técnico",
+        "Culinária, jardinagem e pintura",
+        "Idiomas, cálculo e contabilidade"
+      ],
+      "Explicacao": "Entre as Top 12 Power Skills citadas estão comunicação, autocontrole e trabalho em equipe."
+    },
+    {
+      "pergunta": "53. Quais são os 6 passos do planejamento pessoal e profissional, na ordem correta?",
+      "respostas": [
+        "Motivação, Cenário, Objetivos, Metas, Ações, Tempo",
+        "Metas, Ações, Motivação, Cenário, Objetivos, Tempo",
+        "Objetivos, Motivação, Tempo, Ações, Metas, Cenário",
+        "Cenário, Motivação, Tempo, Objetivos, Ações, Metas"
+      ],
+      "Explicacao": "Os 6 passos do planejamento pessoal e profissional, na ordem, são: Motivação, Cenário atual, Objetivos, Metas, Ações e Tempo de execução."
+    },
+    {
+      "pergunta": "55. Qual ferramenta é sugerida para analisar o cenário atual no segundo passo? \nMotivação, Cenário, Objetivos, Metas, Ações, Tempo",
+      "respostas": [
+        "Matriz SWOT",
+        "Técnica SMART",
+        "Metodologia 5W2H",
+        "ENADE"
+      ],
+      "Explicacao": "A Matriz SWOT é a ferramenta sugerida para analisar o cenário atual, no segundo passo do planejamento."
+    },
+    {
+      "pergunta": "56. O que a sigla SWOT significa?",
+      "respostas": [
+        "Strengths, Weaknesses, Opportunities, Threats",
+        "Skills, Work, Objectives, Time",
+        "Strategy, Work, Opportunities, Teamwork",
+        "Strengths, Work, Opinions, Time"
+      ],
+      "Explicacao": "A sigla SWOT significa Strengths, Weaknesses, Opportunities e Threats."
+    },
+    {
+      "pergunta": "57. Na Matriz SWOT, Forças e Fraquezas são de que tipo de análise?",
+      "respostas": [
+        "Interna",
+        "Externa",
+        "Nem interna nem externa",
+        "Apenas financeira"
+      ],
+      "Explicacao": "Na Matriz SWOT, Forças e Fraquezas fazem parte da análise interna."
+    },
+    {
+      "pergunta": "58. Na Matriz SWOT, Oportunidades e Ameaças são de que tipo de análise?",
+      "respostas": [
+        "Externa",
+        "Interna",
+        "Comportamental",
+        "Acadêmica"
+      ],
+      "Explicacao": "Na Matriz SWOT, Oportunidades e Ameaças fazem parte da análise externa."
+    },
+    {
+      "pergunta": "59. O que caracteriza a Análise Externa na Matriz SWOT?",
+      "respostas": [
+        "O que interfere na vida de todos, como crise ou novas tecnologias",
+        "Características pessoais do indivíduo",
+        "Apenas os pontos fortes pessoais",
+        "Apenas as metas de curto prazo"
+      ],
+      "Explicacao": "A Análise Externa engloba o que interfere na vida de todo mundo, independente da pessoa, como crises financeiras e novas tecnologias."
+    },
+    {
+      "pergunta": "60. O que caracteriza a Análise Interna na Matriz SWOT?",
+      "respostas": [
+        "Características pessoais, materiais ou emocionais",
+        "Fatores externos como crises econômicas",
+        "Fatores da concorrência no mercado",
+        "O cenário político do país"
+      ],
+      "Explicacao": "A Análise Interna engloba características pessoais, como aspectos materiais e emocionais, que dependem da própria pessoa."
+    },
+    {
+      "pergunta": "61. No terceiro passo do planejamento, o que é definido?",
+      "respostas": [
+        "Os objetivos, o alvo principal de médio e longo prazo",
+        "As metas, os passos de curto prazo do planejamento",
+        "O tempo de execução, com prazos de cada etapa",
+        "A remuneração desejada para a próxima etapa profissional"
+      ],
+      "Explicacao": "No terceiro passo do planejamento são definidos os objetivos, o alvo principal de médio ou longo prazo."
+    },
+    {
+      "pergunta": "62. Qual a diferença entre Objetivo e Meta?",
+      "respostas": [
+        "Objetivo é fixo e final; Metas são os passos de curto prazo até ele",
+        "São a mesma coisa, apenas com nomes diferentes",
+        "Meta é sempre um projeto de longo prazo na carreira",
+        "Objetivo trata exclusivamente de questões financeiras"
+      ],
+      "Explicacao": "O Objetivo é o alvo fixo e final, enquanto as Metas são os degraus de curto prazo que levam até ele."
+    },
+    {
+      "pergunta": "63. No quinto passo do planejamento, o que deve ser definido?",
+      "respostas": [
+        "As ações necessárias para cumprir cada meta",
+        "Apenas o objetivo final",
+        "A remuneração pretendida",
+        "O tipo de graduação a cursar"
+      ],
+      "Explicacao": "No quinto passo do planejamento são definidas as ações necessárias para cumprir cada meta estabelecida."
+    },
+    {
+      "pergunta": "64. No sexto passo do planejamento, o que é definido?",
+      "respostas": [
+        "O tempo de execução, com etapas e prazos",
+        "A motivação pessoal",
+        "Apenas a Matriz SWOT",
+        "O currículo do candidato"
+      ],
+      "Explicacao": "No sexto passo do planejamento é definido o tempo de execução, com etapas e prazos para cada meta."
+    },
+    {
+      "pergunta": "65. Segundo as anotações, quais são os prazos curto, médio e longo, respectivamente?",
+      "respostas": [
+        "2 a 3 anos, 5 a 8 anos, 10 anos ou mais",
+        "1 mês, 1 ano, 5 anos",
+        "6 meses, 1 ano, 2 anos",
+        "1 semana, 1 mês, 1 ano"
+      ],
+      "Explicacao": "Segundo as anotações, o prazo curto vai de 2 a 3 anos, o médio de 5 a 8 anos e o longo de 10 anos ou mais."
+    },
+    {
+      "pergunta": "66. O que a Técnica SMART ajuda a definir?",
+      "respostas": [
+        "Se uma meta está bem definida em cinco critérios",
+        "O currículo ideal para uma vaga",
+        "O tipo de IES mais adequado",
+        "A remuneração de um estágio"
+      ],
+      "Explicacao": "A Técnica SMART ajuda a verificar se uma meta está bem definida, avaliando cinco critérios específicos."
+    },
+    {
+      "pergunta": "67. O que cada letra da sigla SMART representa?",
+      "respostas": [
+        "Específico, Mensurável, Atingível, Realista, Temporizável",
+        "Simples, Motivador, Ativo, Rápido, Total",
+        "Específico, Motivacional, Atingível, Rentável, Testável",
+        "Sistemático, Mensurável, Amplo, Rígido, Tardio"
+      ],
+      "Explicacao": "A sigla SMART representa: específica, mensurável, atingível, realista e temporizável."
+    },
+    {
+      "pergunta": "68. O que a metodologia 5W2H ajuda a fazer?",
+      "respostas": [
+        "Estruturar um plano de ação de forma clara",
+        "Definir apenas o orçamento de um projeto",
+        "Substituir a Matriz SWOT",
+        "Calcular a nota do ENADE"
+      ],
+      "Explicacao": "A metodologia 5W2H ajuda a estruturar um plano de ação de forma clara e organizada."
+    },
+    {
+      "pergunta": "69. Quais perguntas compõem o 5W da metodologia?",
+      "respostas": [
+        "What, Why, Where, When, Who",
+        "What, When, How, How much, Who",
+        "Why, How, Where, How much, What",
+        "When, Who, How, Why, How much"
+      ],
+      "Explicacao": "O 5W da metodologia é composto pelas perguntas What, Why, Where, When e Who."
+    },
+    {
+      "pergunta": "70. Quais perguntas compõem o 2H da metodologia?",
+      "respostas": [
+        "How e How much",
+        "What e Why",
+        "Who e Where",
+        "When e Why"
+      ],
+      "Explicacao": "O 2H da metodologia é composto pelas perguntas How e How much."
+    },
+    {
+      "pergunta": "71. Segundo o material, o que é o plano de ação?",
+      "respostas": [
+        "Documento com as ações para atingir um resultado desejado",
+        "Um currículo específico para estágio",
+        "Um exame aplicado pelo MEC",
+        "Um sinônimo de Matriz SWOT"
+      ],
+      "Explicacao": "Segundo o material, o plano de ação é o documento que organiza objetivos, ações, responsáveis e prazos, colocando o planejamento em prática."
+    },
+    {
+      "pergunta": "72. O que deve constar nos Dados Pessoais de um currículo?",
+      "respostas": [
+        "Nome, telefone, e-mail, endereço e cidade",
+        "Apenas o nome completo",
+        "Apenas o e-mail e a foto",
+        "Apenas a cidade de nascimento"
+      ],
+      "Explicacao": "Os Dados Pessoais do currículo devem incluir nome completo, telefone, e-mail, endereço (CEP) e cidade."
+    },
+    {
+      "pergunta": "74. Por que sempre se preparar para responder sobre pretensão salarial, mesmo se não pedida no currículo?",
+      "respostas": [
+        "Porque a empresa avalia se o candidato se desvaloriza ou supervaloriza",
+        "Porque é uma exigência legal",
+        "Porque substitui a qualificação",
+        "Porque nunca é perguntada na entrevista"
+      ],
+      "Explicacao": "É importante se preparar para essa pergunta porque a empresa usa a resposta para avaliar se o candidato se desvaloriza ou se supervaloriza."
+    },
+    {
+      "pergunta": "75. Nas Hard Skills do currículo, qual deve ser a ordem de prioridade?",
+      "respostas": [
+        "Primeiro as que a vaga pede, depois as que combinam com a empresa",
+        "Apenas habilidades sem relação com a vaga",
+        "Ordem alfabética",
+        "Apenas as adquiridas na graduação"
+      ],
+      "Explicacao": "Nas Hard Skills, a ordem recomendada é colocar primeiro as habilidades que a vaga pede e depois as que combinam com a empresa."
+    },
+    {
+      "pergunta": "76. Quantas habilidades técnicas relacionadas à vaga é recomendado incluir?",
+      "respostas": [
+        "4 a 5",
+        "1 a 2",
+        "10 a 12",
+        "Não há recomendação"
+      ],
+      "Explicacao": "Recomenda-se incluir de 4 a 5 habilidades técnicas relevantes e relacionadas à vaga."
+    },
+    {
+      "pergunta": "77. Nas Soft Skills, o que o material recomenda?",
+      "respostas": [
+        "Focar no que a vaga pede",
+        "Incluir qualquer habilidade, sem relação",
+        "Nunca mencionar soft skills",
+        "Substituir totalmente as hard skills"
+      ],
+      "Explicacao": "Nas Soft Skills, o material recomenda focar no que a vaga pede, como trabalho em equipe ou proatividade."
+    },
+    {
+      "pergunta": "78. Como devem ser ordenados os cursos extracurriculares no currículo?",
+      "respostas": [
+        "Do mais recente para o mais antigo",
+        "Do mais antigo para o mais recente",
+        "Em ordem alfabética",
+        "Por carga horária crescente"
+      ],
+      "Explicacao": "Os cursos extracurriculares devem ser listados do mais recente para o mais antigo."
+    },
+    {
+      "pergunta": "82. O que é recomendado fazer para cada vaga diferente?",
+      "respostas": [
+        "Criar um currículo específico, com palavras-chave do anúncio",
+        "Usar sempre o mesmo currículo padrão",
+        "Enviar sem nenhuma revisão",
+        "Excluir a formação acadêmica"
+      ],
+      "Explicacao": "Para cada vaga diferente, recomenda-se montar um currículo específico, usando as palavras-chave do anúncio da vaga."
+    },
+    {
+      "pergunta": "84. Cite três métodos comuns de Recrutamento e Seleção citados.",
+      "respostas": [
+        "Análise de currículos, entrevistas e dinâmicas de grupo",
+        "Sorteio, adivinhação e indicação aleatória",
+        "Apenas testes de matemática",
+        "Apenas indicação familiar"
+      ],
+      "Explicacao": "Entre os métodos citados de Recrutamento e Seleção estão análise de currículos, entrevistas e dinâmicas de grupo."
+    },
+    {
+      "pergunta": "85. O que caracteriza o método de Headhunting?",
+      "respostas": [
+        "Busca ativa por profissionais de alto nível ou especializados",
+        "Análise simples de currículos recebidos pela internet",
+        "Um tipo de dinâmica de grupo",
+        "Um teste de personalidade padronizado"
+      ],
+      "Explicacao": "Headhunting é a busca ativa por profissionais de alto nível ou altamente especializados no mercado."
+    },
+    {
+      "pergunta": "87. Qual estrutura de educação é recomendada no vídeo de apresentação?",
+      "respostas": [
+        "Se apresentar, cumprimentar, desenvolver, agradecer e se despedir",
+        "Falar apenas do currículo técnico",
+        "Não é necessário cumprimentar nem se despedir",
+        "Apenas ler o currículo em voz alta"
+      ],
+      "Explicacao": "A estrutura recomendada para o vídeo de apresentação é: se apresentar, cumprimentar, desenvolver o conteúdo, agradecer e se despedir."
+    }
+  ]
+}

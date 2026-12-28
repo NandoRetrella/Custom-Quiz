@@ -1,0 +1,1057 @@
+{
+  "1": [
+    {
+      "pergunta": "1. O que o \"use strict\" faz em um arquivo JavaScript?",
+      "respostas": [
+        "Ativa o modo estrito, que proíbe práticas perigosas como usar variável sem declarar",
+        "Deixa o código automaticamente mais rápido",
+        "Converte todas as variáveis em string",
+        "Impede o uso de funções no arquivo"
+      ]
+    },
+    {
+      "pergunta": "2. No modo estrito, o que acontece ao atribuir um valor a uma variável que nunca foi declarada?",
+      "respostas": [
+        "Ocorre um erro (ReferenceError)",
+        "A variável é criada normalmente como global",
+        "A variável recebe o valor undefined",
+        "O valor é convertido em número"
+      ]
+    },
+    {
+      "pergunta": "3. Para que serve o operador typeof?",
+      "respostas": [
+        "Retornar o tipo de um valor ou variável, em forma de texto",
+        "Converter um valor para número",
+        "Criar uma variável do tipo escolhido",
+        "Verificar se a variável foi declarada"
+      ]
+    },
+    {
+      "pergunta": "4. Qual é o resultado de typeof NaN?",
+      "respostas": [
+        "\"number\"",
+        "\"NaN\"",
+        "\"undefined\"",
+        "\"string\""
+      ]
+    },
+    {
+      "pergunta": "5. Qual é o resultado de typeof em um array?",
+      "respostas": [
+        "\"object\"",
+        "\"array\"",
+        "\"list\"",
+        "\"string\""
+      ]
+    },
+    {
+      "pergunta": "6. Qual método permite saber com certeza se um valor é um array?",
+      "respostas": [
+        "Array.isArray(valor)",
+        "typeof valor == \"array\"",
+        "valor.isArray()",
+        "valor instanceof Number"
+      ]
+    },
+    {
+      "pergunta": "7. O que é um método em JavaScript?",
+      "respostas": [
+        "Uma função que pertence a um objeto e é chamada a partir dele",
+        "Uma variável guardada dentro de um array",
+        "Uma função que não recebe parâmetros",
+        "Um comando exclusivo do navegador"
+      ]
+    },
+    {
+      "pergunta": "8. Qual é a diferença entre uma função comum e um método?",
+      "respostas": [
+        "O método é uma função associada a um objeto, chamada com objeto.metodo()",
+        "O método não pode receber parâmetros",
+        "A função comum não pode retornar valor",
+        "Não existe diferença nenhuma em JavaScript"
+      ]
+    },
+    {
+      "pergunta": "9. O que é uma expressão de função?",
+      "respostas": [
+        "Uma função atribuída a uma variável",
+        "Uma função que chama a si mesma",
+        "Uma função que só pode ser usada dentro de um if",
+        "Uma função que nunca retorna valor"
+      ]
+    },
+    {
+      "pergunta": "10. Qual é a principal diferença entre declaração de função e expressão de função?",
+      "respostas": [
+        "A declaração pode ser chamada antes de ser escrita no código (hoisting); a expressão não",
+        "A expressão pode ser chamada antes de ser escrita; a declaração não",
+        "A declaração não aceita parâmetros",
+        "A expressão sempre retorna um número"
+      ]
+    },
+    {
+      "pergunta": "11. Por que uma função atribuída a uma variável costuma ser chamada de anônima?",
+      "respostas": [
+        "Porque a própria função não tem nome e é chamada pelo nome da variável",
+        "Porque não aceita parâmetros",
+        "Porque só pode ser chamada uma vez",
+        "Porque o JavaScript esconde o código dela"
+      ]
+    },
+    {
+      "pergunta": "12. O que é um parâmetro default (padrão)?",
+      "respostas": [
+        "Um valor usado automaticamente quando o argumento não é informado na chamada",
+        "O primeiro parâmetro de qualquer função",
+        "Um parâmetro que não pode ser alterado",
+        "Um parâmetro que só aceita números"
+      ]
+    },
+    {
+      "pergunta": "13. Em quais casos o valor default de um parâmetro é usado?",
+      "respostas": [
+        "Quando o argumento é omitido ou é undefined",
+        "Quando o argumento é null",
+        "Quando o argumento é 0",
+        "Quando o argumento é uma string vazia"
+      ]
+    },
+    {
+      "pergunta": "14. Se uma função tem dois parâmetros e é chamada com apenas um argumento, qual é o valor do segundo parâmetro (sem default)?",
+      "respostas": [
+        "undefined",
+        "null",
+        "0",
+        "Uma string vazia"
+      ]
+    },
+    {
+      "pergunta": "15. Por que somar 1 com undefined resulta em NaN?",
+      "respostas": [
+        "Porque undefined não pode ser convertido em um número válido",
+        "Porque o JavaScript não permite somar com valores ausentes",
+        "Porque 1 é convertido em texto",
+        "Porque o resultado ultrapassa o limite permitido"
+      ]
+    },
+    {
+      "pergunta": "16. O que significa a sigla NaN?",
+      "respostas": [
+        "Not a Number (não é um número)",
+        "Null and None",
+        "New array Node",
+        "Number and Name"
+      ]
+    },
+    {
+      "pergunta": "17. Qual é o resultado da comparação NaN === NaN?",
+      "respostas": [
+        "false",
+        "true",
+        "undefined",
+        "Gera um erro"
+      ]
+    },
+    {
+      "pergunta": "18. Qual é o primeiro passo para transformar uma função tradicional em arrow function?",
+      "respostas": [
+        "Retirar a palavra function",
+        "Trocar o return por console.log",
+        "Adicionar a palavra async",
+        "Colocar o nome da função entre colchetes"
+      ]
+    },
+    {
+      "pergunta": "19. Na sintaxe de uma arrow function, onde fica o símbolo =>?",
+      "respostas": [
+        "Entre a lista de parâmetros e o corpo da função",
+        "Antes dos parâmetros",
+        "Depois do corpo da função",
+        "Dentro da lista de parâmetros"
+      ]
+    },
+    {
+      "pergunta": "20. Quando é possível omitir as chaves {} e o return de uma arrow function?",
+      "respostas": [
+        "Quando o corpo é uma única expressão, cujo resultado é retornado automaticamente",
+        "Quando a função não tem parâmetros",
+        "Quando a função é chamada mais de uma vez",
+        "Quando a função tem parâmetros default"
+      ]
+    },
+    {
+      "pergunta": "21. Em uma arrow function que usa chaves no corpo, o que é necessário para devolver um valor?",
+      "respostas": [
+        "Usar o return explicitamente",
+        "Nada, o retorno é sempre automático",
+        "Usar a palavra yield",
+        "Usar o operador typeof"
+      ]
+    },
+    {
+      "pergunta": "22. Qual é o resultado de ((a, b) => a + b)(2, 3)?",
+      "respostas": [
+        "5",
+        "\"23\"",
+        "NaN",
+        "undefined"
+      ]
+    },
+    {
+      "pergunta": "23. O que é uma função de callback?",
+      "respostas": [
+        "Uma função passada como argumento para outra função",
+        "Uma função que chama a si mesma repetidamente",
+        "Uma função que sempre retorna um array",
+        "Uma função declarada sem nome dentro de um objeto"
+      ]
+    },
+    {
+      "pergunta": "24. O que o forEach faz com a função de callback que recebe?",
+      "respostas": [
+        "Executa a função uma vez para cada item do array",
+        "Executa a função apenas no primeiro item",
+        "Executa a função apenas no último item",
+        "Ordena o array usando a função"
+      ]
+    },
+    {
+      "pergunta": "25. O que o forEach retorna?",
+      "respostas": [
+        "undefined",
+        "Um novo array com os resultados",
+        "O próprio array",
+        "A quantidade de itens percorridos"
+      ]
+    },
+    {
+      "pergunta": "26. Um array em JavaScript pode guardar tipos de dados diferentes ao mesmo tempo?",
+      "respostas": [
+        "Sim, pode misturar números, textos, objetos e outros tipos",
+        "Não, todos os itens precisam ser texto",
+        "Não, todos os itens precisam ser números",
+        "Só se o array for criado com \"use strict\""
+      ]
+    },
+    {
+      "pergunta": "27. Por que as posições (índices) de um array começam em 0?",
+      "respostas": [
+        "Porque o índice indica o deslocamento a partir do início: o primeiro item fica na posição 0",
+        "Porque o zero é reservado para guardar o tamanho",
+        "Porque o JavaScript soma 1 automaticamente",
+        "Porque só o modo estrito começa em 1"
+      ]
+    },
+    {
+      "pergunta": "28. Qual é o índice do último elemento de um array chamado lista?",
+      "respostas": [
+        "lista.length - 1",
+        "lista.length",
+        "lista.length + 1",
+        "lista.last"
+      ]
+    },
+    {
+      "pergunta": "29. Como se obtém o tamanho de um array?",
+      "respostas": [
+        "Com a propriedade length, sem parênteses",
+        "Com o método length()",
+        "Com o método size()",
+        "Com o operador typeof"
+      ]
+    },
+    {
+      "pergunta": "30. O que acontece ao acessar um índice que não existe em um array?",
+      "respostas": [
+        "O resultado é undefined",
+        "Ocorre um erro e o programa para",
+        "O resultado é null",
+        "O resultado é -1"
+      ]
+    },
+    {
+      "pergunta": "31. O que o método unshift faz?",
+      "respostas": [
+        "Adiciona um ou mais valores no início do array",
+        "Remove o valor do início do array",
+        "Adiciona um valor no final do array",
+        "Remove o valor do final do array"
+      ]
+    },
+    {
+      "pergunta": "32. O que o método shift faz?",
+      "respostas": [
+        "Remove o valor do início do array e devolve o valor removido",
+        "Adiciona um valor no início do array",
+        "Remove o valor do final do array",
+        "Ordena o array do menor para o maior"
+      ]
+    },
+    {
+      "pergunta": "33. O que o método push faz?",
+      "respostas": [
+        "Adiciona um ou mais valores no final do array",
+        "Adiciona um valor no início do array",
+        "Remove o último valor do array",
+        "Copia o array"
+      ]
+    },
+    {
+      "pergunta": "34. O que o método pop faz?",
+      "respostas": [
+        "Remove o valor do final do array e devolve o valor removido",
+        "Remove o valor do início do array",
+        "Adiciona um valor no final do array",
+        "Apaga todos os valores do array"
+      ]
+    },
+    {
+      "pergunta": "35. O que o método push devolve?",
+      "respostas": [
+        "O novo tamanho do array",
+        "O valor adicionado",
+        "Um novo array",
+        "undefined"
+      ]
+    },
+    {
+      "pergunta": "36. Qual par de métodos trabalha com o FINAL do array?",
+      "respostas": [
+        "push e pop",
+        "shift e unshift",
+        "splice e slice",
+        "sort e length"
+      ]
+    },
+    {
+      "pergunta": "37. Qual par de métodos trabalha com o INÍCIO do array?",
+      "respostas": [
+        "unshift e shift",
+        "push e pop",
+        "indexOf e includes",
+        "sort e splice"
+      ]
+    },
+    {
+      "pergunta": "38. Dado [\"a\", \"b\"], como fica o array depois de push(\"c\", \"d\")?",
+      "respostas": [
+        "[\"a\", \"b\", \"c\", \"d\"]",
+        "[\"c\", \"d\", \"a\", \"b\"]",
+        "[\"a\", \"b\", [\"c\", \"d\"]]",
+        "[\"a\", \"c\", \"d\", \"b\"]"
+      ]
+    },
+    {
+      "pergunta": "39. Dado [\"a\", \"b\"], como fica o array depois de unshift(\"z\")?",
+      "respostas": [
+        "[\"z\", \"a\", \"b\"]",
+        "[\"a\", \"b\", \"z\"]",
+        "[\"a\", \"z\", \"b\"]",
+        "[\"z\"]"
+      ]
+    },
+    {
+      "pergunta": "40. Qual é a função geral do método splice?",
+      "respostas": [
+        "Remover e/ou inserir itens em qualquer posição do array",
+        "Copiar uma parte do array sem alterá-lo",
+        "Ordenar os itens do array",
+        "Procurar um item dentro do array"
+      ]
+    },
+    {
+      "pergunta": "41. O que faz lista.splice(2, 1)?",
+      "respostas": [
+        "Remove 1 item a partir da posição 2",
+        "Insere o valor 1 na posição 2",
+        "Remove 2 itens a partir da posição 1",
+        "Copia 1 item da posição 2"
+      ]
+    },
+    {
+      "pergunta": "42. O que faz lista.splice(1, 0, \"x\")?",
+      "respostas": [
+        "Insere \"x\" na posição 1 sem remover nada",
+        "Remove o item da posição 1",
+        "Troca todos os itens por \"x\"",
+        "Insere \"x\" no final do array"
+      ]
+    },
+    {
+      "pergunta": "43. O que o método splice devolve?",
+      "respostas": [
+        "Um array com os itens removidos",
+        "O array original já modificado",
+        "A quantidade de itens removidos",
+        "Sempre true"
+      ]
+    },
+    {
+      "pergunta": "44. O splice altera o array original?",
+      "respostas": [
+        "Sim, altera o array original",
+        "Não, ele sempre trabalha em uma cópia",
+        "Só quando remove mais de um item",
+        "Só quando está em modo estrito"
+      ]
+    },
+    {
+      "pergunta": "45. O que acontece com lista.splice(-1, 1)?",
+      "respostas": [
+        "Remove o último elemento, pois o índice negativo conta a partir do final",
+        "Remove o primeiro elemento",
+        "Não remove nada",
+        "Gera um erro e para o programa"
+      ]
+    },
+    {
+      "pergunta": "46. Qual é o risco de usar o resultado de indexOf diretamente no splice sem verificar se o item existe?",
+      "respostas": [
+        "Se o item não existir, indexOf devolve -1 e o splice remove o último elemento",
+        "O splice insere um item vazio no início",
+        "O array é ordenado sem querer",
+        "O programa trava em loop infinito"
+      ]
+    },
+    {
+      "pergunta": "47. O que o método slice faz?",
+      "respostas": [
+        "Devolve uma cópia de parte do array, sem alterar o original",
+        "Remove itens do array original",
+        "Insere itens no array original",
+        "Ordena o array original"
+      ]
+    },
+    {
+      "pergunta": "48. Para que serve array.slice(0)?",
+      "respostas": [
+        "Criar uma cópia do array sem alterar o original",
+        "Apagar o primeiro item",
+        "Ordenar o array a partir da posição 0",
+        "Devolver apenas o primeiro item"
+      ]
+    },
+    {
+      "pergunta": "49. Se b = a, sendo a um array, o que acontece ao fazer b.push(1)?",
+      "respostas": [
+        "O array a também muda, pois as duas variáveis apontam para o mesmo array",
+        "Só b muda, pois b é uma cópia independente",
+        "Ocorre um erro, pois arrays não podem ser atribuídos",
+        "O array a é esvaziado"
+      ]
+    },
+    {
+      "pergunta": "50. O que o método sort() sem argumentos faz com os itens de um array?",
+      "respostas": [
+        "Ordena comparando os itens como texto",
+        "Ordena sempre numericamente",
+        "Embaralha os itens",
+        "Ordena pelo tamanho de cada item"
+      ]
+    },
+    {
+      "pergunta": "51. Qual é o resultado de [10, 9, 1].sort() sem função de comparação?",
+      "respostas": [
+        "[1, 10, 9]",
+        "[1, 9, 10]",
+        "[10, 9, 1]",
+        "[9, 10, 1]"
+      ]
+    },
+    {
+      "pergunta": "52. O sort altera o array original?",
+      "respostas": [
+        "Sim, ele ordena no próprio array e devolve esse mesmo array",
+        "Não, ele sempre devolve um novo array",
+        "Só se o array tiver textos",
+        "Só se for chamado com argumento"
+      ]
+    },
+    {
+      "pergunta": "53. O que o método indexOf(item) devolve?",
+      "respostas": [
+        "A posição da primeira ocorrência do item no array",
+        "A quantidade de vezes que o item aparece",
+        "A posição da última ocorrência do item",
+        "true ou false"
+      ]
+    },
+    {
+      "pergunta": "54. O que indexOf devolve quando o item não existe no array?",
+      "respostas": [
+        "-1",
+        "0",
+        "undefined",
+        "false"
+      ]
+    },
+    {
+      "pergunta": "55. O que o método includes(item) devolve?",
+      "respostas": [
+        "true se o item existe no array, false se não existe",
+        "A posição do item no array",
+        "Um novo array só com o item",
+        "A quantidade de itens iguais"
+      ]
+    },
+    {
+      "pergunta": "56. Qual é a diferença entre includes e indexOf?",
+      "respostas": [
+        "includes responde com true/false; indexOf responde com a posição ou -1",
+        "includes devolve a posição; indexOf devolve true/false",
+        "includes só funciona com números",
+        "Não há diferença, os dois devolvem o mesmo valor"
+      ]
+    },
+    {
+      "pergunta": "57. Para que serve o console.table(array)?",
+      "respostas": [
+        "Mostrar o array como uma tabela no console",
+        "Criar uma tabela HTML na página",
+        "Transformar o array em uma matriz",
+        "Salvar o array em um arquivo"
+      ]
+    },
+    {
+      "pergunta": "58. O que é JSON?",
+      "respostas": [
+        "Um formato de texto para representar e trocar dados entre programas",
+        "Uma linguagem de programação para navegadores",
+        "Um tipo de array do JavaScript",
+        "Um banco de dados relacional"
+      ]
+    },
+    {
+      "pergunta": "59. O que faz JSON.stringify(dados)?",
+      "respostas": [
+        "Transforma os dados em uma string JSON",
+        "Transforma uma string JSON em objeto",
+        "Ordena os dados em ordem alfabética",
+        "Apaga os dados da memória"
+      ]
+    },
+    {
+      "pergunta": "60. O que faz JSON.parse(texto)?",
+      "respostas": [
+        "Transforma uma string JSON de volta em dados (objeto, array etc.)",
+        "Transforma dados em string JSON",
+        "Envia os dados para um servidor",
+        "Valida se o texto é um número"
+      ]
+    },
+    {
+      "pergunta": "61. O que o JSON.parse deve receber como argumento?",
+      "respostas": [
+        "Uma string em formato JSON",
+        "Um array qualquer",
+        "Um número",
+        "Uma função de callback"
+      ]
+    },
+    {
+      "pergunta": "62. O que acontece ao usar JSON.parse em um texto que não é um JSON válido?",
+      "respostas": [
+        "Ocorre um erro (SyntaxError)",
+        "Devolve null",
+        "Devolve uma string vazia",
+        "Devolve o texto sem alteração"
+      ]
+    },
+    {
+      "pergunta": "63. O que é serialização?",
+      "respostas": [
+        "Transformar dados em uma string (texto)",
+        "Transformar uma string em dados",
+        "Ordenar os dados em sequência",
+        "Copiar um array"
+      ]
+    },
+    {
+      "pergunta": "64. O que é deserialização?",
+      "respostas": [
+        "Transformar um texto (como um JSON) de volta em dados",
+        "Transformar dados em texto",
+        "Remover itens repetidos",
+        "Dividir um array em partes"
+      ]
+    },
+    {
+      "pergunta": "65. Qual método do JSON faz a serialização e qual faz a deserialização?",
+      "respostas": [
+        "stringify serializa e parse deserializa",
+        "parse serializa e stringify deserializa",
+        "Os dois serializam",
+        "Os dois deserializam"
+      ]
+    },
+    {
+      "pergunta": "66. Quais tipos de valores NÃO são representados em JSON?",
+      "respostas": [
+        "Funções (são ignoradas no stringify)",
+        "Textos",
+        "Números",
+        "Arrays"
+      ]
+    },
+    {
+      "pergunta": "67. Como devem ser escritas as chaves (nomes das propriedades) em um JSON válido?",
+      "respostas": [
+        "Entre aspas duplas",
+        "Sem aspas",
+        "Entre aspas simples",
+        "Entre crases"
+      ]
+    },
+    {
+      "pergunta": "68. Onde é recomendado colocar a tag script que usa elementos da página?",
+      "respostas": [
+        "No final do body",
+        "Antes do head",
+        "Dentro de cada parágrafo",
+        "Em qualquer lugar, sem diferença"
+      ]
+    },
+    {
+      "pergunta": "69. Por que colocar o script no final do body evita erros ao buscar elementos da página?",
+      "respostas": [
+        "Porque, quando o script roda, os elementos já foram criados pelo navegador",
+        "Porque o navegador executa o final do arquivo primeiro",
+        "Porque o script no final roda mais rápido",
+        "Porque o HTML ignora scripts no início"
+      ]
+    },
+    {
+      "pergunta": "70. O que o atributo defer faz em um script?",
+      "respostas": [
+        "Faz o script só ser executado depois que o HTML terminou de ser lido",
+        "Impede o script de ser executado",
+        "Faz o script ser executado duas vezes",
+        "Transforma o script em um módulo assíncrono"
+      ]
+    },
+    {
+      "pergunta": "71. O que document.getElementById(\"x\") devolve?",
+      "respostas": [
+        "O elemento do HTML que tem o id \"x\"",
+        "Todos os elementos da página",
+        "Um novo elemento com o id \"x\"",
+        "O texto digitado na página"
+      ]
+    },
+    {
+      "pergunta": "72. O que document.getElementById devolve se não existir elemento com aquele id (ou se ele ainda não foi criado)?",
+      "respostas": [
+        "null",
+        "undefined",
+        "Uma string vazia",
+        "Um elemento vazio"
+      ]
+    },
+    {
+      "pergunta": "73. Como se obtém o texto digitado em um campo (input) guardado em uma variável campo?",
+      "respostas": [
+        "campo.value",
+        "campo.text",
+        "campo.valor()",
+        "document.campo"
+      ]
+    },
+    {
+      "pergunta": "74. Qual é o tipo de dado do valor lido de um campo de formulário (input.value)?",
+      "respostas": [
+        "string (texto)",
+        "number",
+        "boolean",
+        "Depende do que foi digitado"
+      ]
+    },
+    {
+      "pergunta": "75. Qual é o resultado de \"2\" + \"3\"?",
+      "respostas": [
+        "\"23\"",
+        "5",
+        "NaN",
+        "\"5\""
+      ]
+    },
+    {
+      "pergunta": "76. Qual é o resultado de \"5\" - \"2\"?",
+      "respostas": [
+        "3",
+        "\"3\"",
+        "\"52\"",
+        "NaN"
+      ]
+    },
+    {
+      "pergunta": "77. Por que \"5\" - \"2\" resulta em número, mas \"5\" + \"2\" resulta em texto?",
+      "respostas": [
+        "Porque o + também concatena textos, enquanto o - só trabalha com números e converte os valores",
+        "Porque o - converte para texto e o + converte para número",
+        "Porque o JavaScript sempre ignora o operador +",
+        "Porque os dois resultam em texto, só muda a aparência"
+      ]
+    },
+    {
+      "pergunta": "78. O que o operador unário + faz em +\"7\"?",
+      "respostas": [
+        "Transforma a string em número",
+        "Soma 1 ao valor",
+        "Transforma o número em string",
+        "Deixa o valor positivo e texto"
+      ]
+    },
+    {
+      "pergunta": "79. Qual é o resultado de +\"abc\"?",
+      "respostas": [
+        "NaN",
+        "0",
+        "\"abc\"",
+        "undefined"
+      ]
+    },
+    {
+      "pergunta": "80. Por que o + em +x é chamado de unário?",
+      "respostas": [
+        "Porque age sobre um único valor",
+        "Porque só funciona com o número 1",
+        "Porque aparece uma única vez no código",
+        "Porque só soma dois valores"
+      ]
+    },
+    {
+      "pergunta": "81. Qual é outra forma de converter um texto em número além do operador unário +?",
+      "respostas": [
+        "Number(texto)",
+        "String(texto)",
+        "Boolean(texto)",
+        "typeof(texto)"
+      ]
+    },
+    {
+      "pergunta": "82. Qual é a boa prática sobre o que uma função deve fazer?",
+      "respostas": [
+        "Fazer apenas uma tarefa, aquela que o nome dela indica",
+        "Fazer o máximo de tarefas possível",
+        "Ter sempre nomes curtos de uma letra",
+        "Sempre mostrar algo na tela"
+      ]
+    },
+    {
+      "pergunta": "83. Qual é a vantagem de separar leitura de dados, validação e exibição em funções diferentes?",
+      "respostas": [
+        "Cada função fica mais simples, fácil de testar e de reutilizar",
+        "O código roda automaticamente mais rápido",
+        "O navegador exige essa separação",
+        "Evita a necessidade de declarar variáveis"
+      ]
+    },
+    {
+      "pergunta": "84. O que o nome de uma função deve transmitir?",
+      "respostas": [
+        "O que a função faz",
+        "Quantos parâmetros ela tem",
+        "Em que linha ela foi escrita",
+        "Qual valor ela retorna sempre"
+      ]
+    },
+    {
+      "pergunta": "85. O que a palavra async faz ao ser colocada antes de uma função?",
+      "respostas": [
+        "Declara a função como assíncrona",
+        "Faz a função rodar mais devagar de propósito",
+        "Impede que a função use parâmetros",
+        "Transforma a função em arrow function"
+      ]
+    },
+    {
+      "pergunta": "86. O que uma função async sempre retorna?",
+      "respostas": [
+        "Uma Promise",
+        "Um array",
+        "Um número",
+        "undefined"
+      ]
+    },
+    {
+      "pergunta": "87. O que o await faz?",
+      "respostas": [
+        "Pausa a execução da função até a Promise ser cumprida e devolve o resultado",
+        "Cancela a Promise",
+        "Cria uma nova Promise",
+        "Faz a função rodar em outra aba"
+      ]
+    },
+    {
+      "pergunta": "88. Onde o await pode ser usado?",
+      "respostas": [
+        "Dentro de uma função async",
+        "Em qualquer lugar do código",
+        "Somente fora de funções",
+        "Somente dentro de um try"
+      ]
+    },
+    {
+      "pergunta": "89. O que significa dizer que uma operação é assíncrona?",
+      "respostas": [
+        "O programa não trava enquanto espera o resultado e continua executando",
+        "O programa trava até o resultado chegar",
+        "O código roda em ordem inversa",
+        "O código roda duas vezes"
+      ]
+    },
+    {
+      "pergunta": "90. Por que é necessário usar await ao chamar fetch?",
+      "respostas": [
+        "Porque a resposta demora a chegar e, sem await, o código receberia a Promise em vez do resultado",
+        "Porque o fetch só funciona com números",
+        "Porque o fetch apaga a URL",
+        "Porque o navegador bloqueia o fetch sem \"use strict\""
+      ]
+    },
+    {
+      "pergunta": "91. Qual é o único argumento obrigatório do fetch()?",
+      "respostas": [
+        "A URL do recurso",
+        "O método HTTP",
+        "O formato JSON",
+        "Uma função de callback"
+      ]
+    },
+    {
+      "pergunta": "92. O que o fetch() retorna?",
+      "respostas": [
+        "Uma Promise",
+        "Diretamente o objeto JSON",
+        "Uma string com o HTML da página",
+        "Um array com os dados"
+      ]
+    },
+    {
+      "pergunta": "93. Quais são os três estados possíveis de uma Promise?",
+      "respostas": [
+        "pending, fulfilled e rejected",
+        "start, running e stop",
+        "open, closed e error",
+        "created, sent e received"
+      ]
+    },
+    {
+      "pergunta": "94. O que é uma Promise rejeitada (rejected)?",
+      "respostas": [
+        "Uma operação assíncrona que terminou com falha",
+        "Uma operação que ainda está em andamento",
+        "Uma operação que terminou com sucesso",
+        "Uma operação que foi cancelada pelo usuário"
+      ]
+    },
+    {
+      "pergunta": "95. Quando a Promise do fetch() é cumprida, o que ela contém?",
+      "respostas": [
+        "Um objeto Response",
+        "Um array de erros",
+        "A string \"ok\"",
+        "Um objeto Date"
+      ]
+    },
+    {
+      "pergunta": "96. Em quais situações a Promise do fetch() é rejeitada?",
+      "respostas": [
+        "Em falhas de rede, quando a requisição nem consegue ser concluída",
+        "Sempre que o servidor responde com erro 404",
+        "Sempre que o JSON vem vazio",
+        "Nunca é rejeitada"
+      ]
+    },
+    {
+      "pergunta": "97. O que a propriedade ok de um objeto Response indica?",
+      "respostas": [
+        "Se o status da resposta HTTP está na faixa de sucesso (200 a 299)",
+        "Se o JSON é válido",
+        "Se a internet está ligada",
+        "Se o usuário confirmou a requisição"
+      ]
+    },
+    {
+      "pergunta": "98. O que o método json() de um Response faz?",
+      "respostas": [
+        "Lê o corpo da resposta e o converte em um objeto JavaScript",
+        "Converte um objeto JavaScript em string",
+        "Envia dados para o servidor",
+        "Valida a URL"
+      ]
+    },
+    {
+      "pergunta": "99. O método json() de um Response devolve um valor direto ou uma Promise?",
+      "respostas": [
+        "Uma Promise, por isso se usa await",
+        "Um valor direto, sem Promise",
+        "Sempre uma string",
+        "Sempre um array"
+      ]
+    },
+    {
+      "pergunta": "100. O que o try faz em um bloco try...catch?",
+      "respostas": [
+        "Tenta executar um bloco de instruções que pode gerar erro",
+        "Captura o erro que ocorreu",
+        "Cria uma nova Promise",
+        "Para o programa imediatamente"
+      ]
+    },
+    {
+      "pergunta": "101. O que o catch faz?",
+      "respostas": [
+        "Captura o erro (exceção) ocorrido no try e executa o tratamento",
+        "Tenta executar o bloco principal",
+        "Repete o try até dar certo",
+        "Apaga a variável do erro"
+      ]
+    },
+    {
+      "pergunta": "102. O que acontece com o bloco catch se nenhum erro ocorrer no try?",
+      "respostas": [
+        "Ele não é executado",
+        "Ele é executado com um erro vazio",
+        "Ele é executado antes do try",
+        "O programa gera um aviso"
+      ]
+    },
+    {
+      "pergunta": "103. Em uma função assíncrona, o que o catch consegue capturar com await?",
+      "respostas": [
+        "Promises rejeitadas",
+        "Apenas erros de digitação no código",
+        "Apenas erros de HTML",
+        "Apenas Promises cumpridas"
+      ]
+    },
+    {
+      "pergunta": "104. Quais são duas propriedades comuns do objeto de erro recebido pelo catch?",
+      "respostas": [
+        "name e message",
+        "title e text",
+        "code e value",
+        "id e class"
+      ]
+    },
+    {
+      "pergunta": "105. Para que serve o throw?",
+      "respostas": [
+        "Lançar um erro manualmente, desviando a execução para o catch",
+        "Repetir uma operação",
+        "Converter uma resposta em JSON",
+        "Ligar um botão a um clique"
+      ]
+    },
+    {
+      "pergunta": "106. O que acontece com as instruções que vêm depois de um throw dentro do try?",
+      "respostas": [
+        "Não são executadas, pois o fluxo vai direto para o catch",
+        "São executadas normalmente",
+        "São executadas duas vezes",
+        "São executadas depois do catch"
+      ]
+    },
+    {
+      "pergunta": "107. Para que servem os backticks (crases) em JavaScript?",
+      "respostas": [
+        "Criar template strings, que permitem inserir variáveis com ${variavel}",
+        "Comentar uma linha de código",
+        "Declarar uma função assíncrona",
+        "Criar um array"
+      ]
+    },
+    {
+      "pergunta": "108. O que pode ser colocado dentro de ${} em uma template string?",
+      "respostas": [
+        "Qualquer expressão JavaScript, como variáveis, cálculos e chamadas de função",
+        "Somente nomes de variáveis",
+        "Somente números",
+        "Somente textos entre aspas"
+      ]
+    },
+    {
+      "pergunta": "109. Qual vantagem as template strings têm sobre aspas comuns?",
+      "respostas": [
+        "Permitem textos de várias linhas e interpolação de valores",
+        "São executadas mais rápido",
+        "Impedem erros de sintaxe",
+        "Podem ser usadas como funções"
+      ]
+    },
+    {
+      "pergunta": "110. Qual é o equivalente das template strings `Texto ${var}` em C#?",
+      "respostas": [
+        "A interpolação de strings: $\"Texto {var}\"",
+        "A string literal: @\"Texto {var}\"",
+        "A concatenação: \"Texto\" + var",
+        "string.Empty"
+      ]
+    },
+    {
+      "pergunta": "111. O que a propriedade innerHTML permite fazer?",
+      "respostas": [
+        "Ler ou definir o conteúdo HTML de um elemento, interpretando as tags",
+        "Ler apenas o texto sem tags de um campo",
+        "Apagar o elemento da página",
+        "Mudar o id do elemento"
+      ]
+    },
+    {
+      "pergunta": "112. Qual é a diferença entre innerHTML e textContent ao atribuir um texto?",
+      "respostas": [
+        "innerHTML interpreta as tags HTML; textContent mostra tudo como texto puro",
+        "textContent interpreta tags; innerHTML não",
+        "Os dois fazem exatamente a mesma coisa",
+        "innerHTML só funciona em campos de formulário"
+      ]
+    },
+    {
+      "pergunta": "113. O que faz elemento.addEventListener(\"click\", funcao)?",
+      "respostas": [
+        "Registra uma função para ser executada quando o evento de clique acontecer",
+        "Executa a função imediatamente",
+        "Clica no elemento automaticamente",
+        "Cria um novo elemento na página"
+      ]
+    },
+    {
+      "pergunta": "114. Por que a função é passada sem parênteses em addEventListener(\"click\", funcao)?",
+      "respostas": [
+        "Porque ela é passada como callback para ser chamada só quando o evento ocorrer",
+        "Porque funções async não aceitam parênteses",
+        "Porque os parênteses causam erro de sintaxe no HTML",
+        "Porque assim ela é executada duas vezes"
+      ]
+    },
+    {
+      "pergunta": "115. O que aconteceria se fosse escrito addEventListener(\"click\", funcao())?",
+      "respostas": [
+        "A função seria executada imediatamente e seu retorno seria passado como callback",
+        "Nada mudaria, é a mesma coisa",
+        "O evento seria executado duas vezes por clique",
+        "O navegador mostraria um aviso de erro de sintaxe"
+      ]
+    },
+    {
+      "pergunta": "116. O que é uma API, em termos gerais?",
+      "respostas": [
+        "Uma interface que permite a um programa se comunicar com outro e pedir dados ou serviços",
+        "Um tipo de banco de dados",
+        "Uma linguagem de marcação",
+        "Um navegador sem interface gráfica"
+      ]
+    },
+    {
+      "pergunta": "117. Para que serve uma API Key?",
+      "respostas": [
+        "Identificar quem está usando a API e controlar o acesso a ela",
+        "Criptografar o JSON recebido",
+        "Aumentar a velocidade da conexão",
+        "Converter a resposta em objeto"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+  "1": [
+    {
+      "pergunta": "1. O que é ruído no processo comunicacional?",
+      "Explicacao": "Ruído é tudo o que atrapalha a mensagem de chegar inteira ao receptor.",
+      "respostas": [
+        "Tudo o que atrapalha a mensagem de chegar inteira ao receptor",
+        "Toda mensagem enviada ao receptor que não recebe nenhuma resposta",
+        "A repetição da mesma ideia por vários canais ao mesmo tempo",
+        "O atraso entre o envio da mensagem e a leitura pelo receptor"
+      ]
+    },
+    {
+      "pergunta": "2. Qual destes é um dos ruídos citados na aula?",
+      "Explicacao": "A aula lista seis ruídos: sobrecarga de informações, fontes de informações, localização física, distrações, defensiva e linguagem inadequada.",
+      "respostas": [
+        "Sobrecarga de informações",
+        "Ausência de feedback do receptor",
+        "Excesso de formalidade na linguagem",
+        "Atraso na resposta do receptor"
+      ]
+    },
+    {
+      "pergunta": "3. A comunicação paralinguística é formada por:",
+      "Explicacao": "A paralinguística é a voz: entonação, ritmo e pausas, e não as palavras em si.",
+      "respostas": [
+        "Voz, entonação, ritmo e pausas",
+        "Gestos, postura e expressão facial",
+        "Símbolos, imagens e desenhos",
+        "Textos escritos em documentos formais"
+      ]
+    },
+    {
+      "pergunta": "4. O que é jargão?",
+      "Explicacao": "Jargão é a linguagem técnica de uma profissão, como a policial, a jurídica e a médica.",
+      "respostas": [
+        "A linguagem técnica própria de uma profissão",
+        "A linguagem informal usada por um grupo",
+        "Uma palavra de origem estrangeira",
+        "Um erro de ortografia muito repetido"
+      ]
+    },
+    {
+      "pergunta": "5. O que é gíria?",
+      "Explicacao": "Gíria é a linguagem informal de um grupo. Jargão e gíria viram ruído quando o outro não entende.",
+      "respostas": [
+        "A linguagem informal usada por um grupo",
+        "A linguagem técnica de uma profissão",
+        "Uma expressão usada só na escrita",
+        "Uma frase pronta e sem originalidade"
+      ]
+    },
+    {
+      "pergunta": "6. Qual é a lição do exemplo \"Você vai de skate à missa?\"",
+      "Explicacao": "Destacar VOCÊ, DE SKATE ou À MISSA muda o que a pergunta quer saber sem mudar nenhuma palavra: a entonação altera o sentido.",
+      "respostas": [
+        "A entonação muda o sentido sem mudar as palavras",
+        "A pontuação pesa mais do que a entonação na fala",
+        "Perguntas longas confundem mais que as curtas",
+        "O sentido depende apenas do vocabulário escolhido"
+      ]
+    },
+    {
+      "pergunta": "7. O que caracteriza um fato, na distinção entre fatos e inferências?",
+      "Explicacao": "Fato é uma afirmativa baseada no que você vê ou observa com os seus sentidos, limitada ao que foi observado.",
+      "respostas": [
+        "Afirmativa baseada no que se observa com os sentidos",
+        "Afirmativa sobre o futuro ou uma esperança",
+        "Afirmativa que vai além do que foi observado",
+        "Afirmativa feita antes de qualquer observação"
+      ]
+    },
+    {
+      "pergunta": "8. O que caracteriza uma inferência?",
+      "Explicacao": "Inferência vai além do que foi observado: futuro, esperança, predição. Pode ser feita em número ilimitado e em qualquer ocasião.",
+      "respostas": [
+        "Vai além dos limites do que foi observado",
+        "Fica restrita ao que a pessoa viu",
+        "Só pode ser feita após a experiência",
+        "Existe em número limitado e definido"
+      ]
+    },
+    {
+      "pergunta": "9. Qual afirmação sobre fatos e inferências é verdadeira?",
+      "Explicacao": "Fatos são definidos após a observação e em número limitado. Inferências podem ser feitas em número ilimitado e a qualquer momento.",
+      "respostas": [
+        "Inferências podem ser feitas em número ilimitado",
+        "Fatos podem ser feitos em número ilimitado",
+        "Inferências são definidas só depois da observação",
+        "Fatos vão além do que a pessoa observou"
+      ]
+    },
+    {
+      "pergunta": "10. Os slides com as 24 dicas de escrita são escritos de que forma?",
+      "Explicacao": "Cada dica é escrita quebrando a própria regra, para que o aluno perceba o erro.",
+      "respostas": [
+        "Cada dica quebra a regra que ensina",
+        "Cada dica vem com um exemplo correto",
+        "As dicas aparecem em ordem de importância",
+        "As dicas usam só frases curtas e diretas"
+      ]
+    },
+    {
+      "pergunta": "11. Como a aula define negociação?",
+      "Explicacao": "É o processo de alcançar objetivos por meio de acordo, em situações com interesses comuns e conflitantes.",
+      "respostas": [
+        "Buscar acordos quando há interesses comuns e conflitantes",
+        "Impor uma decisão a quem tem menos poder na conversa",
+        "Trocar propostas até que uma das partes desista da disputa",
+        "Resolver conflitos de forma que ninguém precise ceder"
+      ]
+    },
+    {
+      "pergunta": "12. O que é o conhecimento do negócio, como habilidade do negociador?",
+      "Explicacao": "É o conhecimento mínimo do assunto negociado, necessário até para saber se a negociação foi boa ou não.",
+      "respostas": [
+        "O conhecimento mínimo do assunto negociado",
+        "O domínio de técnicas e macetes de negociação",
+        "O conhecimento do estilo de cada negociador",
+        "O histórico de acordos fechados pela empresa"
+      ]
+    },
+    {
+      "pergunta": "13. Como o negociador de estilo catalisador pode ser visto pelos outros?",
+      "Explicacao": "Na tabela dos estilos, o catalisador pode ser visto assim: superficial, irreal e estratosférico nas decisões e ações.",
+      "respostas": [
+        "Superficial, irreal e estratosférico nas decisões e ações",
+        "Incapaz de cumprir prazos, mais missionário do que executivo",
+        "Insensível às pessoas, durão e até carrasco com a equipe",
+        "Perfeccionista, detalhista em excesso e procrastinador"
+      ]
+    },
+    {
+      "pergunta": "14. Como o negociador de estilo apoiador pode ser visto pelos outros?",
+      "Explicacao": "Na tabela dos estilos, o apoiador pode ser visto assim: incapaz de cumprir prazos, mais missionário do que executivo.",
+      "respostas": [
+        "Incapaz de cumprir prazos, mais missionário do que executivo",
+        "Superficial, irreal e estratosférico nas decisões e ações",
+        "Insensível às pessoas, durão e até carrasco com a equipe",
+        "Perfeccionista, detalhista em excesso e procrastinador"
+      ]
+    },
+    {
+      "pergunta": "15. Como o negociador de estilo controlador pode ser visto pelos outros?",
+      "Explicacao": "Na tabela dos estilos, o controlador pode ser visto assim: insensível às pessoas, durão e até carrasco com a equipe.",
+      "respostas": [
+        "Insensível às pessoas, durão e até carrasco com a equipe",
+        "Superficial, irreal e estratosférico nas decisões e ações",
+        "Incapaz de cumprir prazos, mais missionário do que executivo",
+        "Perfeccionista, detalhista em excesso e procrastinador"
+      ]
+    },
+    {
+      "pergunta": "16. Como o negociador de estilo analítico pode ser visto pelos outros?",
+      "Explicacao": "Na tabela dos estilos, o analítico pode ser visto assim: perfeccionista, detalhista em excesso e procrastinador.",
+      "respostas": [
+        "Perfeccionista, detalhista em excesso e procrastinador",
+        "Superficial, irreal e estratosférico nas decisões e ações",
+        "Incapaz de cumprir prazos, mais missionário do que executivo",
+        "Insensível às pessoas, durão e até carrasco com a equipe"
+      ]
+    },
+    {
+      "pergunta": "17. Segundo a aula, qual é o melhor estilo de negociador?",
+      "Explicacao": "Não existe o melhor: o importante é conhecer o seu estilo e o do outro e apresentar as ideias do jeito que causa mais impacto nele.",
+      "respostas": [
+        "Nenhum, depende de conhecer o seu e o do outro",
+        "O controlador, por buscar resultados com rapidez",
+        "O analítico, por levar mais dados à mesa",
+        "O catalisador, por trazer ideias novas sempre"
+      ]
+    },
+    {
+      "pergunta": "18. O que se faz na etapa de Preparação?",
+      "Explicacao": "Coletar informações sobre a contraparte, entender os objetivos e estabelecer até onde se está disposto a ceder.",
+      "respostas": [
+        "Coletar informações e definir os limites",
+        "Fechar o acordo com o aval das duas partes",
+        "Comparar o previsto com o realizado ao final",
+        "Persuadir o outro com argumentos bem estruturados"
+      ]
+    },
+    {
+      "pergunta": "19. Por que a etapa de Abertura é importante?",
+      "Explicacao": "Na abertura as partes ficam cara a cara e cada uma tenta causar boa impressão. Essa fase define o tom da negociação.",
+      "respostas": [
+        "Porque define o tom da negociação",
+        "Porque é nela que o acordo é assinado",
+        "Porque nela se avalia o resultado final",
+        "Porque é nela que se fixam os prazos"
+      ]
+    },
+    {
+      "pergunta": "20. O que caracteriza a etapa de Barganha?",
+      "Explicacao": "Na barganha a estratégia é convencer e persuadir o outro a ceder, sendo lógico e estruturando os argumentos planejados.",
+      "respostas": [
+        "Convencer o outro com argumentos lógicos",
+        "Dar o aval final e encerrar o negócio",
+        "Reunir dados e entender a contraparte",
+        "Revisar os pontos positivos e negativos"
+      ]
+    },
+    {
+      "pergunta": "21. O que se deve fazer no Fechamento?",
+      "Explicacao": "No fechamento as duas partes dão o aval conclusivo, e cada uma deve oferecer opções para não haver só uma proposta final possível.",
+      "respostas": [
+        "Oferecer opções além da proposta final",
+        "Esconder os limites até o último instante",
+        "Repetir a proposta inicial até ser aceita",
+        "Evitar discutir prazos e responsáveis"
+      ]
+    },
+    {
+      "pergunta": "22. Qual é a ordem correta das cinco etapas da negociação?",
+      "Explicacao": "As etapas são preparação, abertura e troca de informações, barganha, fechamento e controle e avaliação.",
+      "respostas": [
+        "Preparação, abertura, barganha, fechamento, controle",
+        "Abertura, preparação, barganha, controle, fechamento",
+        "Preparação, barganha, abertura, fechamento, controle",
+        "Abertura, barganha, preparação, controle, fechamento"
+      ]
+    },
+    {
+      "pergunta": "23. O que significa o princípio \"Só acaba quando acabou\"?",
+      "Explicacao": "Vale para duas situações: enquanto o acordo não estiver fechado deve-se tentar, e enquanto o combinado não for cumprido a negociação não acabou.",
+      "respostas": [
+        "Tentar até fechar e ver o combinado cumprido",
+        "Insistir até a outra parte desistir de vez",
+        "Encerrar assim que a primeira proposta for aceita",
+        "Só considerar o acordo após a avaliação final"
+      ]
+    },
+    {
+      "pergunta": "24. O que significa o princípio \"Certo é o que dá certo\"?",
+      "Explicacao": "Não há fórmulas mágicas: se o que se faz não está dando certo, deve-se mudar.",
+      "respostas": [
+        "Não há fórmula mágica e o que falha deve mudar",
+        "Seguir sempre o roteiro previamente planejado",
+        "Repetir a tática que funcionou no passado",
+        "Aceitar a decisão da parte que tem mais poder"
+      ]
+    },
+    {
+      "pergunta": "25. Qual é a regra de relacionamento para quem negocia?",
+      "Explicacao": "Primeiro compreender, depois se fazer compreender. Também: saber ouvir, saber perguntar e estar atento às respostas.",
+      "respostas": [
+        "Primeiro compreender, depois se fazer compreender",
+        "Primeiro se fazer compreender, depois compreender",
+        "Falar mais do que ouvir para manter o controle",
+        "Usar a mesma proposta para todas as pessoas"
+      ]
+    },
+    {
+      "pergunta": "26. Qual destes é um dos quatro princípios de Roger Fisher?",
+      "Explicacao": "Os quatro princípios são separar pessoas dos problemas, focar nos interesses, inventar opções de ganhos mútuos e insistir em critérios objetivos.",
+      "respostas": [
+        "Separar as pessoas dos problemas",
+        "Concentrar-se nas posições de cada parte",
+        "Defender sempre a primeira proposta",
+        "Reduzir as opções para acelerar o acordo"
+      ]
+    },
+    {
+      "pergunta": "27. Na negociação baseada em princípios, em que o negociador deve se concentrar?",
+      "Explicacao": "Fisher pede foco nos interesses e não nas posições: o que a pessoa precisa, e não o que diz que quer.",
+      "respostas": [
+        "Nos interesses, e não nas posições",
+        "Nas posições, e não nos interesses",
+        "Nos prazos, e não nos valores",
+        "Nos argumentos, e não nas pessoas"
+      ]
+    },
+    {
+      "pergunta": "28. Qual é a intenção da negociação baseada em princípios de Fisher?",
+      "Explicacao": "As partes buscam benefícios mútuos, popularizado como ganha-ganha, sem descuidar do relacionamento.",
+      "respostas": [
+        "Alcançar benefícios mútuos, o ganha-ganha",
+        "Garantir que uma das partes saia vencedora",
+        "Reduzir o tempo gasto em cada etapa",
+        "Evitar a presença de um mediador externo"
+      ]
+    },
+    {
+      "pergunta": "29. Qual é a equação do sucesso de Herb Cohen?",
+      "Explicacao": "Sucesso = T x I x P, ou seja, Timing x Informação x Poder.",
+      "respostas": [
+        "Sucesso = Timing x Informação x Poder",
+        "Sucesso = Timing + Informação + Poder",
+        "Sucesso = Tempo x Interesse x Proposta",
+        "Sucesso = Tática x Informação x Paciência"
+      ]
+    },
+    {
+      "pergunta": "30. Por que a equação de Cohen é uma multiplicação e não uma soma?",
+      "Explicacao": "Em uma multiplicação, se qualquer fator for zero o resultado é zero: fracasso na negociação.",
+      "respostas": [
+        "Porque um fator zerado zera o resultado",
+        "Porque os fatores têm o mesmo peso",
+        "Porque o resultado deve ser sempre positivo",
+        "Porque cada fator vale no máximo dez"
+      ]
+    },
+    {
+      "pergunta": "31. Segundo Cohen, quando costumam ocorrer as concessões mais importantes?",
+      "Explicacao": "Em geral as concessões mais importantes acontecem na última hora, por isso a paciência recompensa.",
+      "respostas": [
+        "Na última hora da negociação",
+        "Logo na abertura da conversa",
+        "Durante a etapa de preparação",
+        "Depois do fechamento do acordo"
+      ]
+    },
+    {
+      "pergunta": "32. Para Cohen, como o poder deve ser entendido?",
+      "Explicacao": "Poder é a capacidade de fazer com que as coisas sejam realizadas. É um meio, e não um fim.",
+      "respostas": [
+        "Como um meio, e não como um fim",
+        "Como um fim em si mesmo",
+        "Como a capacidade de impor decisões",
+        "Como um recurso exclusivo de quem ocupa cargo"
+      ]
+    },
+    {
+      "pergunta": "33. Segundo Cohen, o que fazer com a informação nas fases iniciais?",
+      "Explicacao": "Informação é poder: pesquise e monte um portfólio da outra parte. No estágio preliminar, revelar algumas informações cria confiança.",
+      "respostas": [
+        "Revelar algumas informações para criar confiança",
+        "Esconder todas as informações até o fechamento",
+        "Coletar dados só depois da barganha",
+        "Compartilhar tudo para acelerar o acordo"
+      ]
+    },
+    {
+      "pergunta": "34. Em qual destas situações a aula recomenda ler o texto em público?",
+      "Explicacao": "Lê-se em discursos oficiais, transmissão de cargo, pronunciamentos com base na lei, orador de formatura e quando o tempo é cronometrado.",
+      "respostas": [
+        "Em cerimônias de transmissão de cargo",
+        "Em conversas informais com colegas",
+        "Em apresentações curtas de vendas",
+        "Em respostas a perguntas da plateia"
+      ]
+    },
+    {
+      "pergunta": "35. Qual destes NÃO é um tipo de improviso citado na aula?",
+      "Explicacao": "O improviso pode ser planejado, inesperado ou memorizado. A leitura é uma forma à parte.",
+      "respostas": [
+        "Lido",
+        "Planejado",
+        "Inesperado",
+        "Memorizado"
+      ]
+    },
+    {
+      "pergunta": "36. Qual destes é um dos quatro elementos da voz?",
+      "Explicacao": "A voz tem pontuação, projeção, variação e ritmo.",
+      "respostas": [
+        "Projeção",
+        "Postura",
+        "Dicção",
+        "Silêncio"
+      ]
+    },
+    {
+      "pergunta": "37. Qual é o máximo de cores recomendado para um slide?",
+      "Explicacao": "A dica da aula é no máximo três cores.",
+      "respostas": [
+        "Três",
+        "Cinco",
+        "Sete",
+        "Dez"
+      ]
+    },
+    {
+      "pergunta": "38. Qual é o tamanho mínimo de fonte recomendado nos slides?",
+      "Explicacao": "A dica da aula é fonte mínima 16.",
+      "respostas": [
+        "16",
+        "10",
+        "12",
+        "20"
+      ]
+    },
+    {
+      "pergunta": "39. Qual é a diferença entre chefe e líder?",
+      "Explicacao": "O chefe impõe pela autoridade do cargo, como mandante. O líder influencia e é influenciado pelo grupo, que coopera espontaneamente.",
+      "respostas": [
+        "O líder influencia e o chefe impõe pelo cargo",
+        "O chefe influencia e o líder impõe pelo cargo",
+        "O chefe cuida das pessoas e o líder das tarefas",
+        "O líder é sempre escolhido pelo grupo"
+      ]
+    },
+    {
+      "pergunta": "40. Qual destes é um dos pilares da eficácia de um gerente?",
+      "Explicacao": "Os três pilares são autoridade, poder e liderança.",
+      "respostas": [
+        "Autoridade",
+        "Obediência",
+        "Disciplina",
+        "Experiência"
+      ]
+    },
+    {
+      "pergunta": "41. Qual pilar da gerência leva alguém a cooperar espontaneamente?",
+      "Explicacao": "Liderança é a capacidade de levar alguém a cooperar espontaneamente e é ela que traz o poder sólido e sustentável.",
+      "respostas": [
+        "Liderança",
+        "Autoridade",
+        "Poder",
+        "Delegação"
+      ]
+    },
+    {
+      "pergunta": "42. Em que se baseia o poder do líder democrático?",
+      "Explicacao": "O líder democrático tem atenção voltada às relações e vê seu poder baseado na credibilidade que o grupo lhe atribui.",
+      "respostas": [
+        "Na credibilidade que o grupo lhe atribui",
+        "No cargo que ele ocupa na empresa",
+        "No controle sobre a execução das tarefas",
+        "No tempo de casa que ele já possui"
+      ]
+    },
+    {
+      "pergunta": "43. Segundo a liderança situacional, de que depende o estilo a ser usado?",
+      "Explicacao": "O estilo depende mais da situação e da maturidade do liderado do que da personalidade do líder.",
+      "respostas": [
+        "Da situação e da maturidade do liderado",
+        "Da personalidade e do carisma do líder",
+        "Do tamanho e do setor da empresa",
+        "Do cargo e do tempo de empresa do líder"
+      ]
+    },
+    {
+      "pergunta": "44. Que estilo é indicado para maturidade baixa M1, sem capacidade nem vontade?",
+      "Explicacao": "M1 pede o estilo Determinar: tarefa alta e relacionamento baixo.",
+      "respostas": [
+        "Determinar",
+        "Persuadir",
+        "Compartilhar",
+        "Delegar"
+      ]
+    },
+    {
+      "pergunta": "45. Que estilo é indicado para quem tem disposição mas ainda não tem capacidade, o M2?",
+      "Explicacao": "M2 pede o estilo Persuadir: tarefa alta e relacionamento alto.",
+      "respostas": [
+        "Persuadir",
+        "Determinar",
+        "Compartilhar",
+        "Delegar"
+      ]
+    },
+    {
+      "pergunta": "46. Que estilo é indicado para quem tem capacidade mas pouca disposição, o M3?",
+      "Explicacao": "M3 pede o estilo Compartilhar: tarefa baixa e relacionamento alto.",
+      "respostas": [
+        "Compartilhar",
+        "Persuadir",
+        "Determinar",
+        "Delegar"
+      ]
+    },
+    {
+      "pergunta": "47. Que estilo é indicado para quem tem capacidade e disposição, o M4?",
+      "Explicacao": "M4 pede o estilo Delegar: tarefa baixa e relacionamento baixo.",
+      "respostas": [
+        "Delegar",
+        "Compartilhar",
+        "Persuadir",
+        "Determinar"
+      ]
+    },
+    {
+      "pergunta": "48. Qual combinação descreve o estilo Persuadir?",
+      "Explicacao": "Persuadir envolve alto comportamento de tarefa e alto comportamento de relacionamento.",
+      "respostas": [
+        "Tarefa alta e relacionamento alto",
+        "Tarefa alta e relacionamento baixo",
+        "Tarefa baixa e relacionamento alto",
+        "Tarefa baixa e relacionamento baixo"
+      ]
+    },
+    {
+      "pergunta": "49. Qual combinação descreve o estilo Compartilhar?",
+      "Explicacao": "Compartilhar tem relacionamento alto e tarefa baixa: líder e liderado decidem juntos.",
+      "respostas": [
+        "Tarefa baixa e relacionamento alto",
+        "Tarefa alta e relacionamento alto",
+        "Tarefa alta e relacionamento baixo",
+        "Tarefa baixa e relacionamento baixo"
+      ]
+    },
+    {
+      "pergunta": "50. O que significa a sigla CLT?",
+      "Explicacao": "CLT é a Consolidação das Leis do Trabalho. O slide da aula traz \"Confederação\" por engano.",
+      "respostas": [
+        "Consolidação das Leis do Trabalho",
+        "Confederação das Leis do Trabalho",
+        "Central de Leis Trabalhistas",
+        "Código das Leis do Trabalhador"
+      ]
+    },
+    {
+      "pergunta": "51. Qual destes é um benefício da CLT garantido por lei?",
+      "Explicacao": "A CLT garante direitos como férias, 13º salário, FGTS, INSS e licença maternidade ou paternidade.",
+      "respostas": [
+        "Décimo terceiro salário",
+        "Plano de saúde obrigatório",
+        "Remuneração sempre maior",
+        "Emissão da própria nota fiscal"
+      ]
+    },
+    {
+      "pergunta": "52. Como funciona a tributação para quem trabalha como PJ?",
+      "Explicacao": "O PJ gerencia os próprios impostos e contribuições, como ISS e IRPJ, e emite nota fiscal.",
+      "respostas": [
+        "O próprio trabalhador gerencia seus impostos",
+        "O INSS é descontado na folha de pagamento",
+        "A empresa recolhe todos os tributos",
+        "Não há cobrança de impostos nesse regime"
+      ]
+    }
+  ]
+}

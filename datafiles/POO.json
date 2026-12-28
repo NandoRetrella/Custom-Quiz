@@ -1,0 +1,850 @@
+{
+  "1": [
+    {
+      "pergunta": "1. O que é um namespace em C#?",
+      "respostas": [
+        "Um agrupador de código que evita conflito de nomes entre classes",
+        "Um tipo de variável numérica",
+        "Um sinônimo de classe",
+        "Um método especial de entrada do programa"
+      ]
+    },
+    {
+      "pergunta": "2. Para que servem as linhas using System; no topo de um arquivo C#?",
+      "respostas": [
+        "Para importar código de outros namespaces no arquivo",
+        "Para criar uma nova classe chamada System",
+        "Para deletar bibliotecas não usadas",
+        "Para definir o nome do projeto"
+      ]
+    },
+    {
+      "pergunta": "3. Se dois projetos diferentes tiverem uma classe Circulo cada, o que permite ao C# diferenciar qual Circulo está sendo usado?",
+      "respostas": [
+        "O namespace de cada classe",
+        "A ordem em que os arquivos foram criados",
+        "O tamanho do código de cada classe",
+        "Não é possível ter duas classes com o mesmo nome, mesmo em projetos diferentes"
+      ]
+    },
+    {
+      "pergunta": "4. O que é uma classe em C#?",
+      "respostas": [
+        "A criação manual de um novo tipo de dado",
+        "Um objeto já criado na memória",
+        "Um método especial de entrada do programa",
+        "Um modificador de acesso"
+      ]
+    },
+    {
+      "pergunta": "5. O que significa \"instanciar\" um objeto?",
+      "respostas": [
+        "Criar o objeto real na memória, usando a palavra-chave new",
+        "Apagar um objeto da memória",
+        "Definir os modificadores de acesso de uma classe",
+        "Herdar de uma classe base"
+      ]
+    },
+    {
+      "pergunta": "6. No código Contato c = new Contato(\"Maria\", \"maria@gmail\", \"...\", \"...\"), o que a palavra new faz exatamente?",
+      "respostas": [
+        "Aloca memória nova, executa o construtor e retorna a referência",
+        "Apenas declara uma variável, sem criar nada na memória",
+        "Apaga qualquer objeto Contato que já exista",
+        "Transforma a classe Contato em uma interface"
+      ]
+    },
+    {
+      "pergunta": "7. Se você criar três objetos Contato diferentes com new Contato(...) três vezes, o que acontece se você alterar o nome de um deles?",
+      "respostas": [
+        "Nada acontece nos outros dois objetos",
+        "O nome dos outros dois muda automaticamente",
+        "O programa gera um erro de compilação",
+        "Os três objetos passam a ser o mesmo, fundidos em um só"
+      ]
+    },
+    {
+      "pergunta": "8. O que os modificadores de acesso (public, private, internal, protected) controlam?",
+      "respostas": [
+        "Quem pode acessar aquele membro da classe",
+        "O tipo de dado de uma variável",
+        "Apenas a cor do código no editor",
+        "Se o método retorna ou não um valor"
+      ]
+    },
+    {
+      "pergunta": "9. Quem pode acessar um membro marcado como private?",
+      "respostas": [
+        "Só código de dentro da própria classe",
+        "Qualquer código, de qualquer projeto",
+        "Apenas classes filhas (herança)",
+        "Apenas o método Main"
+      ]
+    },
+    {
+      "pergunta": "10. Quem pode acessar um membro marcado como internal?",
+      "respostas": [
+        "Só código dentro do mesmo projeto",
+        "Só a própria classe",
+        "Qualquer código, de qualquer projeto externo",
+        "Ninguém, nem mesmo a própria classe"
+      ]
+    },
+    {
+      "pergunta": "11. Quem pode acessar um membro marcado como public?",
+      "respostas": [
+        "Qualquer código, de qualquer classe ou projeto",
+        "Só a própria classe",
+        "Só classes do mesmo namespace",
+        "Apenas o construtor da classe"
+      ]
+    },
+    {
+      "pergunta": "12. Quem pode acessar um membro marcado como protected?",
+      "respostas": [
+        "A própria classe e suas classes filhas",
+        "Qualquer código externo, sem restrição",
+        "Apenas classes de outros projetos",
+        "Ninguém pode acessar membros protected"
+      ]
+    },
+    {
+      "pergunta": "13. Por que a classe Program, que contém o Main, costuma ser marcada como internal em vez de public?",
+      "respostas": [
+        "Porque Program só serve para rodar aquele programa específico",
+        "Porque internal é obrigatório para o método Main funcionar",
+        "Porque classes com Main não podem ter modificador de acesso",
+        "Porque internal é mais rápido de compilar"
+      ]
+    },
+    {
+      "pergunta": "14. Qual é a ideia central por trás de restringir o acesso a membros de uma classe (encapsulamento)?",
+      "respostas": [
+        "Expor o mínimo necessário, protegendo os dados do objeto",
+        "Deixar tudo público para facilitar o uso",
+        "Impedir que o programa seja compilado",
+        "Tornar o código mais lento de propósito"
+      ]
+    },
+    {
+      "pergunta": "15. O que é um campo (field) em C#?",
+      "respostas": [
+        "Uma variável simples que pertence à classe",
+        "Um método que retorna um valor",
+        "Um tipo de laço de repetição",
+        "Um modificador de acesso"
+      ]
+    },
+    {
+      "pergunta": "16. O que diferencia um campo comum de uma variável declarada dentro de um método?",
+      "respostas": [
+        "O campo existe por objeto; a variável de método dura só a execução dele",
+        "Não existe diferença nenhuma",
+        "O campo só pode ser numérico",
+        "A variável de método é sempre pública"
+      ]
+    },
+    {
+      "pergunta": "17. O que é uma propriedade (property) no formato moderno do C#, como public String nome { get; private set; }?",
+      "respostas": [
+        "Um jeito de expor um dado, controlando leitura e escrita separadamente",
+        "Um sinônimo exato de método void",
+        "Uma forma de declarar constantes apenas",
+        "Um tipo de laço de repetição"
+      ]
+    },
+    {
+      "pergunta": "18. No exemplo public String celular { get; private set; }, quem pode ler o valor de celular?",
+      "respostas": [
+        "Qualquer código externo, pois o get é público",
+        "Só a própria classe",
+        "Ninguém, pois o set é privado",
+        "Apenas o construtor"
+      ]
+    },
+    {
+      "pergunta": "19. No mesmo exemplo public String celular { get; private set; }, quem pode alterar o valor de celular?",
+      "respostas": [
+        "Só código de dentro da própria classe",
+        "Qualquer código externo",
+        "Ninguém, nem a própria classe",
+        "Apenas outras classes do mesmo projeto"
+      ]
+    },
+    {
+      "pergunta": "20. O que é um construtor em C#?",
+      "respostas": [
+        "Um método especial, sem retorno, que roda ao usar new",
+        "Um método comum, como qualquer outro, sem regras especiais",
+        "Uma variável que guarda o nome da classe",
+        "Um modificador de acesso"
+      ]
+    },
+    {
+      "pergunta": "21. Quantas vezes um construtor roda para cada objeto criado?",
+      "respostas": [
+        "Uma vez, no momento da criação do objeto",
+        "Nunca roda automaticamente",
+        "A cada vez que um método da classe é chamado",
+        "Continuamente, em loop"
+      ]
+    },
+    {
+      "pergunta": "22. O que é um construtor implícito (ou \"padrão\")?",
+      "respostas": [
+        "Um construtor gerado automaticamente pelo C#, sem parâmetros",
+        "Um construtor que você precisa escrever manualmente sempre",
+        "Um construtor que só existe em interfaces",
+        "Um erro de compilação"
+      ]
+    },
+    {
+      "pergunta": "23. O que acontece com o construtor implícito assim que você escreve um construtor explícito na classe?",
+      "respostas": [
+        "O C# para de gerar o construtor implícito automaticamente",
+        "Nada muda, os dois continuam coexistindo",
+        "O construtor explícito é ignorado",
+        "A classe passa a não aceitar mais nenhum construtor"
+      ]
+    },
+    {
+      "pergunta": "24. Se uma classe só tem um construtor explícito que exige um parâmetro (public Circulo(float raio)), o que acontece se você tentar new Circulo() sem argumentos?",
+      "respostas": [
+        "Não compila, pois o construtor sem parâmetros não existe mais",
+        "Funciona normalmente, com raio igual a zero",
+        "Gera um erro apenas em tempo de execução, não de compilação",
+        "O C# cria um raio aleatório automaticamente"
+      ]
+    },
+    {
+      "pergunta": "25. No construtor public Contato(string nome, ...), para que serve a linha this.nome = nome;?",
+      "respostas": [
+        "Para atribuir o valor recebido pelo parâmetro ao campo da classe",
+        "Para criar uma nova variável chamada nome",
+        "Para apagar o valor da propriedade nome",
+        "Para comparar dois nomes diferentes"
+      ]
+    },
+    {
+      "pergunta": "26. O que a palavra-chave this representa dentro de um método de instância?",
+      "respostas": [
+        "O próprio objeto que está executando aquele código",
+        "A classe pai",
+        "Um valor numérico fixo",
+        "O nome do namespace"
+      ]
+    },
+    {
+      "pergunta": "27. Por que o this é necessário quando o parâmetro de um método tem o mesmo nome que o campo da classe (ex: ambos chamados raio)?",
+      "respostas": [
+        "Porque sem ele haveria ambiguidade entre parâmetro e campo",
+        "Porque sem ele o código não compila em nenhuma hipótese",
+        "Porque this é obrigatório em toda linha de código C#",
+        "Porque this transforma o campo em público"
+      ]
+    },
+    {
+      "pergunta": "28. Se o parâmetro de um método tivesse um nome diferente do campo da classe (ex: novoRaio em vez de raio), o uso de this seria obrigatório?",
+      "respostas": [
+        "Não, seria apenas opcional, por questão de estilo",
+        "Sim, sempre obrigatório em qualquer situação",
+        "Não, e nesse caso o uso de this geraria erro de compilação",
+        "Sim, mas apenas em métodos privados"
+      ]
+    },
+    {
+      "pergunta": "29. O que significa um método ser do tipo void?",
+      "respostas": [
+        "Que ele não devolve nenhum valor",
+        "Que ele sempre retorna um número",
+        "Que ele é obrigatoriamente privado",
+        "Que ele não pode receber parâmetros"
+      ]
+    },
+    {
+      "pergunta": "30. Qual a diferença entre um método void e um método como public float Area()?",
+      "respostas": [
+        "Area() devolve um valor com return; void não devolve nada",
+        "Não existe diferença nenhuma",
+        "Métodos void são sempre mais rápidos",
+        "Area() não pode ser chamado de fora da classe"
+      ]
+    },
+    {
+      "pergunta": "31. O que é um \"cast\", como em (float)Math.PI?",
+      "respostas": [
+        "Uma conversão explícita de um tipo para outro",
+        "Uma forma de deletar uma variável",
+        "Um tipo de laço de repetição",
+        "Um sinônimo de construtor"
+      ]
+    },
+    {
+      "pergunta": "32. Por que é necessário usar (float) ao usar Math.PI dentro de um método que retorna float?",
+      "respostas": [
+        "Porque Math.PI é double, e o C# exige conversão explícita para float",
+        "Porque Math.PI não existe em C#",
+        "Porque todo número em C# precisa de cast",
+        "Porque float não aceita valores decimais"
+      ]
+    },
+    {
+      "pergunta": "33. O que é uma Exception em C#?",
+      "respostas": [
+        "Um objeto que representa um erro em tempo de execução",
+        "Um tipo de laço de repetição",
+        "Um sinônimo de método construtor",
+        "Um modificador de acesso"
+      ]
+    },
+    {
+      "pergunta": "34. O que a palavra-chave throw faz?",
+      "respostas": [
+        "Lança manualmente uma exceção, interrompendo o código",
+        "Cria uma nova classe",
+        "Finaliza o programa sem mostrar nenhum erro",
+        "Declara uma variável do tipo Exception, sem lançá-la"
+      ]
+    },
+    {
+      "pergunta": "35. O que acontece se uma exceção é lançada com throw e nenhum catch está preparado para capturá-la?",
+      "respostas": [
+        "O programa quebra e mostra a mensagem de erro",
+        "Nada acontece, o programa continua normalmente",
+        "A exceção é ignorada silenciosamente",
+        "O C# corrige o erro automaticamente"
+      ]
+    },
+    {
+      "pergunta": "36. No trecho throw new Exception(\"Raio negativo não pode!!\"), o que new Exception(...) faz antes do throw disparar o erro?",
+      "respostas": [
+        "Apenas cria o objeto Exception, ainda sem lançar nada",
+        "Já interrompe o programa imediatamente",
+        "Apaga a variável raio",
+        "Cria uma nova classe chamada Exception"
+      ]
+    },
+    {
+      "pergunta": "37. Qual a função do bloco try?",
+      "respostas": [
+        "Marcar o trecho de código que pode gerar um erro",
+        "Marcar o trecho de código que deve ser sempre ignorado",
+        "Definir os modificadores de acesso de uma classe",
+        "Substituir a necessidade de um construtor"
+      ]
+    },
+    {
+      "pergunta": "38. Qual a função do bloco catch (Exception ex)?",
+      "respostas": [
+        "Capturar e tratar o erro, evitando que o programa quebre",
+        "Lançar uma nova exceção",
+        "Impedir que qualquer erro exista no código",
+        "Substituir o construtor da classe"
+      ]
+    },
+    {
+      "pergunta": "39. O que a variável ex dentro de um catch (Exception ex) representa?",
+      "respostas": [
+        "O objeto de erro lançado, com detalhes do que aconteceu",
+        "Um número aleatório gerado pelo sistema",
+        "O nome da classe onde o erro ocorreu",
+        "Uma variável vazia, sem utilidade"
+      ]
+    },
+    {
+      "pergunta": "40. O que é ArgumentException, em comparação com Exception genérica?",
+      "respostas": [
+        "Uma classe mais específica, usada para sinalizar argumento inválido",
+        "É exatamente a mesma coisa, apenas com nome diferente",
+        "É usada apenas em métodos void",
+        "É uma interface, não uma classe"
+      ]
+    },
+    {
+      "pergunta": "41. Qual a vantagem de usar uma exceção específica como ArgumentException em vez de Exception genérica?",
+      "respostas": [
+        "Permite diferenciar o tipo específico de problema ocorrido",
+        "Não há vantagem nenhuma",
+        "ArgumentException é mais rápida de processar",
+        "ArgumentException nunca precisa de throw"
+      ]
+    },
+    {
+      "pergunta": "42. Qual o princípio central por trás do uso de try/catch?",
+      "respostas": [
+        "Proteger o programa de encerrar abruptamente diante de um erro",
+        "Fazer o programa rodar mais rápido",
+        "Eliminar a necessidade de validação de dados",
+        "Substituir os modificadores de acesso"
+      ]
+    },
+    {
+      "pergunta": "43. No trecho catch (Exception ex) { throw; }, o que o throw sozinho (sem especificar a exceção) faz?",
+      "respostas": [
+        "Relança a mesma exceção, preservando o stack trace original",
+        "Cria uma nova exceção genérica, sem relação com a original",
+        "Ignora o erro silenciosamente",
+        "Encerra o bloco catch sem fazer nada"
+      ]
+    },
+    {
+      "pergunta": "44. Qual a diferença entre throw; e throw ex; dentro de um bloco catch?",
+      "respostas": [
+        "throw; preserva o stack trace; throw ex; o reseta",
+        "Não existe diferença nenhuma entre eles",
+        "throw ex; é sempre mais seguro",
+        "throw; só funciona fora de blocos catch"
+      ]
+    },
+    {
+      "pergunta": "45. O que o bloco finally faz em uma estrutura try/catch?",
+      "respostas": [
+        "Executa sempre, tenha havido erro ou não",
+        "Executa apenas se houver erro",
+        "Substitui completamente o bloco catch",
+        "Impede o programa de continuar rodando"
+      ]
+    },
+    {
+      "pergunta": "46. O que os dois-pontos (:) representam em public partial class FormContatos : Form?",
+      "respostas": [
+        "Herança — FormContatos herda de Form",
+        "Implementação de interface",
+        "Um erro de sintaxe",
+        "Uma sobrecarga de método"
+      ]
+    },
+    {
+      "pergunta": "47. O que significa dizer que FormContatos herda de Form?",
+      "respostas": [
+        "FormContatos herda o comportamento pronto de uma janela",
+        "FormContatos perde todas as funcionalidades de janela",
+        "Form passa a ser controlado por FormContatos",
+        "As duas classes se tornam idênticas"
+      ]
+    },
+    {
+      "pergunta": "48. O que é uma interface, como IComparable<Contato>?",
+      "respostas": [
+        "Uma declaração do que a classe deve fazer, sem implementação",
+        "Uma classe comum, sem nenhuma diferença de uma classe normal",
+        "Um tipo de exceção",
+        "Um método especial de entrada do programa"
+      ]
+    },
+    {
+      "pergunta": "49. Qual a principal diferença entre herança de classe (: Form) e implementação de interface (: IComparable<Contato>), mesmo usando o mesmo símbolo :?",
+      "respostas": [
+        "Herança traz comportamento pronto; interface só obriga a implementar",
+        "Não existe diferença nenhuma",
+        "Interfaces só podem ser usadas em Windows Forms",
+        "Herança é sempre opcional, interface é sempre obrigatória"
+      ]
+    },
+    {
+      "pergunta": "50. Quando uma classe implementa uma interface, o que o compilador exige dela?",
+      "respostas": [
+        "Que ela implemente todos os métodos prometidos pela interface",
+        "Nada, a implementação é totalmente opcional",
+        "Que ela se torne automaticamente pública",
+        "Que ela nunca tenha construtor próprio"
+      ]
+    },
+    {
+      "pergunta": "51. Para que serve a interface IComparable<T>?",
+      "respostas": [
+        "Para permitir comparar objetos do mesmo tipo entre si",
+        "Para permitir que uma classe seja convertida em string automaticamente",
+        "Para impedir que um objeto seja instanciado",
+        "Para definir o construtor da classe"
+      ]
+    },
+    {
+      "pergunta": "52. O método CompareTo retorna um valor negativo quando:",
+      "respostas": [
+        "O objeto atual (this) é menor que o outro",
+        "Os dois objetos são exatamente iguais",
+        "O objeto atual (this) é maior que o outro objeto comparado",
+        "Ocorreu um erro durante a comparação"
+      ]
+    },
+    {
+      "pergunta": "53. O método CompareTo retorna zero quando:",
+      "respostas": [
+        "Os dois objetos são considerados iguais para fins de ordenação",
+        "O objeto atual é menor que o outro",
+        "O objeto atual é maior que o outro",
+        "Nunca retorna zero"
+      ]
+    },
+    {
+      "pergunta": "54. O método CompareTo retorna um valor positivo quando:",
+      "respostas": [
+        "O objeto atual (this) é maior que o outro",
+        "Os dois objetos são iguais",
+        "O objeto atual é menor que o outro",
+        "Ocorreu uma exceção"
+      ]
+    },
+    {
+      "pergunta": "55. No exemplo em que Contato implementa CompareTo delegando para cpf.CompareTo(other.cpf), por que isso funciona?",
+      "respostas": [
+        "Porque cpf é string, e string já sabe se comparar naturalmente",
+        "Porque cpf é um número inteiro",
+        "Porque CompareTo sempre retorna zero para strings",
+        "Porque cpf é um campo estático"
+      ]
+    },
+    {
+      "pergunta": "56. Por que implementar IComparable<T> é importante para que o método Sort() de uma List<T> funcione corretamente com objetos personalizados?",
+      "respostas": [
+        "Sort() depende do CompareTo para decidir a ordem dos objetos",
+        "Sort() não precisa de IComparable, funciona sozinho em qualquer objeto",
+        "IComparable é usado apenas para ordenar números",
+        "Sort() ordena sempre por ordem alfabética do nome da classe"
+      ]
+    },
+    {
+      "pergunta": "57. Toda classe em C#, mesmo sem você escrever nada, já vem com qual método \"de fábrica\"?",
+      "respostas": [
+        "ToString()",
+        "CompareTo()",
+        "Sort()",
+        "Append()"
+      ]
+    },
+    {
+      "pergunta": "58. O que o ToString() padrão (não sobrescrito) de uma classe retorna?",
+      "respostas": [
+        "Apenas o nome do tipo da classe",
+        "Uma string vazia",
+        "Todos os valores das propriedades formatados automaticamente",
+        "Um erro de compilação"
+      ]
+    },
+    {
+      "pergunta": "59. O que a palavra-chave override faz quando aplicada ao ToString()?",
+      "respostas": [
+        "Reescreve o comportamento padrão do método herdado",
+        "Cria um novo método com nome diferente",
+        "Impede que o método seja chamado",
+        "Transforma o método em privado automaticamente"
+      ]
+    },
+    {
+      "pergunta": "60. Depois de sobrescrever o ToString() de uma classe, o que acontece quando você chama Console.WriteLine(objeto) ou objeto.ToString()?",
+      "respostas": [
+        "O C# usa a versão personalizada que você escreveu",
+        "O C# ainda usa a versão padrão, ignorando o override",
+        "O programa gera erro de compilação",
+        "O método precisa ser chamado com outro nome"
+      ]
+    },
+    {
+      "pergunta": "61. No exemplo sb.AppendLine(c.ToString()), o ToString() do objeto c é chamado de forma explícita ou implícita?",
+      "respostas": [
+        "É chamada de forma explícita, com .ToString() no código",
+        "É sempre implícita, nunca pode ser chamada diretamente",
+        "Não é chamada de forma alguma",
+        "É chamada apenas se houver erro"
+      ]
+    },
+    {
+      "pergunta": "62. O que é sobrecarga de método (overload)?",
+      "respostas": [
+        "Vários métodos com mesmo nome, diferenciados pelos parâmetros",
+        "Ter vários métodos com nomes totalmente diferentes",
+        "Reescrever um método herdado de uma classe pai",
+        "Um sinônimo de construtor implícito"
+      ]
+    },
+    {
+      "pergunta": "63. Como o C# decide qual versão de um método sobrecarregado chamar?",
+      "respostas": [
+        "De acordo com os argumentos passados na chamada",
+        "Sempre chama a primeira versão declarada no código",
+        "Aleatoriamente",
+        "Sempre gera erro de ambiguidade"
+      ]
+    },
+    {
+      "pergunta": "64. Qual a diferença entre sobrecarga (overload) e override?",
+      "respostas": [
+        "Sobrecarga repete nomes com assinaturas diferentes; override reescreve um método herdado",
+        "São exatamente a mesma coisa",
+        "override só existe para métodos void",
+        "Sobrecarga só pode ser usada em construtores"
+      ]
+    },
+    {
+      "pergunta": "65. O AppendLine() do StringBuilder, que possui várias versões (AppendLine() e AppendLine(string)), é um exemplo de qual conceito?",
+      "respostas": [
+        "Sobrecarga de método",
+        "Herança",
+        "Composição",
+        "Interface"
+      ]
+    },
+    {
+      "pergunta": "66. O que é List<T> em C#?",
+      "respostas": [
+        "Uma lista genérica, que aceita apenas o tipo especificado",
+        "Um array de tamanho fixo, que não pode crescer",
+        "Um tipo de exceção",
+        "Um modificador de acesso"
+      ]
+    },
+    {
+      "pergunta": "67. Se você declara private List<Contato> listaContatos, o que acontece se tentar listaContatos.Add(\"texto qualquer\")?",
+      "respostas": [
+        "O compilador não deixa, pois a lista só aceita objetos Contato",
+        "Funciona normalmente, adicionando o texto à lista",
+        "O texto é automaticamente convertido em um Contato vazio",
+        "Gera apenas um aviso, mas compila normalmente"
+      ]
+    },
+    {
+      "pergunta": "68. Qual a principal vantagem de List<T> em relação a um array comum?",
+      "respostas": [
+        "List<T> cresce e encolhe sozinha, com vários métodos prontos",
+        "List<T> sempre tem tamanho fixo, igual ao array",
+        "List<T> não pode guardar objetos personalizados",
+        "Não há vantagem nenhuma"
+      ]
+    },
+    {
+      "pergunta": "69. O que o laço foreach faz?",
+      "respostas": [
+        "Percorre todos os elementos de uma coleção, um de cada vez",
+        "Repete um bloco de código um número fixo de vezes, definido manualmente",
+        "Substitui a necessidade de uma lista",
+        "Só funciona com números inteiros"
+      ]
+    },
+    {
+      "pergunta": "70. No trecho foreach (Contato c in listaContatos) { sb.AppendLine(c.ToString()); }, o que a variável c representa a cada repetição?",
+      "respostas": [
+        "O próximo contato da lista, a cada iteração",
+        "Sempre o primeiro contato da lista, repetidamente",
+        "Um número, e não um objeto Contato",
+        "A lista inteira de uma vez"
+      ]
+    },
+    {
+      "pergunta": "71. O que é BinarySearch?",
+      "respostas": [
+        "Um método pronto para buscar valores usando busca binária",
+        "Um método que busca item por item do início ao fim da lista",
+        "Um sinônimo de foreach",
+        "Um método exclusivo de arrays, não disponível em List<T>"
+      ]
+    },
+    {
+      "pergunta": "72. Qual requisito obrigatório antes de usar BinarySearch em uma lista?",
+      "respostas": [
+        "A lista precisa estar ordenada previamente",
+        "A lista precisa estar vazia",
+        "A lista precisa ter no máximo 10 elementos",
+        "Não existe nenhum requisito"
+      ]
+    },
+    {
+      "pergunta": "73. Por que o BinarySearch depende do CompareTo/IComparable de uma classe personalizada?",
+      "respostas": [
+        "Porque ele usa o mesmo CompareTo do Sort() para comparar elementos",
+        "Ele não depende, funciona de forma totalmente independente",
+        "Porque CompareTo só existe para strings",
+        "Porque BinarySearch sempre retorna verdadeiro ou falso, sem precisar comparar"
+      ]
+    },
+    {
+      "pergunta": "74. Por que strings comuns (string) em C# são consideradas \"imutáveis\"?",
+      "respostas": [
+        "Porque cada alteração cria uma string nova, em vez de modificar a original",
+        "Porque não podem ser lidas depois de criadas",
+        "Porque strings não podem conter números",
+        "Porque não é possível usar o operador += com strings"
+      ]
+    },
+    {
+      "pergunta": "75. Qual o principal motivo para usar StringBuilder em vez de concatenar strings com += dentro de um loop grande?",
+      "respostas": [
+        "Concatenar com += cria strings novas a cada vez; StringBuilder reaproveita o buffer",
+        "StringBuilder deixa o código mais curto, sem outra vantagem real",
+        "StringBuilder é a única forma de exibir texto no console",
+        "Strings comuns não podem ser impressas com Console.WriteLine"
+      ]
+    },
+    {
+      "pergunta": "76. Qual método do StringBuilder adiciona conteúdo ao final, seguido de uma quebra de linha?",
+      "respostas": [
+        "AppendLine()",
+        "Append()",
+        "Insert()",
+        "Clear()"
+      ]
+    },
+    {
+      "pergunta": "77. Qual método converte o conteúdo acumulado de um StringBuilder de volta para uma string comum?",
+      "respostas": [
+        "ToString()",
+        "Clear()",
+        "Remove()",
+        "Length"
+      ]
+    },
+    {
+      "pergunta": "78. O que caracteriza a Composição entre dois objetos?",
+      "respostas": [
+        "O objeto filho é criado dentro do pai e depende dele",
+        "O objeto filho é criado fora do objeto pai, de forma independente",
+        "Não existe relação nenhuma entre os dois objetos",
+        "O objeto filho sempre existe antes do objeto pai"
+      ]
+    },
+    {
+      "pergunta": "79. O que caracteriza a Agregação entre dois objetos?",
+      "respostas": [
+        "O objeto filho já existe fora do pai, apenas associado a ele",
+        "O objeto filho é criado dentro do objeto pai e depende totalmente dele",
+        "É exatamente o mesmo conceito que Composição",
+        "Só pode ocorrer entre classes que implementam a mesma interface"
+      ]
+    },
+    {
+      "pergunta": "80. No exemplo em que Carro cria seu próprio Motor dentro do construtor (motor = new Motor();), isso representa qual conceito?",
+      "respostas": [
+        "Composição",
+        "Agregação",
+        "Sobrecarga",
+        "Herança"
+      ]
+    },
+    {
+      "pergunta": "81. No exemplo em que Time recebe um Jogador já existente através de um método Contratar(Jogador j), isso representa qual conceito?",
+      "respostas": [
+        "Agregação",
+        "Composição",
+        "Interface",
+        "Construtor implícito"
+      ]
+    },
+    {
+      "pergunta": "82. Qual pergunta ajuda a identificar se a relação entre dois objetos é Agregação ou Composição?",
+      "respostas": [
+        "\"Será que um sobrevive sem o outro?\"",
+        "\"Qual objeto tem o nome mais longo?\"",
+        "\"Qual objeto foi criado primeiro no código-fonte?\"",
+        "\"Os dois objetos têm o mesmo modificador de acesso?\""
+      ]
+    },
+    {
+      "pergunta": "83. O que é o método Main em um programa C# de console?",
+      "respostas": [
+        "O método de entrada, primeiro código a rodar no programa",
+        "Um método opcional, que pode ou não existir",
+        "Um método que só existe dentro de interfaces",
+        "Um sinônimo de construtor"
+      ]
+    },
+    {
+      "pergunta": "84. O que significa a palavra-chave static aplicada ao método Main?",
+      "respostas": [
+        "Que o método pertence à classe, sem precisar instanciar objeto",
+        "Que o método pertence a um objeto específico, precisando de new para ser chamado",
+        "Que o método nunca pode receber parâmetros",
+        "Que o método é automaticamente privado"
+      ]
+    },
+    {
+      "pergunta": "85. Por que o Main precisa ser static?",
+      "respostas": [
+        "Porque é o ponto de partida e não pode depender de nenhum objeto",
+        "Porque static é obrigatório em todos os métodos de C#",
+        "Porque métodos static rodam mais rápido",
+        "Não existe motivo específico, é apenas uma convenção opcional"
+      ]
+    },
+    {
+      "pergunta": "86. Para que serve o parâmetro string[] args na assinatura do Main?",
+      "respostas": [
+        "Para receber argumentos de linha de comando na execução",
+        "Para armazenar o nome da classe",
+        "Para definir o tipo de retorno do método",
+        "É um parâmetro decorativo, sem nenhuma função real"
+      ]
+    },
+    {
+      "pergunta": "87. Na assinatura private void bt_cadastro_Click(object sender, EventArgs e), o que sender representa?",
+      "respostas": [
+        "Uma referência ao objeto que disparou o evento",
+        "O texto digitado pelo usuário",
+        "O nome da classe FormContatos",
+        "Um valor numérico fixo"
+      ]
+    },
+    {
+      "pergunta": "88. Por que sender é tipado como object, o tipo mais genérico possível?",
+      "respostas": [
+        "Porque o mesmo método pode ser ligado a controles diferentes",
+        "Porque object é obrigatório em qualquer parâmetro de método",
+        "Porque sender nunca tem um tipo definido",
+        "Porque object é mais rápido de processar que outros tipos"
+      ]
+    },
+    {
+      "pergunta": "89. O que o parâmetro e (do tipo EventArgs) carrega em um método de evento?",
+      "respostas": [
+        "Informações extras sobre o evento que ocorreu",
+        "O nome do formulário",
+        "Uma cópia do objeto sender",
+        "O código-fonte completo do evento"
+      ]
+    },
+    {
+      "pergunta": "90. O que faz o método InitializeComponent(), presente no construtor de um Form gerado pelo Windows Forms Designer?",
+      "respostas": [
+        "Desenha os controles visuais configurados no editor visual",
+        "Fecha a janela do programa",
+        "Cria um novo objeto Contato",
+        "Substitui o construtor da classe"
+      ]
+    },
+    {
+      "pergunta": "91. O que significa partial em public partial class FormContatos : Form?",
+      "respostas": [
+        "Que a classe está dividida em mais de um arquivo físico",
+        "Que a classe está incompleta e não pode ser usada",
+        "Que a classe só pode ter um método",
+        "Que a classe é abstrata"
+      ]
+    },
+    {
+      "pergunta": "92. O que o cifrão $ indica no início de uma string, como em $\"{nome,-10}\"?",
+      "respostas": [
+        "Que é uma string interpolada, com variáveis dentro de chaves",
+        "Que a string contém apenas números",
+        "Que a string é imutável",
+        "Que a string será convertida em StringBuilder automaticamente"
+      ]
+    },
+    {
+      "pergunta": "93. Na formatação {nome,-10} dentro de uma string interpolada, o que o ,-10 representa?",
+      "respostas": [
+        "Uma formatação de alinhamento à esquerda em 10 caracteres",
+        "Que o valor será multiplicado por -10",
+        "Um erro de sintaxe",
+        "Que o valor deve ser sempre negativo"
+      ]
+    },
+    {
+      "pergunta": "94. O que o código new string(cpf[0], 11) faz?",
+      "respostas": [
+        "Cria uma nova string repetindo um caractere 11 vezes",
+        "Cria uma lista com 11 posições vazias",
+        "Remove os 11 primeiros caracteres da string cpf",
+        "Converte o CPF em um número inteiro"
+      ]
+    }
+  ]
+}
