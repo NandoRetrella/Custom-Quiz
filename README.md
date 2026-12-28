@@ -6,6 +6,8 @@ O **Custom Quiz** foi criado para transformar questionários em partidas de perg
 
 A ideia é simples: **mude o conteúdo do JSON e crie questionários sobre os assuntos que quiser.**
 
+<img width="1554" height="907" alt="image" src="https://github.com/user-attachments/assets/0650d5b7-35fa-4d35-a77f-ae5e76c1bb37" />
+
 ---
 
 ## ✨ O que você pode personalizar?
@@ -14,6 +16,9 @@ A ideia é simples: **mude o conteúdo do JSON e crie questionários sobre os as
 - **Perguntas:** escreva questões sobre qualquer tema.
 - **Alternativas:** adicione as opções de resposta de cada pergunta.
 - **Explicações:** inclua um texto complementar para explicar o conteúdo da questão.
+
+<img width="1552" height="904" alt="image" src="https://github.com/user-attachments/assets/2c3b1b4d-4727-4157-b754-c7ed7377857e" />
+<img width="1551" height="903" alt="image" src="https://github.com/user-attachments/assets/83a48f98-7920-408e-9365-04ce92e23aa5" />
 
 ## 🧩 Como funciona o arquivo JSON
 
